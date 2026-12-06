@@ -19269,6 +19269,986 @@ export let datas2026 =
     "cat.": "TCM",
     "points": 4,
     "epreuve": 3155310900
+  },
+  {
+    "nom": "MAGONET Lola",
+    "num_athlete": 2456600,
+    "place": 97,
+    "categorie": "JU",
+    "pl./cat.": 1,
+    "cat.": "JUF",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "PODOLSKI Rose",
+    "num_athlete": 2750021,
+    "place": 131,
+    "categorie": "JU",
+    "pl./cat.": 2,
+    "cat.": "JUF",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LUCOT Esther",
+    "num_athlete": 5282110,
+    "place": 268,
+    "categorie": "JU",
+    "pl./cat.": 3,
+    "cat.": "JUF",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BATTISTIN Kelly",
+    "num_athlete": 3583410,
+    "place": 35,
+    "categorie": "M0",
+    "pl./cat.": 1,
+    "cat.": "SE+F",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LAIRE Perrine",
+    "num_athlete": 2021871,
+    "place": 59,
+    "categorie": "SE",
+    "pl./cat.": 2,
+    "cat.": "SE+F",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LEPRETRE Victoria",
+    "num_athlete": 2338251,
+    "place": 62,
+    "categorie": "M0",
+    "pl./cat.": 3,
+    "cat.": "SE+F",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "SQUEVIN Claire",
+    "num_athlete": 1692104,
+    "place": 104,
+    "categorie": "M0",
+    "pl./cat.": 4,
+    "cat.": "SE+F",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "THIBAULT Chloe",
+    "num_athlete": 3094098,
+    "place": 105,
+    "categorie": "SE",
+    "pl./cat.": 5,
+    "cat.": "SE+F",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "ROETTGER Manon",
+    "num_athlete": 2574585,
+    "place": 107,
+    "categorie": "SE",
+    "pl./cat.": 6,
+    "cat.": "SE+F",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "ROQUIER Emma",
+    "num_athlete": 3766756,
+    "place": 141,
+    "categorie": "SE",
+    "pl./cat.": 7,
+    "cat.": "SE+F",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "MOREIRA Lea",
+    "num_athlete": 3657853,
+    "place": 144,
+    "categorie": "SE",
+    "pl./cat.": 8,
+    "cat.": "SE+F",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BAILLY Morgane",
+    "num_athlete": 1893349,
+    "place": 145,
+    "categorie": "ES",
+    "pl./cat.": 9,
+    "cat.": "SE+F",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DISCRIT Juliette",
+    "num_athlete": 3094106,
+    "place": 159,
+    "categorie": "M0",
+    "pl./cat.": 10,
+    "cat.": "SE+F",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LASALLE Emilie",
+    "num_athlete": 850154,
+    "place": 63,
+    "categorie": "M1",
+    "pl./cat.": 1,
+    "cat.": "V1F",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "COLAS Elodie",
+    "num_athlete": 3461809,
+    "place": 96,
+    "categorie": "M1",
+    "pl./cat.": 2,
+    "cat.": "V1F",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CAPUANO Agnes",
+    "num_athlete": 4736961,
+    "place": 101,
+    "categorie": "M1",
+    "pl./cat.": 3,
+    "cat.": "V1F",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "COURT Cindy",
+    "num_athlete": 2938884,
+    "place": 102,
+    "categorie": "M1",
+    "pl./cat.": 4,
+    "cat.": "V1F",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LHOMOY Armelle",
+    "num_athlete": 1176139,
+    "place": 132,
+    "categorie": "M2",
+    "pl./cat.": 5,
+    "cat.": "V1F",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "RODENMACHER Alexandra",
+    "num_athlete": 830362,
+    "place": 176,
+    "categorie": "M1",
+    "pl./cat.": 6,
+    "cat.": "V1F",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "GILTAIRE Amandine",
+    "num_athlete": 2524725,
+    "place": 180,
+    "categorie": "M1",
+    "pl./cat.": 7,
+    "cat.": "V1F",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LEROY Charlotte",
+    "num_athlete": 2503472,
+    "place": 207,
+    "categorie": "M1",
+    "pl./cat.": 8,
+    "cat.": "V1F",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BRAIBANT Fanny",
+    "num_athlete": 3085361,
+    "place": 217,
+    "categorie": "M1",
+    "pl./cat.": 9,
+    "cat.": "V1F",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "COLSOULLE Maud",
+    "num_athlete": 2419877,
+    "place": 245,
+    "categorie": "M2",
+    "pl./cat.": 10,
+    "cat.": "V1F",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BILLET-GRASMUCK Delphine",
+    "num_athlete": 2205852,
+    "place": 112,
+    "categorie": "M3",
+    "pl./cat.": 1,
+    "cat.": "V2F",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "GLOD Sandrine",
+    "num_athlete": 2025984,
+    "place": 138,
+    "categorie": "M4",
+    "pl./cat.": 2,
+    "cat.": "V2F",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BERTRAND Laure",
+    "num_athlete": 2636313,
+    "place": 186,
+    "categorie": "M4",
+    "pl./cat.": 3,
+    "cat.": "V2F",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "MAILLARD Sandrine",
+    "num_athlete": 2924243,
+    "place": 204,
+    "categorie": "M3",
+    "pl./cat.": 4,
+    "cat.": "V2F",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "KASPEROWICZ Nathalie",
+    "num_athlete": 1200836,
+    "place": 242,
+    "categorie": "M3",
+    "pl./cat.": 5,
+    "cat.": "V2F",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "ELZEARD Florence",
+    "num_athlete": 2145355,
+    "place": 251,
+    "categorie": "M3",
+    "pl./cat.": 6,
+    "cat.": "V2F",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CHARBONNIER Virginie",
+    "num_athlete": 2263703,
+    "place": 278,
+    "categorie": "M3",
+    "pl./cat.": 7,
+    "cat.": "V2F",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BELAIR Severine",
+    "num_athlete": 3547020,
+    "place": 333,
+    "categorie": "M4",
+    "pl./cat.": 8,
+    "cat.": "V2F",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BAUDIER Corinne",
+    "num_athlete": 998313,
+    "place": 347,
+    "categorie": "M3",
+    "pl./cat.": 9,
+    "cat.": "V2F",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "RICAULT Nadege",
+    "num_athlete": 1876906,
+    "place": 469,
+    "categorie": "M3",
+    "pl./cat.": 10,
+    "cat.": "V2F",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "OUABADI Chafia",
+    "num_athlete": 326289,
+    "place": 253,
+    "categorie": "M5",
+    "pl./cat.": 1,
+    "cat.": "V3+F",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LECOMTE Nadine",
+    "num_athlete": 1088338,
+    "place": 348,
+    "categorie": "M7",
+    "pl./cat.": 2,
+    "cat.": "V3+F",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DE BERNARDINI Sonia",
+    "num_athlete": 189867,
+    "place": 398,
+    "categorie": "M7",
+    "pl./cat.": 3,
+    "cat.": "V3+F",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DEGRAIDE Francoise",
+    "num_athlete": 875108,
+    "place": 410,
+    "categorie": "M6",
+    "pl./cat.": 4,
+    "cat.": "V3+F",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BATTISTIN Kelly",
+    "num_athlete": 3583410,
+    "place": 35,
+    "categorie": "M0",
+    "pl./cat.": 1,
+    "cat.": "TCF",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LAIRE Perrine",
+    "num_athlete": 2021871,
+    "place": 59,
+    "categorie": "SE",
+    "pl./cat.": 2,
+    "cat.": "TCF",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LEPRETRE Victoria",
+    "num_athlete": 2338251,
+    "place": 62,
+    "categorie": "M0",
+    "pl./cat.": 3,
+    "cat.": "TCF",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LASALLE Emilie",
+    "num_athlete": 850154,
+    "place": 63,
+    "categorie": "M1",
+    "pl./cat.": 4,
+    "cat.": "TCF",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "COLAS Elodie",
+    "num_athlete": 3461809,
+    "place": 96,
+    "categorie": "M1",
+    "pl./cat.": 5,
+    "cat.": "TCF",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "MAGONET Lola",
+    "num_athlete": 2456600,
+    "place": 97,
+    "categorie": "JU",
+    "pl./cat.": 6,
+    "cat.": "TCF",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CAPUANO Agnes",
+    "num_athlete": 4736961,
+    "place": 101,
+    "categorie": "M1",
+    "pl./cat.": 7,
+    "cat.": "TCF",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "COURT Cindy",
+    "num_athlete": 2938884,
+    "place": 102,
+    "categorie": "M1",
+    "pl./cat.": 8,
+    "cat.": "TCF",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "SQUEVIN Claire",
+    "num_athlete": 1692104,
+    "place": 104,
+    "categorie": "M0",
+    "pl./cat.": 9,
+    "cat.": "TCF",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "THIBAULT Chloe",
+    "num_athlete": 3094098,
+    "place": 105,
+    "categorie": "SE",
+    "pl./cat.": 10,
+    "cat.": "TCF",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "MAGONET Hugo",
+    "num_athlete": 2456603,
+    "place": 6,
+    "categorie": "CA",
+    "pl./cat.": 1,
+    "cat.": "CAM",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BUSSIERE Nicolas",
+    "num_athlete": 2019895,
+    "place": 1,
+    "categorie": "M0",
+    "pl./cat.": 1,
+    "cat.": "SE+M",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "VASSAN Victorien",
+    "num_athlete": 3579326,
+    "place": 2,
+    "categorie": "SE",
+    "pl./cat.": 2,
+    "cat.": "SE+M",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CHARTIER Alan",
+    "num_athlete": 2278204,
+    "place": 4,
+    "categorie": "SE",
+    "pl./cat.": 3,
+    "cat.": "SE+M",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "GAMANE Mouloud",
+    "num_athlete": 2318955,
+    "place": 8,
+    "categorie": "M0",
+    "pl./cat.": 4,
+    "cat.": "SE+M",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "NEVEUX Florent",
+    "num_athlete": 2137622,
+    "place": 9,
+    "categorie": "SE",
+    "pl./cat.": 5,
+    "cat.": "SE+M",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "GIZZI Aurelien",
+    "num_athlete": 1812665,
+    "place": 11,
+    "categorie": "M0",
+    "pl./cat.": 6,
+    "cat.": "SE+M",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "TRESONNE Gauthier",
+    "num_athlete": 1585837,
+    "place": 12,
+    "categorie": "M0",
+    "pl./cat.": 7,
+    "cat.": "SE+M",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "AKHDAR Noe",
+    "num_athlete": 3445325,
+    "place": 13,
+    "categorie": "SE",
+    "pl./cat.": 8,
+    "cat.": "SE+M",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "VANDEVOORDE Jordan",
+    "num_athlete": 3266996,
+    "place": 14,
+    "categorie": "M0",
+    "pl./cat.": 9,
+    "cat.": "SE+M",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "SERVAIS Cody",
+    "num_athlete": 1279933,
+    "place": 17,
+    "categorie": "SE",
+    "pl./cat.": 10,
+    "cat.": "SE+M",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "REBOURGEON Mickael",
+    "num_athlete": 1731368,
+    "place": 3,
+    "categorie": "M1",
+    "pl./cat.": 1,
+    "cat.": "V1M",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DE BLOCK Benjamin",
+    "num_athlete": 778801,
+    "place": 5,
+    "categorie": "M2",
+    "pl./cat.": 2,
+    "cat.": "V1M",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "TAILLEUR Bryan",
+    "num_athlete": 1333262,
+    "place": 7,
+    "categorie": "M1",
+    "pl./cat.": 3,
+    "cat.": "V1M",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BRAQUET Jacques",
+    "num_athlete": 1297984,
+    "place": 15,
+    "categorie": "M2",
+    "pl./cat.": 4,
+    "cat.": "V1M",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "AUGUSTE Olivier",
+    "num_athlete": 2779866,
+    "place": 28,
+    "categorie": "M2",
+    "pl./cat.": 5,
+    "cat.": "V1M",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DELBECQUE Mickael",
+    "num_athlete": 3499442,
+    "place": 33,
+    "categorie": "M1",
+    "pl./cat.": 6,
+    "cat.": "V1M",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "NICOLAS Yann",
+    "num_athlete": 3200015,
+    "place": 42,
+    "categorie": "M2",
+    "pl./cat.": 7,
+    "cat.": "V1M",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DARSTEIN Nicolas",
+    "num_athlete": 3266939,
+    "place": 44,
+    "categorie": "M2",
+    "pl./cat.": 8,
+    "cat.": "V1M",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LAMY Ludovic",
+    "num_athlete": 3270558,
+    "place": 56,
+    "categorie": "M1",
+    "pl./cat.": 9,
+    "cat.": "V1M",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CAPITAINE Julien",
+    "num_athlete": 999411,
+    "place": 64,
+    "categorie": "M2",
+    "pl./cat.": 10,
+    "cat.": "V1M",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "ERICHE Patrice",
+    "num_athlete": 647882,
+    "place": 16,
+    "categorie": "M4",
+    "pl./cat.": 1,
+    "cat.": "V2M",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "ELZEARD Cedric",
+    "num_athlete": 2348118,
+    "place": 37,
+    "categorie": "M3",
+    "pl./cat.": 2,
+    "cat.": "V2M",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "AMOUR Benoit",
+    "num_athlete": 1463778,
+    "place": 58,
+    "categorie": "M4",
+    "pl./cat.": 3,
+    "cat.": "V2M",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "THIBAULT Emmanuel",
+    "num_athlete": 189306,
+    "place": 71,
+    "categorie": "M4",
+    "pl./cat.": 4,
+    "cat.": "V2M",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "TIXIER Steve",
+    "num_athlete": 3495777,
+    "place": 78,
+    "categorie": "M3",
+    "pl./cat.": 5,
+    "cat.": "V2M",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "AUBENTON Didier",
+    "num_athlete": 3217234,
+    "place": 85,
+    "categorie": "M4",
+    "pl./cat.": 6,
+    "cat.": "V2M",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "REMACLY Emmanuel",
+    "num_athlete": 294268,
+    "place": 93,
+    "categorie": "M4",
+    "pl./cat.": 7,
+    "cat.": "V2M",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DJATIT Brahim",
+    "num_athlete": 1415178,
+    "place": 94,
+    "categorie": "M4",
+    "pl./cat.": 8,
+    "cat.": "V2M",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "LUCOT Bastien",
+    "num_athlete": 812242,
+    "place": 100,
+    "categorie": "M3",
+    "pl./cat.": 9,
+    "cat.": "V2M",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BAILLY Pascal",
+    "num_athlete": 1994733,
+    "place": 109,
+    "categorie": "M4",
+    "pl./cat.": 10,
+    "cat.": "V2M",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "TULPIN Jean-Christophe",
+    "num_athlete": 1076632,
+    "place": 25,
+    "categorie": "M5",
+    "pl./cat.": 1,
+    "cat.": "V3+M",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "HERBULOT Joel",
+    "num_athlete": 3014520,
+    "place": 51,
+    "categorie": "M5",
+    "pl./cat.": 2,
+    "cat.": "V3+M",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BONOTTI Dominique",
+    "num_athlete": 3379288,
+    "place": 83,
+    "categorie": "M5",
+    "pl./cat.": 3,
+    "cat.": "V3+M",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "OUABADI Salem",
+    "num_athlete": 1544511,
+    "place": 125,
+    "categorie": "M8",
+    "pl./cat.": 4,
+    "cat.": "V3+M",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CHARTIER Michel",
+    "num_athlete": 2626472,
+    "place": 151,
+    "categorie": "M6",
+    "pl./cat.": 5,
+    "cat.": "V3+M",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "WARZEE Gilles",
+    "num_athlete": 4721399,
+    "place": 187,
+    "categorie": "M6",
+    "pl./cat.": 6,
+    "cat.": "V3+M",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "WATEAU Jose",
+    "num_athlete": 910162,
+    "place": 200,
+    "categorie": "M5",
+    "pl./cat.": 7,
+    "cat.": "V3+M",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "VALERY Roland",
+    "num_athlete": 1106821,
+    "place": 206,
+    "categorie": "M5",
+    "pl./cat.": 8,
+    "cat.": "V3+M",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "STROZIK Patrick",
+    "num_athlete": 2054930,
+    "place": 227,
+    "categorie": "M5",
+    "pl./cat.": 9,
+    "cat.": "V3+M",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CHENET Daniel",
+    "num_athlete": 893159,
+    "place": 255,
+    "categorie": "M7",
+    "pl./cat.": 10,
+    "cat.": "V3+M",
+    "points": 10,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "BUSSIERE Nicolas",
+    "num_athlete": 2019895,
+    "place": 1,
+    "categorie": "M0",
+    "pl./cat.": 1,
+    "cat.": "TCM",
+    "points": 28,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "VASSAN Victorien",
+    "num_athlete": 3579326,
+    "place": 2,
+    "categorie": "SE",
+    "pl./cat.": 2,
+    "cat.": "TCM",
+    "points": 26,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "REBOURGEON Mickael",
+    "num_athlete": 1731368,
+    "place": 3,
+    "categorie": "M1",
+    "pl./cat.": 3,
+    "cat.": "TCM",
+    "points": 24,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "CHARTIER Alan",
+    "num_athlete": 2278204,
+    "place": 4,
+    "categorie": "SE",
+    "pl./cat.": 4,
+    "cat.": "TCM",
+    "points": 22,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "DE BLOCK Benjamin",
+    "num_athlete": 778801,
+    "place": 5,
+    "categorie": "M2",
+    "pl./cat.": 5,
+    "cat.": "TCM",
+    "points": 20,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "MAGONET Hugo",
+    "num_athlete": 2456603,
+    "place": 6,
+    "categorie": "CA",
+    "pl./cat.": 6,
+    "cat.": "TCM",
+    "points": 18,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "TAILLEUR Bryan",
+    "num_athlete": 1333262,
+    "place": 7,
+    "categorie": "M1",
+    "pl./cat.": 7,
+    "cat.": "TCM",
+    "points": 16,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "GAMANE Mouloud",
+    "num_athlete": 2318955,
+    "place": 8,
+    "categorie": "M0",
+    "pl./cat.": 8,
+    "cat.": "TCM",
+    "points": 14,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "NEVEUX Florent",
+    "num_athlete": 2137622,
+    "place": 9,
+    "categorie": "SE",
+    "pl./cat.": 9,
+    "cat.": "TCM",
+    "points": 12,
+    "epreuve": 3180830100
+  },
+  {
+    "nom": "GIZZI Aurelien",
+    "num_athlete": 1812665,
+    "place": 11,
+    "categorie": "M0",
+    "pl./cat.": 10,
+    "cat.": "TCM",
+    "points": 10,
+    "epreuve": 3180830100
   }
 ]
 export let races2026 =
@@ -19657,6 +20637,17 @@ export let races2026 =
     "pts.": 2,
     "nbResultats": 120,
     "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531&frmepreuve=Elite+Masculins+Espoirs..Masters+%2f+TCM"
+  },
+  {
+    "numero": 3180830100,
+    "date": "04/12/26",
+    "lieu": "SEDAN",
+    "competition": "corrida de sedan",
+    "epreuve": "corrida de Sedan / TCX",
+    "coeff": 1,
+    "pts.": 8,
+    "nbResultats": 483,
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmcompetition=318083"
   }
 ]
 export let ranking2026 =
@@ -19788,22 +20779,22 @@ export let ranking2026 =
     "ptMoy": 12
   },
   {
+    "num_athlete": 2456600,
+    "categorie": "JUF",
+    "nom": "MAGONET Lola",
+    "points": 114,
+    "nbCourses": 5,
+    "rang": 1,
+    "ptMoy": 22.8
+  },
+  {
     "num_athlete": 5606227,
     "categorie": "JUF",
     "nom": "BRARD Maelys",
     "points": 99,
     "nbCourses": 4,
-    "rang": 1,
-    "ptMoy": 24.8
-  },
-  {
-    "num_athlete": 2456600,
-    "categorie": "JUF",
-    "nom": "MAGONET Lola",
-    "points": 86,
-    "nbCourses": 4,
     "rang": 2,
-    "ptMoy": 21.5
+    "ptMoy": 24.8
   },
   {
     "num_athlete": 3263297,
@@ -19815,22 +20806,31 @@ export let ranking2026 =
     "ptMoy": 37.5
   },
   {
+    "num_athlete": 5282110,
+    "categorie": "JUF",
+    "nom": "LUCOT Esther",
+    "points": 66,
+    "nbCourses": 2,
+    "rang": 4,
+    "ptMoy": 33
+  },
+  {
+    "num_athlete": 2750021,
+    "categorie": "JUF",
+    "nom": "PODOLSKI Rose",
+    "points": 52,
+    "nbCourses": 2,
+    "rang": 5,
+    "ptMoy": 26
+  },
+  {
     "num_athlete": 3402553,
     "categorie": "JUF",
     "nom": "RICAULT Maely",
     "points": 46,
     "nbCourses": 2,
-    "rang": 4,
+    "rang": 6,
     "ptMoy": 23
-  },
-  {
-    "num_athlete": 5282110,
-    "categorie": "JUF",
-    "nom": "LUCOT Esther",
-    "points": 42,
-    "nbCourses": 1,
-    "rang": 5,
-    "ptMoy": 42
   },
   {
     "num_athlete": 1956854,
@@ -19838,7 +20838,7 @@ export let ranking2026 =
     "nom": "COULON Elia",
     "points": 34,
     "nbCourses": 2,
-    "rang": 6,
+    "rang": 7,
     "ptMoy": 17
   },
   {
@@ -19847,7 +20847,7 @@ export let ranking2026 =
     "nom": "DUCOFFRE Jeanne",
     "points": 30,
     "nbCourses": 1,
-    "rang": 7,
+    "rang": 8,
     "ptMoy": 30
   },
   {
@@ -19856,22 +20856,13 @@ export let ranking2026 =
     "nom": "FERLIN Alizee",
     "points": 28,
     "nbCourses": 1,
-    "rang": 8,
+    "rang": 9,
     "ptMoy": 28
   },
   {
     "num_athlete": 1828954,
     "categorie": "JUF",
     "nom": "VIERS Thais",
-    "points": 26,
-    "nbCourses": 1,
-    "rang": 9,
-    "ptMoy": 26
-  },
-  {
-    "num_athlete": 2750021,
-    "categorie": "JUF",
-    "nom": "PODOLSKI Rose",
     "points": 26,
     "nbCourses": 1,
     "rang": 10,
@@ -19950,12 +20941,21 @@ export let ranking2026 =
     "ptMoy": 14
   },
   {
+    "num_athlete": 3583410,
+    "categorie": "SE+F",
+    "nom": "BATTISTIN Kelly",
+    "points": 135,
+    "nbCourses": 5,
+    "rang": 1,
+    "ptMoy": 27
+  },
+  {
     "num_athlete": 1824100,
     "categorie": "SE+F",
     "nom": "DE AMORIN Lisa",
     "points": 124,
     "nbCourses": 4,
-    "rang": 1,
+    "rang": 2,
     "ptMoy": 31
   },
   {
@@ -19964,17 +20964,8 @@ export let ranking2026 =
     "nom": "LEPAGE Delphine",
     "points": 112,
     "nbCourses": 5,
-    "rang": 2,
-    "ptMoy": 22.4
-  },
-  {
-    "num_athlete": 3583410,
-    "categorie": "SE+F",
-    "nom": "BATTISTIN Kelly",
-    "points": 107,
-    "nbCourses": 4,
     "rang": 3,
-    "ptMoy": 26.8
+    "ptMoy": 22.4
   },
   {
     "num_athlete": 923299,
@@ -20004,12 +20995,21 @@ export let ranking2026 =
     "ptMoy": 28.7
   },
   {
+    "num_athlete": 2021871,
+    "categorie": "SE+F",
+    "nom": "LAIRE Perrine",
+    "points": 80,
+    "nbCourses": 4,
+    "rang": 7,
+    "ptMoy": 20
+  },
+  {
     "num_athlete": 1200150,
     "categorie": "SE+F",
     "nom": "BRODIER Pauline",
     "points": 79,
     "nbCourses": 3,
-    "rang": 7,
+    "rang": 8,
     "ptMoy": 26.3
   },
   {
@@ -20018,7 +21018,7 @@ export let ranking2026 =
     "nom": "ZAIM Samira",
     "points": 74,
     "nbCourses": 3,
-    "rang": 8,
+    "rang": 9,
     "ptMoy": 24.7
   },
   {
@@ -20027,7 +21027,7 @@ export let ranking2026 =
     "nom": "LEBEAUX Priscilia",
     "points": 74,
     "nbCourses": 4,
-    "rang": 9,
+    "rang": 10,
     "ptMoy": 18.5
   },
   {
@@ -20036,7 +21036,7 @@ export let ranking2026 =
     "nom": "MARTINEZ Maeva",
     "points": 72,
     "nbCourses": 4,
-    "rang": 10,
+    "rang": 11,
     "ptMoy": 18
   },
   {
@@ -20045,7 +21045,7 @@ export let ranking2026 =
     "nom": "NOTO Eva",
     "points": 69,
     "nbCourses": 3,
-    "rang": 11,
+    "rang": 12,
     "ptMoy": 23
   },
   {
@@ -20054,7 +21054,7 @@ export let ranking2026 =
     "nom": "LEROUGE Valentine",
     "points": 68,
     "nbCourses": 3,
-    "rang": 12,
+    "rang": 13,
     "ptMoy": 22.7
   },
   {
@@ -20063,7 +21063,7 @@ export let ranking2026 =
     "nom": "DOMINE Marine",
     "points": 68,
     "nbCourses": 3,
-    "rang": 13,
+    "rang": 14,
     "ptMoy": 22.7
   },
   {
@@ -20072,7 +21072,7 @@ export let ranking2026 =
     "nom": "BRILLANT Eve",
     "points": 64,
     "nbCourses": 3,
-    "rang": 14,
+    "rang": 15,
     "ptMoy": 21.3
   },
   {
@@ -20081,7 +21081,7 @@ export let ranking2026 =
     "nom": "MENDES Melodie",
     "points": 61,
     "nbCourses": 3,
-    "rang": 15,
+    "rang": 16,
     "ptMoy": 20.3
   },
   {
@@ -20090,7 +21090,7 @@ export let ranking2026 =
     "nom": "PAYER Camelia",
     "points": 60,
     "nbCourses": 4,
-    "rang": 16,
+    "rang": 17,
     "ptMoy": 15
   },
   {
@@ -20099,17 +21099,8 @@ export let ranking2026 =
     "nom": "SILVESTRE Claire",
     "points": 57,
     "nbCourses": 2,
-    "rang": 17,
-    "ptMoy": 28.5
-  },
-  {
-    "num_athlete": 2021871,
-    "categorie": "SE+F",
-    "nom": "LAIRE Perrine",
-    "points": 54,
-    "nbCourses": 3,
     "rang": 18,
-    "ptMoy": 18
+    "ptMoy": 28.5
   },
   {
     "num_athlete": 3248849,
@@ -20121,13 +21112,31 @@ export let ranking2026 =
     "ptMoy": 27
   },
   {
+    "num_athlete": 1893349,
+    "categorie": "SE+F",
+    "nom": "BAILLY Morgane",
+    "points": 52,
+    "nbCourses": 3,
+    "rang": 20,
+    "ptMoy": 17.3
+  },
+  {
     "num_athlete": 3394346,
     "categorie": "SE+F",
     "nom": "BERTRAND Marion",
     "points": 50,
     "nbCourses": 4,
-    "rang": 20,
+    "rang": 21,
     "ptMoy": 12.5
+  },
+  {
+    "num_athlete": 2338251,
+    "categorie": "SE+F",
+    "nom": "LEPRETRE Victoria",
+    "points": 48,
+    "nbCourses": 2,
+    "rang": 22,
+    "ptMoy": 24
   },
   {
     "num_athlete": 1190511,
@@ -20135,7 +21144,16 @@ export let ranking2026 =
     "nom": "SERPE Milena",
     "points": 42,
     "nbCourses": 2,
-    "rang": 21,
+    "rang": 23,
+    "ptMoy": 21
+  },
+  {
+    "num_athlete": 1692104,
+    "categorie": "SE+F",
+    "nom": "SQUEVIN Claire",
+    "points": 42,
+    "nbCourses": 2,
+    "rang": 24,
     "ptMoy": 21
   },
   {
@@ -20144,7 +21162,7 @@ export let ranking2026 =
     "nom": "TINOT Carine",
     "points": 42,
     "nbCourses": 3,
-    "rang": 22,
+    "rang": 25,
     "ptMoy": 14
   },
   {
@@ -20153,17 +21171,8 @@ export let ranking2026 =
     "nom": "MAILFERT Elsa",
     "points": 41,
     "nbCourses": 2,
-    "rang": 23,
+    "rang": 26,
     "ptMoy": 20.5
-  },
-  {
-    "num_athlete": 1893349,
-    "categorie": "SE+F",
-    "nom": "BAILLY Morgane",
-    "points": 40,
-    "nbCourses": 2,
-    "rang": 24,
-    "ptMoy": 20
   },
   {
     "num_athlete": 2657086,
@@ -20171,7 +21180,7 @@ export let ranking2026 =
     "nom": "REMY Lucie",
     "points": 40,
     "nbCourses": 2,
-    "rang": 25,
+    "rang": 27,
     "ptMoy": 20
   },
   {
@@ -20180,7 +21189,7 @@ export let ranking2026 =
     "nom": "LORE Cassandre",
     "points": 40,
     "nbCourses": 2,
-    "rang": 26,
+    "rang": 28,
     "ptMoy": 20
   },
   {
@@ -20189,7 +21198,7 @@ export let ranking2026 =
     "nom": "GROSDIDIER Lucie",
     "points": 40,
     "nbCourses": 2,
-    "rang": 27,
+    "rang": 29,
     "ptMoy": 20
   },
   {
@@ -20198,7 +21207,7 @@ export let ranking2026 =
     "nom": "LOISELET Emilie",
     "points": 39,
     "nbCourses": 2,
-    "rang": 28,
+    "rang": 30,
     "ptMoy": 19.5
   },
   {
@@ -20207,7 +21216,7 @@ export let ranking2026 =
     "nom": "MILLE Agathe",
     "points": 38,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 31,
     "ptMoy": 19
   },
   {
@@ -20216,7 +21225,7 @@ export let ranking2026 =
     "nom": "HIDRIO Morgane",
     "points": 38,
     "nbCourses": 2,
-    "rang": 30,
+    "rang": 32,
     "ptMoy": 19
   },
   {
@@ -20225,7 +21234,7 @@ export let ranking2026 =
     "nom": "PIRON Lea",
     "points": 38,
     "nbCourses": 2,
-    "rang": 31,
+    "rang": 33,
     "ptMoy": 19
   },
   {
@@ -20234,7 +21243,7 @@ export let ranking2026 =
     "nom": "LALLEMENT Perrine",
     "points": 38,
     "nbCourses": 2,
-    "rang": 32,
+    "rang": 34,
     "ptMoy": 19
   },
   {
@@ -20243,7 +21252,16 @@ export let ranking2026 =
     "nom": "PINHEIRO Ambre",
     "points": 36,
     "nbCourses": 2,
-    "rang": 33,
+    "rang": 35,
+    "ptMoy": 18
+  },
+  {
+    "num_athlete": 3094098,
+    "categorie": "SE+F",
+    "nom": "THIBAULT Chloe",
+    "points": 36,
+    "nbCourses": 2,
+    "rang": 36,
     "ptMoy": 18
   },
   {
@@ -20252,7 +21270,16 @@ export let ranking2026 =
     "nom": "RENAUX Amandine",
     "points": 36,
     "nbCourses": 2,
-    "rang": 34,
+    "rang": 37,
+    "ptMoy": 18
+  },
+  {
+    "num_athlete": 3766756,
+    "categorie": "SE+F",
+    "nom": "ROQUIER Emma",
+    "points": 36,
+    "nbCourses": 2,
+    "rang": 38,
     "ptMoy": 18
   },
   {
@@ -20261,7 +21288,7 @@ export let ranking2026 =
     "nom": "GODART Marjolaine",
     "points": 34,
     "nbCourses": 2,
-    "rang": 35,
+    "rang": 39,
     "ptMoy": 17
   },
   {
@@ -20270,7 +21297,7 @@ export let ranking2026 =
     "nom": "BONNEVIE Alisee",
     "points": 32,
     "nbCourses": 2,
-    "rang": 36,
+    "rang": 40,
     "ptMoy": 16
   },
   {
@@ -20279,7 +21306,7 @@ export let ranking2026 =
     "nom": "RICHARD Amelie",
     "points": 32,
     "nbCourses": 3,
-    "rang": 37,
+    "rang": 41,
     "ptMoy": 10.7
   },
   {
@@ -20288,7 +21315,7 @@ export let ranking2026 =
     "nom": "GRAVILLE Laura",
     "points": 32,
     "nbCourses": 2,
-    "rang": 38,
+    "rang": 42,
     "ptMoy": 16
   },
   {
@@ -20297,7 +21324,7 @@ export let ranking2026 =
     "nom": "OUMRAIENE Chloe",
     "points": 32,
     "nbCourses": 2,
-    "rang": 39,
+    "rang": 43,
     "ptMoy": 16
   },
   {
@@ -20306,7 +21333,7 @@ export let ranking2026 =
     "nom": "MARTIN Laurie",
     "points": 32,
     "nbCourses": 2,
-    "rang": 40,
+    "rang": 44,
     "ptMoy": 16
   },
   {
@@ -20315,8 +21342,17 @@ export let ranking2026 =
     "nom": "HAMEL Zoe",
     "points": 30,
     "nbCourses": 1,
-    "rang": 41,
+    "rang": 45,
     "ptMoy": 30
+  },
+  {
+    "num_athlete": 2574585,
+    "categorie": "SE+F",
+    "nom": "ROETTGER Manon",
+    "points": 30,
+    "nbCourses": 2,
+    "rang": 46,
+    "ptMoy": 15
   },
   {
     "num_athlete": 3012380,
@@ -20324,7 +21360,16 @@ export let ranking2026 =
     "nom": "LEGROS Gaelle",
     "points": 30,
     "nbCourses": 2,
-    "rang": 42,
+    "rang": 47,
+    "ptMoy": 15
+  },
+  {
+    "num_athlete": 3094106,
+    "categorie": "SE+F",
+    "nom": "DISCRIT Juliette",
+    "points": 30,
+    "nbCourses": 2,
+    "rang": 48,
     "ptMoy": 15
   },
   {
@@ -20333,7 +21378,7 @@ export let ranking2026 =
     "nom": "CLAUDE Marine",
     "points": 30,
     "nbCourses": 2,
-    "rang": 43,
+    "rang": 49,
     "ptMoy": 15
   },
   {
@@ -20342,7 +21387,7 @@ export let ranking2026 =
     "nom": "DELIRE Laure",
     "points": 30,
     "nbCourses": 2,
-    "rang": 44,
+    "rang": 50,
     "ptMoy": 15
   },
   {
@@ -20351,7 +21396,7 @@ export let ranking2026 =
     "nom": "ALEXANDRE Leane",
     "points": 30,
     "nbCourses": 2,
-    "rang": 45,
+    "rang": 51,
     "ptMoy": 15
   },
   {
@@ -20360,7 +21405,7 @@ export let ranking2026 =
     "nom": "NIETHEN Caroline",
     "points": 28,
     "nbCourses": 2,
-    "rang": 46,
+    "rang": 52,
     "ptMoy": 14
   },
   {
@@ -20369,7 +21414,7 @@ export let ranking2026 =
     "nom": "INGLESE-LORENA Sandra",
     "points": 28,
     "nbCourses": 2,
-    "rang": 47,
+    "rang": 53,
     "ptMoy": 14
   },
   {
@@ -20378,7 +21423,7 @@ export let ranking2026 =
     "nom": "COSSARDEAUX Mayline",
     "points": 26,
     "nbCourses": 1,
-    "rang": 48,
+    "rang": 54,
     "ptMoy": 26
   },
   {
@@ -20387,7 +21432,7 @@ export let ranking2026 =
     "nom": "RAULET Alizee",
     "points": 26,
     "nbCourses": 1,
-    "rang": 49,
+    "rang": 55,
     "ptMoy": 26
   },
   {
@@ -20396,16 +21441,7 @@ export let ranking2026 =
     "nom": "TIBERIO Ines",
     "points": 24,
     "nbCourses": 1,
-    "rang": 50,
-    "ptMoy": 24
-  },
-  {
-    "num_athlete": 2338251,
-    "categorie": "SE+F",
-    "nom": "LEPRETRE Victoria",
-    "points": 24,
-    "nbCourses": 1,
-    "rang": 51,
+    "rang": 56,
     "ptMoy": 24
   },
   {
@@ -20414,7 +21450,7 @@ export let ranking2026 =
     "nom": "OLLER Marina",
     "points": 24,
     "nbCourses": 2,
-    "rang": 52,
+    "rang": 57,
     "ptMoy": 12
   },
   {
@@ -20423,7 +21459,7 @@ export let ranking2026 =
     "nom": "CHAMBERLIN Solene",
     "points": 22,
     "nbCourses": 1,
-    "rang": 53,
+    "rang": 58,
     "ptMoy": 22
   },
   {
@@ -20432,7 +21468,7 @@ export let ranking2026 =
     "nom": "GARNIER Chloe",
     "points": 22,
     "nbCourses": 1,
-    "rang": 54,
+    "rang": 59,
     "ptMoy": 22
   },
   {
@@ -20441,7 +21477,7 @@ export let ranking2026 =
     "nom": "GUILLEMIN Emma",
     "points": 22,
     "nbCourses": 1,
-    "rang": 55,
+    "rang": 60,
     "ptMoy": 22
   },
   {
@@ -20450,7 +21486,7 @@ export let ranking2026 =
     "nom": "COLINET Claire",
     "points": 22,
     "nbCourses": 1,
-    "rang": 56,
+    "rang": 61,
     "ptMoy": 22
   },
   {
@@ -20459,7 +21495,7 @@ export let ranking2026 =
     "nom": "GUILLEMART Lucie",
     "points": 22,
     "nbCourses": 1,
-    "rang": 57,
+    "rang": 62,
     "ptMoy": 22
   },
   {
@@ -20468,7 +21504,7 @@ export let ranking2026 =
     "nom": "LAGASSE Tifanie",
     "points": 22,
     "nbCourses": 1,
-    "rang": 58,
+    "rang": 63,
     "ptMoy": 22
   },
   {
@@ -20477,7 +21513,7 @@ export let ranking2026 =
     "nom": "GOEDER Laurine",
     "points": 22,
     "nbCourses": 1,
-    "rang": 59,
+    "rang": 64,
     "ptMoy": 22
   },
   {
@@ -20486,17 +21522,8 @@ export let ranking2026 =
     "nom": "HAMEL Laurine",
     "points": 22,
     "nbCourses": 1,
-    "rang": 60,
+    "rang": 65,
     "ptMoy": 22
-  },
-  {
-    "num_athlete": 1692104,
-    "categorie": "SE+F",
-    "nom": "SQUEVIN Claire",
-    "points": 20,
-    "nbCourses": 1,
-    "rang": 61,
-    "ptMoy": 20
   },
   {
     "num_athlete": 2296390,
@@ -20504,7 +21531,7 @@ export let ranking2026 =
     "nom": "RODRIGUES Lucile",
     "points": 20,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 66,
     "ptMoy": 20
   },
   {
@@ -20513,16 +21540,7 @@ export let ranking2026 =
     "nom": "CARON Alicia",
     "points": 20,
     "nbCourses": 1,
-    "rang": 63,
-    "ptMoy": 20
-  },
-  {
-    "num_athlete": 3094106,
-    "categorie": "SE+F",
-    "nom": "DISCRIT Juliette",
-    "points": 20,
-    "nbCourses": 1,
-    "rang": 64,
+    "rang": 67,
     "ptMoy": 20
   },
   {
@@ -20531,17 +21549,8 @@ export let ranking2026 =
     "nom": "WEBER Ophelie",
     "points": 20,
     "nbCourses": 2,
-    "rang": 65,
+    "rang": 68,
     "ptMoy": 10
-  },
-  {
-    "num_athlete": 3766756,
-    "categorie": "SE+F",
-    "nom": "ROQUIER Emma",
-    "points": 20,
-    "nbCourses": 1,
-    "rang": 66,
-    "ptMoy": 20
   },
   {
     "num_athlete": 5232151,
@@ -20549,7 +21558,7 @@ export let ranking2026 =
     "nom": "MAJCHER Aurore",
     "points": 20,
     "nbCourses": 1,
-    "rang": 67,
+    "rang": 69,
     "ptMoy": 20
   },
   {
@@ -20558,7 +21567,7 @@ export let ranking2026 =
     "nom": "DA SILVA Manon",
     "points": 18,
     "nbCourses": 1,
-    "rang": 68,
+    "rang": 70,
     "ptMoy": 18
   },
   {
@@ -20567,7 +21576,7 @@ export let ranking2026 =
     "nom": "ERNEST Cecile",
     "points": 18,
     "nbCourses": 1,
-    "rang": 69,
+    "rang": 71,
     "ptMoy": 18
   },
   {
@@ -20576,7 +21585,7 @@ export let ranking2026 =
     "nom": "LEFEVRE Melanie",
     "points": 18,
     "nbCourses": 1,
-    "rang": 70,
+    "rang": 72,
     "ptMoy": 18
   },
   {
@@ -20585,7 +21594,7 @@ export let ranking2026 =
     "nom": "GAILLARDIN Charlotte",
     "points": 18,
     "nbCourses": 1,
-    "rang": 71,
+    "rang": 73,
     "ptMoy": 18
   },
   {
@@ -20594,7 +21603,7 @@ export let ranking2026 =
     "nom": "FONTAINE Manon",
     "points": 18,
     "nbCourses": 1,
-    "rang": 72,
+    "rang": 74,
     "ptMoy": 18
   },
   {
@@ -20603,7 +21612,7 @@ export let ranking2026 =
     "nom": "RENAUDIN Margot",
     "points": 18,
     "nbCourses": 1,
-    "rang": 73,
+    "rang": 75,
     "ptMoy": 18
   },
   {
@@ -20612,7 +21621,7 @@ export let ranking2026 =
     "nom": "WALLET Cindy",
     "points": 18,
     "nbCourses": 1,
-    "rang": 74,
+    "rang": 76,
     "ptMoy": 18
   },
   {
@@ -20621,7 +21630,7 @@ export let ranking2026 =
     "nom": "GILLET Anais",
     "points": 18,
     "nbCourses": 1,
-    "rang": 75,
+    "rang": 77,
     "ptMoy": 18
   },
   {
@@ -20630,7 +21639,7 @@ export let ranking2026 =
     "nom": "LOMBARD Marie",
     "points": 16,
     "nbCourses": 1,
-    "rang": 76,
+    "rang": 78,
     "ptMoy": 16
   },
   {
@@ -20639,7 +21648,7 @@ export let ranking2026 =
     "nom": "TIBLE Margaux",
     "points": 16,
     "nbCourses": 1,
-    "rang": 77,
+    "rang": 79,
     "ptMoy": 16
   },
   {
@@ -20648,7 +21657,7 @@ export let ranking2026 =
     "nom": "MARTEL Charlotte",
     "points": 16,
     "nbCourses": 1,
-    "rang": 78,
+    "rang": 80,
     "ptMoy": 16
   },
   {
@@ -20657,16 +21666,7 @@ export let ranking2026 =
     "nom": "ROVELLO Alison",
     "points": 16,
     "nbCourses": 1,
-    "rang": 79,
-    "ptMoy": 16
-  },
-  {
-    "num_athlete": 3094098,
-    "categorie": "SE+F",
-    "nom": "THIBAULT Chloe",
-    "points": 16,
-    "nbCourses": 1,
-    "rang": 80,
+    "rang": 81,
     "ptMoy": 16
   },
   {
@@ -20675,7 +21675,7 @@ export let ranking2026 =
     "nom": "LAVERDURE Chloe",
     "points": 16,
     "nbCourses": 1,
-    "rang": 81,
+    "rang": 82,
     "ptMoy": 16
   },
   {
@@ -20684,7 +21684,7 @@ export let ranking2026 =
     "nom": "BOAN Camille",
     "points": 16,
     "nbCourses": 1,
-    "rang": 82,
+    "rang": 83,
     "ptMoy": 16
   },
   {
@@ -20693,7 +21693,7 @@ export let ranking2026 =
     "nom": "DEWELDE Tiffanie",
     "points": 16,
     "nbCourses": 1,
-    "rang": 83,
+    "rang": 84,
     "ptMoy": 16
   },
   {
@@ -20702,7 +21702,7 @@ export let ranking2026 =
     "nom": "JOSSELIN Salome",
     "points": 16,
     "nbCourses": 1,
-    "rang": 84,
+    "rang": 85,
     "ptMoy": 16
   },
   {
@@ -20711,7 +21711,7 @@ export let ranking2026 =
     "nom": "BACCHUS Sacha",
     "points": 16,
     "nbCourses": 1,
-    "rang": 85,
+    "rang": 86,
     "ptMoy": 16
   },
   {
@@ -20720,7 +21720,7 @@ export let ranking2026 =
     "nom": "BAUDRILLARD Chloe",
     "points": 14,
     "nbCourses": 1,
-    "rang": 86,
+    "rang": 87,
     "ptMoy": 14
   },
   {
@@ -20729,7 +21729,16 @@ export let ranking2026 =
     "nom": "THORN Laura",
     "points": 14,
     "nbCourses": 1,
-    "rang": 87,
+    "rang": 88,
+    "ptMoy": 14
+  },
+  {
+    "num_athlete": 3657853,
+    "categorie": "SE+F",
+    "nom": "MOREIRA Lea",
+    "points": 14,
+    "nbCourses": 1,
+    "rang": 89,
     "ptMoy": 14
   },
   {
@@ -20738,7 +21747,7 @@ export let ranking2026 =
     "nom": "GIACOMINI Mathilde",
     "points": 14,
     "nbCourses": 1,
-    "rang": 88,
+    "rang": 90,
     "ptMoy": 14
   },
   {
@@ -20747,7 +21756,7 @@ export let ranking2026 =
     "nom": "BATY Melissa",
     "points": 14,
     "nbCourses": 1,
-    "rang": 89,
+    "rang": 91,
     "ptMoy": 14
   },
   {
@@ -20756,16 +21765,7 @@ export let ranking2026 =
     "nom": "NOIRANT Marine",
     "points": 12,
     "nbCourses": 1,
-    "rang": 90,
-    "ptMoy": 12
-  },
-  {
-    "num_athlete": 2574585,
-    "categorie": "SE+F",
-    "nom": "ROETTGER Manon",
-    "points": 12,
-    "nbCourses": 1,
-    "rang": 91,
+    "rang": 92,
     "ptMoy": 12
   },
   {
@@ -20774,7 +21774,7 @@ export let ranking2026 =
     "nom": "CHATILLON Zoe",
     "points": 12,
     "nbCourses": 1,
-    "rang": 92,
+    "rang": 93,
     "ptMoy": 12
   },
   {
@@ -20783,7 +21783,7 @@ export let ranking2026 =
     "nom": "MIETTE Amandine",
     "points": 12,
     "nbCourses": 1,
-    "rang": 93,
+    "rang": 94,
     "ptMoy": 12
   },
   {
@@ -20792,7 +21792,7 @@ export let ranking2026 =
     "nom": "MANDELLI Chloe",
     "points": 12,
     "nbCourses": 1,
-    "rang": 94,
+    "rang": 95,
     "ptMoy": 12
   },
   {
@@ -20801,7 +21801,7 @@ export let ranking2026 =
     "nom": "CAPITAINE Celia",
     "points": 10,
     "nbCourses": 1,
-    "rang": 95,
+    "rang": 96,
     "ptMoy": 10
   },
   {
@@ -20810,7 +21810,7 @@ export let ranking2026 =
     "nom": "RAGUET Malicia",
     "points": 10,
     "nbCourses": 1,
-    "rang": 96,
+    "rang": 97,
     "ptMoy": 10
   },
   {
@@ -20819,7 +21819,7 @@ export let ranking2026 =
     "nom": "PLIER Aude",
     "points": 8,
     "nbCourses": 1,
-    "rang": 97,
+    "rang": 98,
     "ptMoy": 8
   },
   {
@@ -20828,7 +21828,7 @@ export let ranking2026 =
     "nom": "FERREIRA Fanny",
     "points": 8,
     "nbCourses": 1,
-    "rang": 98,
+    "rang": 99,
     "ptMoy": 8
   },
   {
@@ -20837,7 +21837,7 @@ export let ranking2026 =
     "nom": "VALENTE Laurine",
     "points": 8,
     "nbCourses": 1,
-    "rang": 99,
+    "rang": 100,
     "ptMoy": 8
   },
   {
@@ -20846,8 +21846,17 @@ export let ranking2026 =
     "nom": "LAURENT Maud",
     "points": 4,
     "nbCourses": 1,
-    "rang": 100,
+    "rang": 101,
     "ptMoy": 4
+  },
+  {
+    "num_athlete": 3583410,
+    "categorie": "TCF",
+    "nom": "BATTISTIN Kelly",
+    "points": 123,
+    "nbCourses": 4,
+    "rang": 1,
+    "ptMoy": 30.8
   },
   {
     "num_athlete": 1824100,
@@ -20855,7 +21864,7 @@ export let ranking2026 =
     "nom": "DE AMORIN Lisa",
     "points": 122,
     "nbCourses": 4,
-    "rang": 1,
+    "rang": 2,
     "ptMoy": 30.5
   },
   {
@@ -20864,17 +21873,8 @@ export let ranking2026 =
     "nom": "LEPAGE Delphine",
     "points": 108,
     "nbCourses": 5,
-    "rang": 2,
-    "ptMoy": 21.6
-  },
-  {
-    "num_athlete": 3583410,
-    "categorie": "TCF",
-    "nom": "BATTISTIN Kelly",
-    "points": 95,
-    "nbCourses": 3,
     "rang": 3,
-    "ptMoy": 31.7
+    "ptMoy": 21.6
   },
   {
     "num_athlete": 923299,
@@ -21021,12 +22021,21 @@ export let ranking2026 =
     "ptMoy": 27
   },
   {
+    "num_athlete": 2021871,
+    "categorie": "TCF",
+    "nom": "LAIRE Perrine",
+    "points": 53,
+    "nbCourses": 3,
+    "rang": 20,
+    "ptMoy": 17.7
+  },
+  {
     "num_athlete": 3209400,
     "categorie": "TCF",
     "nom": "MARTINEZ Maeva",
     "points": 52,
     "nbCourses": 3,
-    "rang": 20,
+    "rang": 21,
     "ptMoy": 17.3
   },
   {
@@ -21035,7 +22044,7 @@ export let ranking2026 =
     "nom": "SILVESTRE Claire",
     "points": 51,
     "nbCourses": 2,
-    "rang": 21,
+    "rang": 22,
     "ptMoy": 25.5
   },
   {
@@ -21044,7 +22053,7 @@ export let ranking2026 =
     "nom": "MENDES Melodie",
     "points": 47,
     "nbCourses": 2,
-    "rang": 22,
+    "rang": 23,
     "ptMoy": 23.5
   },
   {
@@ -21053,8 +22062,17 @@ export let ranking2026 =
     "nom": "LASNIER Aurore",
     "points": 46,
     "nbCourses": 3,
-    "rang": 23,
+    "rang": 24,
     "ptMoy": 15.3
+  },
+  {
+    "num_athlete": 2338251,
+    "categorie": "TCF",
+    "nom": "LEPRETRE Victoria",
+    "points": 45,
+    "nbCourses": 2,
+    "rang": 25,
+    "ptMoy": 22.5
   },
   {
     "num_athlete": 155416,
@@ -21062,7 +22080,7 @@ export let ranking2026 =
     "nom": "RABATE LANDMANN Celine",
     "points": 44,
     "nbCourses": 2,
-    "rang": 24,
+    "rang": 26,
     "ptMoy": 22
   },
   {
@@ -21071,8 +22089,17 @@ export let ranking2026 =
     "nom": "CREPEAUX Amandine",
     "points": 44,
     "nbCourses": 2,
-    "rang": 25,
+    "rang": 27,
     "ptMoy": 22
+  },
+  {
+    "num_athlete": 2456600,
+    "categorie": "TCF",
+    "nom": "MAGONET Lola",
+    "points": 44,
+    "nbCourses": 3,
+    "rang": 28,
+    "ptMoy": 14.7
   },
   {
     "num_athlete": 3443401,
@@ -21080,7 +22107,7 @@ export let ranking2026 =
     "nom": "DOMINE Marine",
     "points": 44,
     "nbCourses": 2,
-    "rang": 26,
+    "rang": 29,
     "ptMoy": 22
   },
   {
@@ -21089,7 +22116,7 @@ export let ranking2026 =
     "nom": "BRIANZA Aurelie",
     "points": 42,
     "nbCourses": 2,
-    "rang": 27,
+    "rang": 30,
     "ptMoy": 21
   },
   {
@@ -21098,7 +22125,7 @@ export let ranking2026 =
     "nom": "MICHELS Stephanie",
     "points": 38,
     "nbCourses": 2,
-    "rang": 28,
+    "rang": 31,
     "ptMoy": 19
   },
   {
@@ -21107,7 +22134,7 @@ export let ranking2026 =
     "nom": "LORE Cassandre",
     "points": 38,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 32,
     "ptMoy": 19
   },
   {
@@ -21116,7 +22143,7 @@ export let ranking2026 =
     "nom": "RAHIER Liesenka",
     "points": 36,
     "nbCourses": 2,
-    "rang": 30,
+    "rang": 33,
     "ptMoy": 18
   },
   {
@@ -21125,7 +22152,7 @@ export let ranking2026 =
     "nom": "DEQUENNE Jennifer",
     "points": 36,
     "nbCourses": 2,
-    "rang": 31,
+    "rang": 34,
     "ptMoy": 18
   },
   {
@@ -21134,7 +22161,7 @@ export let ranking2026 =
     "nom": "REMY Lucie",
     "points": 36,
     "nbCourses": 2,
-    "rang": 32,
+    "rang": 35,
     "ptMoy": 18
   },
   {
@@ -21143,7 +22170,7 @@ export let ranking2026 =
     "nom": "BAILLY Morgane",
     "points": 34,
     "nbCourses": 2,
-    "rang": 33,
+    "rang": 36,
     "ptMoy": 17
   },
   {
@@ -21152,7 +22179,7 @@ export let ranking2026 =
     "nom": "GUELASSE Jeanne",
     "points": 34,
     "nbCourses": 2,
-    "rang": 34,
+    "rang": 37,
     "ptMoy": 17
   },
   {
@@ -21161,7 +22188,7 @@ export let ranking2026 =
     "nom": "GOUPILLEAU Emmanuelle",
     "points": 34,
     "nbCourses": 2,
-    "rang": 35,
+    "rang": 38,
     "ptMoy": 17
   },
   {
@@ -21170,7 +22197,7 @@ export let ranking2026 =
     "nom": "PAYER Camelia",
     "points": 32,
     "nbCourses": 4,
-    "rang": 36,
+    "rang": 39,
     "ptMoy": 8
   },
   {
@@ -21179,7 +22206,7 @@ export let ranking2026 =
     "nom": "HIDRIO Morgane",
     "points": 32,
     "nbCourses": 2,
-    "rang": 37,
+    "rang": 40,
     "ptMoy": 16
   },
   {
@@ -21188,7 +22215,7 @@ export let ranking2026 =
     "nom": "GROSDIDIER Lucie",
     "points": 32,
     "nbCourses": 2,
-    "rang": 38,
+    "rang": 41,
     "ptMoy": 16
   },
   {
@@ -21197,7 +22224,16 @@ export let ranking2026 =
     "nom": "LALLEMENT Perrine",
     "points": 32,
     "nbCourses": 2,
-    "rang": 39,
+    "rang": 42,
+    "ptMoy": 16
+  },
+  {
+    "num_athlete": 850154,
+    "categorie": "TCF",
+    "nom": "LASALLE Emilie",
+    "points": 32,
+    "nbCourses": 2,
+    "rang": 43,
     "ptMoy": 16
   },
   {
@@ -21206,7 +22242,7 @@ export let ranking2026 =
     "nom": "SIMON Aurelie",
     "points": 30,
     "nbCourses": 2,
-    "rang": 40,
+    "rang": 44,
     "ptMoy": 15
   },
   {
@@ -21215,7 +22251,7 @@ export let ranking2026 =
     "nom": "KLANECEK Delphine",
     "points": 30,
     "nbCourses": 1,
-    "rang": 41,
+    "rang": 45,
     "ptMoy": 30
   },
   {
@@ -21224,7 +22260,7 @@ export let ranking2026 =
     "nom": "HAMEL Zoe",
     "points": 30,
     "nbCourses": 1,
-    "rang": 42,
+    "rang": 46,
     "ptMoy": 30
   },
   {
@@ -21233,7 +22269,7 @@ export let ranking2026 =
     "nom": "CHENNANE Dihya",
     "points": 30,
     "nbCourses": 2,
-    "rang": 43,
+    "rang": 47,
     "ptMoy": 15
   },
   {
@@ -21242,7 +22278,7 @@ export let ranking2026 =
     "nom": "PREVOST Kathy",
     "points": 28,
     "nbCourses": 2,
-    "rang": 44,
+    "rang": 48,
     "ptMoy": 14
   },
   {
@@ -21251,17 +22287,17 @@ export let ranking2026 =
     "nom": "LECHENE Helene",
     "points": 28,
     "nbCourses": 2,
-    "rang": 45,
+    "rang": 49,
     "ptMoy": 14
   },
   {
-    "num_athlete": 2021871,
+    "num_athlete": 3461809,
     "categorie": "TCF",
-    "nom": "LAIRE Perrine",
-    "points": 27,
+    "nom": "COLAS Elodie",
+    "points": 28,
     "nbCourses": 2,
-    "rang": 46,
-    "ptMoy": 13.5
+    "rang": 50,
+    "ptMoy": 14
   },
   {
     "num_athlete": 1842991,
@@ -21269,7 +22305,7 @@ export let ranking2026 =
     "nom": "BONNEVIE Alisee",
     "points": 26,
     "nbCourses": 2,
-    "rang": 47,
+    "rang": 51,
     "ptMoy": 13
   },
   {
@@ -21278,17 +22314,8 @@ export let ranking2026 =
     "nom": "FERLIN Alizee",
     "points": 26,
     "nbCourses": 1,
-    "rang": 48,
+    "rang": 52,
     "ptMoy": 26
-  },
-  {
-    "num_athlete": 2456600,
-    "categorie": "TCF",
-    "nom": "MAGONET Lola",
-    "points": 26,
-    "nbCourses": 2,
-    "rang": 49,
-    "ptMoy": 13
   },
   {
     "num_athlete": 2779581,
@@ -21296,7 +22323,7 @@ export let ranking2026 =
     "nom": "MAILFERT Elsa",
     "points": 26,
     "nbCourses": 2,
-    "rang": 50,
+    "rang": 53,
     "ptMoy": 13
   },
   {
@@ -21305,7 +22332,7 @@ export let ranking2026 =
     "nom": "RAULET Alizee",
     "points": 26,
     "nbCourses": 1,
-    "rang": 51,
+    "rang": 54,
     "ptMoy": 26
   },
   {
@@ -21314,7 +22341,7 @@ export let ranking2026 =
     "nom": "RENAUX Amandine",
     "points": 26,
     "nbCourses": 2,
-    "rang": 52,
+    "rang": 55,
     "ptMoy": 13
   },
   {
@@ -21323,7 +22350,7 @@ export let ranking2026 =
     "nom": "MARTIN Laurie",
     "points": 26,
     "nbCourses": 2,
-    "rang": 53,
+    "rang": 56,
     "ptMoy": 13
   },
   {
@@ -21332,7 +22359,7 @@ export let ranking2026 =
     "nom": "DE KOCKER Delphine",
     "points": 26,
     "nbCourses": 3,
-    "rang": 54,
+    "rang": 57,
     "ptMoy": 8.7
   },
   {
@@ -21341,7 +22368,7 @@ export let ranking2026 =
     "nom": "PINHEIRO Ambre",
     "points": 24,
     "nbCourses": 2,
-    "rang": 55,
+    "rang": 58,
     "ptMoy": 12
   },
   {
@@ -21350,7 +22377,7 @@ export let ranking2026 =
     "nom": "BON Angelique",
     "points": 24,
     "nbCourses": 2,
-    "rang": 56,
+    "rang": 59,
     "ptMoy": 12
   },
   {
@@ -21359,7 +22386,7 @@ export let ranking2026 =
     "nom": "TINOT Carine",
     "points": 24,
     "nbCourses": 2,
-    "rang": 57,
+    "rang": 60,
     "ptMoy": 12
   },
   {
@@ -21368,7 +22395,7 @@ export let ranking2026 =
     "nom": "LHOMOY Armelle",
     "points": 22,
     "nbCourses": 2,
-    "rang": 58,
+    "rang": 61,
     "ptMoy": 11
   },
   {
@@ -21377,7 +22404,7 @@ export let ranking2026 =
     "nom": "SERPE Milena",
     "points": 22,
     "nbCourses": 1,
-    "rang": 59,
+    "rang": 62,
     "ptMoy": 22
   },
   {
@@ -21386,7 +22413,7 @@ export let ranking2026 =
     "nom": "COSSARDEAUX Mayline",
     "points": 22,
     "nbCourses": 1,
-    "rang": 60,
+    "rang": 63,
     "ptMoy": 22
   },
   {
@@ -21395,7 +22422,7 @@ export let ranking2026 =
     "nom": "TIBERIO Ines",
     "points": 22,
     "nbCourses": 1,
-    "rang": 61,
+    "rang": 64,
     "ptMoy": 22
   },
   {
@@ -21404,7 +22431,7 @@ export let ranking2026 =
     "nom": "LAGASSE Tifanie",
     "points": 22,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 65,
     "ptMoy": 22
   },
   {
@@ -21413,7 +22440,7 @@ export let ranking2026 =
     "nom": "SOEDER Elodie",
     "points": 22,
     "nbCourses": 1,
-    "rang": 63,
+    "rang": 66,
     "ptMoy": 22
   },
   {
@@ -21422,17 +22449,8 @@ export let ranking2026 =
     "nom": "MARTIN Marie-Claude",
     "points": 22,
     "nbCourses": 3,
-    "rang": 64,
+    "rang": 67,
     "ptMoy": 7.3
-  },
-  {
-    "num_athlete": 2338251,
-    "categorie": "TCF",
-    "nom": "LEPRETRE Victoria",
-    "points": 21,
-    "nbCourses": 1,
-    "rang": 65,
-    "ptMoy": 21
   },
   {
     "num_athlete": 1788888,
@@ -21440,7 +22458,7 @@ export let ranking2026 =
     "nom": "CHAMBERLIN Solene",
     "points": 20,
     "nbCourses": 1,
-    "rang": 66,
+    "rang": 68,
     "ptMoy": 20
   },
   {
@@ -21449,7 +22467,7 @@ export let ranking2026 =
     "nom": "WUILBERCQ Amelie",
     "points": 20,
     "nbCourses": 1,
-    "rang": 67,
+    "rang": 69,
     "ptMoy": 20
   },
   {
@@ -21458,7 +22476,7 @@ export let ranking2026 =
     "nom": "NADIF Assia",
     "points": 20,
     "nbCourses": 1,
-    "rang": 68,
+    "rang": 70,
     "ptMoy": 20
   },
   {
@@ -21467,7 +22485,7 @@ export let ranking2026 =
     "nom": "GUILLEMIN Emma",
     "points": 20,
     "nbCourses": 1,
-    "rang": 69,
+    "rang": 71,
     "ptMoy": 20
   },
   {
@@ -21476,7 +22494,7 @@ export let ranking2026 =
     "nom": "OUDIN Emy",
     "points": 20,
     "nbCourses": 1,
-    "rang": 70,
+    "rang": 72,
     "ptMoy": 20
   },
   {
@@ -21485,7 +22503,7 @@ export let ranking2026 =
     "nom": "COLINET Claire",
     "points": 20,
     "nbCourses": 1,
-    "rang": 71,
+    "rang": 73,
     "ptMoy": 20
   },
   {
@@ -21494,8 +22512,17 @@ export let ranking2026 =
     "nom": "MILLE Agathe",
     "points": 18,
     "nbCourses": 1,
-    "rang": 72,
+    "rang": 74,
     "ptMoy": 18
+  },
+  {
+    "num_athlete": 1692104,
+    "categorie": "TCF",
+    "nom": "SQUEVIN Claire",
+    "points": 18,
+    "nbCourses": 2,
+    "rang": 75,
+    "ptMoy": 9
   },
   {
     "num_athlete": 1700669,
@@ -21503,7 +22530,7 @@ export let ranking2026 =
     "nom": "NIETHEN Caroline",
     "points": 18,
     "nbCourses": 1,
-    "rang": 73,
+    "rang": 76,
     "ptMoy": 18
   },
   {
@@ -21512,7 +22539,7 @@ export let ranking2026 =
     "nom": "DASNOY Sophie",
     "points": 18,
     "nbCourses": 2,
-    "rang": 74,
+    "rang": 77,
     "ptMoy": 9
   },
   {
@@ -21521,7 +22548,7 @@ export let ranking2026 =
     "nom": "DEBOUT Fanny",
     "points": 18,
     "nbCourses": 1,
-    "rang": 75,
+    "rang": 78,
     "ptMoy": 18
   },
   {
@@ -21530,7 +22557,7 @@ export let ranking2026 =
     "nom": "DA SILVA Manon",
     "points": 18,
     "nbCourses": 1,
-    "rang": 76,
+    "rang": 79,
     "ptMoy": 18
   },
   {
@@ -21539,7 +22566,7 @@ export let ranking2026 =
     "nom": "NADIF Sara",
     "points": 18,
     "nbCourses": 1,
-    "rang": 77,
+    "rang": 80,
     "ptMoy": 18
   },
   {
@@ -21548,7 +22575,7 @@ export let ranking2026 =
     "nom": "CARON Alicia",
     "points": 18,
     "nbCourses": 1,
-    "rang": 78,
+    "rang": 81,
     "ptMoy": 18
   },
   {
@@ -21557,7 +22584,7 @@ export let ranking2026 =
     "nom": "COLLINET Coralie-Anne",
     "points": 18,
     "nbCourses": 1,
-    "rang": 79,
+    "rang": 82,
     "ptMoy": 18
   },
   {
@@ -21566,7 +22593,7 @@ export let ranking2026 =
     "nom": "BRICAU Anne-Laure",
     "points": 18,
     "nbCourses": 1,
-    "rang": 80,
+    "rang": 83,
     "ptMoy": 18
   },
   {
@@ -21575,7 +22602,7 @@ export let ranking2026 =
     "nom": "COUTEL Clara",
     "points": 18,
     "nbCourses": 1,
-    "rang": 81,
+    "rang": 84,
     "ptMoy": 18
   },
   {
@@ -21584,7 +22611,7 @@ export let ranking2026 =
     "nom": "RICAULT Maely",
     "points": 18,
     "nbCourses": 1,
-    "rang": 82,
+    "rang": 85,
     "ptMoy": 18
   },
   {
@@ -21593,7 +22620,7 @@ export let ranking2026 =
     "nom": "BRIET Vanessa",
     "points": 18,
     "nbCourses": 1,
-    "rang": 83,
+    "rang": 86,
     "ptMoy": 18
   },
   {
@@ -21602,7 +22629,7 @@ export let ranking2026 =
     "nom": "FONTAINE Manon",
     "points": 18,
     "nbCourses": 1,
-    "rang": 84,
+    "rang": 87,
     "ptMoy": 18
   },
   {
@@ -21611,7 +22638,7 @@ export let ranking2026 =
     "nom": "GERARDIN Beatrice",
     "points": 18,
     "nbCourses": 1,
-    "rang": 85,
+    "rang": 88,
     "ptMoy": 18
   },
   {
@@ -21620,7 +22647,7 @@ export let ranking2026 =
     "nom": "DEPIERREUX Nathalie",
     "points": 18,
     "nbCourses": 1,
-    "rang": 86,
+    "rang": 89,
     "ptMoy": 18
   },
   {
@@ -21629,7 +22656,7 @@ export let ranking2026 =
     "nom": "GOURDET Marylene",
     "points": 16,
     "nbCourses": 1,
-    "rang": 87,
+    "rang": 90,
     "ptMoy": 16
   },
   {
@@ -21638,7 +22665,7 @@ export let ranking2026 =
     "nom": "MOUCHEL Melanie",
     "points": 16,
     "nbCourses": 1,
-    "rang": 88,
+    "rang": 91,
     "ptMoy": 16
   },
   {
@@ -21647,7 +22674,7 @@ export let ranking2026 =
     "nom": "GARNIER Chloe",
     "points": 16,
     "nbCourses": 1,
-    "rang": 89,
+    "rang": 92,
     "ptMoy": 16
   },
   {
@@ -21656,7 +22683,7 @@ export let ranking2026 =
     "nom": "NAUDEAU Emmanuelle",
     "points": 16,
     "nbCourses": 1,
-    "rang": 90,
+    "rang": 93,
     "ptMoy": 16
   },
   {
@@ -21665,7 +22692,7 @@ export let ranking2026 =
     "nom": "INGLESE-LORENA Sandra",
     "points": 16,
     "nbCourses": 1,
-    "rang": 91,
+    "rang": 94,
     "ptMoy": 16
   },
   {
@@ -21674,7 +22701,7 @@ export let ranking2026 =
     "nom": "MARLETTE Margaux",
     "points": 16,
     "nbCourses": 1,
-    "rang": 92,
+    "rang": 95,
     "ptMoy": 16
   },
   {
@@ -21683,7 +22710,7 @@ export let ranking2026 =
     "nom": "LEGROS Gaelle",
     "points": 16,
     "nbCourses": 2,
-    "rang": 93,
+    "rang": 96,
     "ptMoy": 8
   },
   {
@@ -21692,7 +22719,7 @@ export let ranking2026 =
     "nom": "LAUNOIS Caroline",
     "points": 16,
     "nbCourses": 1,
-    "rang": 94,
+    "rang": 97,
     "ptMoy": 16
   },
   {
@@ -21701,7 +22728,7 @@ export let ranking2026 =
     "nom": "MABILLON Marine",
     "points": 16,
     "nbCourses": 1,
-    "rang": 95,
+    "rang": 98,
     "ptMoy": 16
   },
   {
@@ -21710,7 +22737,7 @@ export let ranking2026 =
     "nom": "CLAUDE Marine",
     "points": 16,
     "nbCourses": 1,
-    "rang": 96,
+    "rang": 99,
     "ptMoy": 16
   },
   {
@@ -21719,7 +22746,7 @@ export let ranking2026 =
     "nom": "GRONDIN Stephanie",
     "points": 16,
     "nbCourses": 1,
-    "rang": 97,
+    "rang": 100,
     "ptMoy": 16
   },
   {
@@ -21728,7 +22755,7 @@ export let ranking2026 =
     "nom": "BERTRAND Marion",
     "points": 16,
     "nbCourses": 2,
-    "rang": 98,
+    "rang": 101,
     "ptMoy": 8
   },
   {
@@ -21737,7 +22764,16 @@ export let ranking2026 =
     "nom": "RENAUDIN Margot",
     "points": 16,
     "nbCourses": 1,
-    "rang": 99,
+    "rang": 102,
+    "ptMoy": 16
+  },
+  {
+    "num_athlete": 4736961,
+    "categorie": "TCF",
+    "nom": "CAPUANO Agnes",
+    "points": 16,
+    "nbCourses": 1,
+    "rang": 103,
     "ptMoy": 16
   },
   {
@@ -21746,7 +22782,7 @@ export let ranking2026 =
     "nom": "RODENMACHER Alexandra",
     "points": 16,
     "nbCourses": 2,
-    "rang": 100,
+    "rang": 104,
     "ptMoy": 8
   },
   {
@@ -21755,7 +22791,7 @@ export let ranking2026 =
     "nom": "MARCHAND Laetitia",
     "points": 16,
     "nbCourses": 1,
-    "rang": 101,
+    "rang": 105,
     "ptMoy": 16
   },
   {
@@ -21764,7 +22800,7 @@ export let ranking2026 =
     "nom": "BACCHUS Sacha",
     "points": 16,
     "nbCourses": 1,
-    "rang": 102,
+    "rang": 106,
     "ptMoy": 16
   },
   {
@@ -21773,7 +22809,7 @@ export let ranking2026 =
     "nom": "HENRY Myriam",
     "points": 14,
     "nbCourses": 1,
-    "rang": 103,
+    "rang": 107,
     "ptMoy": 14
   },
   {
@@ -21782,7 +22818,7 @@ export let ranking2026 =
     "nom": "MOREAU Marie-Claire",
     "points": 14,
     "nbCourses": 1,
-    "rang": 104,
+    "rang": 108,
     "ptMoy": 14
   },
   {
@@ -21791,7 +22827,7 @@ export let ranking2026 =
     "nom": "VIERS Thais",
     "points": 14,
     "nbCourses": 1,
-    "rang": 105,
+    "rang": 109,
     "ptMoy": 14
   },
   {
@@ -21800,7 +22836,7 @@ export let ranking2026 =
     "nom": "GUEPE Marion",
     "points": 14,
     "nbCourses": 1,
-    "rang": 106,
+    "rang": 110,
     "ptMoy": 14
   },
   {
@@ -21809,7 +22845,16 @@ export let ranking2026 =
     "nom": "MARTEL Charlotte",
     "points": 14,
     "nbCourses": 1,
-    "rang": 107,
+    "rang": 111,
+    "ptMoy": 14
+  },
+  {
+    "num_athlete": 2938884,
+    "categorie": "TCF",
+    "nom": "COURT Cindy",
+    "points": 14,
+    "nbCourses": 1,
+    "rang": 112,
     "ptMoy": 14
   },
   {
@@ -21818,7 +22863,7 @@ export let ranking2026 =
     "nom": "DUPONT Emmanuelle",
     "points": 14,
     "nbCourses": 1,
-    "rang": 108,
+    "rang": 113,
     "ptMoy": 14
   },
   {
@@ -21827,7 +22872,7 @@ export let ranking2026 =
     "nom": "LEFEVRE Melanie",
     "points": 14,
     "nbCourses": 1,
-    "rang": 109,
+    "rang": 114,
     "ptMoy": 14
   },
   {
@@ -21836,7 +22881,7 @@ export let ranking2026 =
     "nom": "JACQUART Lise",
     "points": 14,
     "nbCourses": 1,
-    "rang": 110,
+    "rang": 115,
     "ptMoy": 14
   },
   {
@@ -21845,7 +22890,7 @@ export let ranking2026 =
     "nom": "TRIGALLEZ Louna",
     "points": 14,
     "nbCourses": 1,
-    "rang": 111,
+    "rang": 116,
     "ptMoy": 14
   },
   {
@@ -21854,7 +22899,7 @@ export let ranking2026 =
     "nom": "BILLARD Dominique",
     "points": 14,
     "nbCourses": 1,
-    "rang": 112,
+    "rang": 117,
     "ptMoy": 14
   },
   {
@@ -21863,7 +22908,7 @@ export let ranking2026 =
     "nom": "KASPEROWICZ Nathalie",
     "points": 12,
     "nbCourses": 1,
-    "rang": 113,
+    "rang": 118,
     "ptMoy": 12
   },
   {
@@ -21872,7 +22917,7 @@ export let ranking2026 =
     "nom": "FONDER Anita",
     "points": 12,
     "nbCourses": 1,
-    "rang": 114,
+    "rang": 119,
     "ptMoy": 12
   },
   {
@@ -21881,7 +22926,7 @@ export let ranking2026 =
     "nom": "GODART Marjolaine",
     "points": 12,
     "nbCourses": 1,
-    "rang": 115,
+    "rang": 120,
     "ptMoy": 12
   },
   {
@@ -21890,7 +22935,7 @@ export let ranking2026 =
     "nom": "LEGROUX Blandine",
     "points": 12,
     "nbCourses": 1,
-    "rang": 116,
+    "rang": 121,
     "ptMoy": 12
   },
   {
@@ -21899,7 +22944,7 @@ export let ranking2026 =
     "nom": "PELLERIN Linda",
     "points": 12,
     "nbCourses": 1,
-    "rang": 117,
+    "rang": 122,
     "ptMoy": 12
   },
   {
@@ -21908,7 +22953,7 @@ export let ranking2026 =
     "nom": "BRICHET Lea",
     "points": 12,
     "nbCourses": 1,
-    "rang": 118,
+    "rang": 123,
     "ptMoy": 12
   },
   {
@@ -21917,7 +22962,7 @@ export let ranking2026 =
     "nom": "PAULET Juliette",
     "points": 12,
     "nbCourses": 1,
-    "rang": 119,
+    "rang": 124,
     "ptMoy": 12
   },
   {
@@ -21926,7 +22971,7 @@ export let ranking2026 =
     "nom": "PINOT Laure",
     "points": 12,
     "nbCourses": 1,
-    "rang": 120,
+    "rang": 125,
     "ptMoy": 12
   },
   {
@@ -21935,7 +22980,7 @@ export let ranking2026 =
     "nom": "DISCRIT Juliette",
     "points": 12,
     "nbCourses": 1,
-    "rang": 121,
+    "rang": 126,
     "ptMoy": 12
   },
   {
@@ -21944,7 +22989,7 @@ export let ranking2026 =
     "nom": "RENOLLET Clemence",
     "points": 12,
     "nbCourses": 1,
-    "rang": 122,
+    "rang": 127,
     "ptMoy": 12
   },
   {
@@ -21953,7 +22998,7 @@ export let ranking2026 =
     "nom": "LAVERDURE Chloe",
     "points": 12,
     "nbCourses": 1,
-    "rang": 123,
+    "rang": 128,
     "ptMoy": 12
   },
   {
@@ -21962,7 +23007,7 @@ export let ranking2026 =
     "nom": "MORGEON Vanessa",
     "points": 12,
     "nbCourses": 1,
-    "rang": 124,
+    "rang": 129,
     "ptMoy": 12
   },
   {
@@ -21971,7 +23016,7 @@ export let ranking2026 =
     "nom": "GODART Elodie",
     "points": 10,
     "nbCourses": 1,
-    "rang": 125,
+    "rang": 130,
     "ptMoy": 10
   },
   {
@@ -21980,7 +23025,7 @@ export let ranking2026 =
     "nom": "SINDIC Corinne",
     "points": 10,
     "nbCourses": 1,
-    "rang": 126,
+    "rang": 131,
     "ptMoy": 10
   },
   {
@@ -21989,7 +23034,7 @@ export let ranking2026 =
     "nom": "GLOD Sandrine",
     "points": 10,
     "nbCourses": 1,
-    "rang": 127,
+    "rang": 132,
     "ptMoy": 10
   },
   {
@@ -21998,7 +23043,7 @@ export let ranking2026 =
     "nom": "DAUMONT Laurence",
     "points": 10,
     "nbCourses": 1,
-    "rang": 128,
+    "rang": 133,
     "ptMoy": 10
   },
   {
@@ -22007,7 +23052,7 @@ export let ranking2026 =
     "nom": "CHARBONNIER Virginie",
     "points": 10,
     "nbCourses": 1,
-    "rang": 129,
+    "rang": 134,
     "ptMoy": 10
   },
   {
@@ -22016,7 +23061,7 @@ export let ranking2026 =
     "nom": "RAGUET Valerie",
     "points": 10,
     "nbCourses": 1,
-    "rang": 130,
+    "rang": 135,
     "ptMoy": 10
   },
   {
@@ -22025,7 +23070,16 @@ export let ranking2026 =
     "nom": "GUILLEMART Lucie",
     "points": 10,
     "nbCourses": 1,
-    "rang": 131,
+    "rang": 136,
+    "ptMoy": 10
+  },
+  {
+    "num_athlete": 3094098,
+    "categorie": "TCF",
+    "nom": "THIBAULT Chloe",
+    "points": 10,
+    "nbCourses": 1,
+    "rang": 137,
     "ptMoy": 10
   },
   {
@@ -22034,7 +23088,7 @@ export let ranking2026 =
     "nom": "ERNEST Cecile",
     "points": 10,
     "nbCourses": 1,
-    "rang": 132,
+    "rang": 138,
     "ptMoy": 10
   },
   {
@@ -22043,16 +23097,7 @@ export let ranking2026 =
     "nom": "DELIRE Laure",
     "points": 10,
     "nbCourses": 1,
-    "rang": 133,
-    "ptMoy": 10
-  },
-  {
-    "num_athlete": 850154,
-    "categorie": "TCF",
-    "nom": "LASALLE Emilie",
-    "points": 10,
-    "nbCourses": 1,
-    "rang": 134,
+    "rang": 139,
     "ptMoy": 10
   },
   {
@@ -22061,7 +23106,7 @@ export let ranking2026 =
     "nom": "GILLET Anais",
     "points": 10,
     "nbCourses": 1,
-    "rang": 135,
+    "rang": 140,
     "ptMoy": 10
   },
   {
@@ -22070,7 +23115,7 @@ export let ranking2026 =
     "nom": "GRAVILLE Laura",
     "points": 8,
     "nbCourses": 1,
-    "rang": 136,
+    "rang": 141,
     "ptMoy": 8
   },
   {
@@ -22079,7 +23124,7 @@ export let ranking2026 =
     "nom": "NICOLAY Christelle",
     "points": 8,
     "nbCourses": 1,
-    "rang": 137,
+    "rang": 142,
     "ptMoy": 8
   },
   {
@@ -22088,7 +23133,7 @@ export let ranking2026 =
     "nom": "COLSOULLE Maud",
     "points": 8,
     "nbCourses": 1,
-    "rang": 138,
+    "rang": 143,
     "ptMoy": 8
   },
   {
@@ -22097,7 +23142,7 @@ export let ranking2026 =
     "nom": "FANTI Murielle",
     "points": 8,
     "nbCourses": 1,
-    "rang": 139,
+    "rang": 144,
     "ptMoy": 8
   },
   {
@@ -22106,7 +23151,7 @@ export let ranking2026 =
     "nom": "GORDZIEJ Sophie",
     "points": 8,
     "nbCourses": 1,
-    "rang": 140,
+    "rang": 145,
     "ptMoy": 8
   },
   {
@@ -22115,7 +23160,7 @@ export let ranking2026 =
     "nom": "HEYMAN Severine",
     "points": 8,
     "nbCourses": 1,
-    "rang": 141,
+    "rang": 146,
     "ptMoy": 8
   },
   {
@@ -22124,7 +23169,7 @@ export let ranking2026 =
     "nom": "SCHIPANI Catherine",
     "points": 8,
     "nbCourses": 1,
-    "rang": 142,
+    "rang": 147,
     "ptMoy": 8
   },
   {
@@ -22133,16 +23178,7 @@ export let ranking2026 =
     "nom": "STENGL Corinne",
     "points": 8,
     "nbCourses": 1,
-    "rang": 143,
-    "ptMoy": 8
-  },
-  {
-    "num_athlete": 3461809,
-    "categorie": "TCF",
-    "nom": "COLAS Elodie",
-    "points": 8,
-    "nbCourses": 1,
-    "rang": 144,
+    "rang": 148,
     "ptMoy": 8
   },
   {
@@ -22151,7 +23187,7 @@ export let ranking2026 =
     "nom": "MAJCHER Aurore",
     "points": 8,
     "nbCourses": 1,
-    "rang": 145,
+    "rang": 149,
     "ptMoy": 8
   },
   {
@@ -22160,7 +23196,7 @@ export let ranking2026 =
     "nom": "HAMEL Laurine",
     "points": 8,
     "nbCourses": 1,
-    "rang": 146,
+    "rang": 150,
     "ptMoy": 8
   },
   {
@@ -22169,7 +23205,7 @@ export let ranking2026 =
     "nom": "SAUVAGE Valerie",
     "points": 6,
     "nbCourses": 1,
-    "rang": 147,
+    "rang": 151,
     "ptMoy": 6
   },
   {
@@ -22178,16 +23214,7 @@ export let ranking2026 =
     "nom": "NAUTRE Marie Christine",
     "points": 6,
     "nbCourses": 1,
-    "rang": 148,
-    "ptMoy": 6
-  },
-  {
-    "num_athlete": 1692104,
-    "categorie": "TCF",
-    "nom": "SQUEVIN Claire",
-    "points": 6,
-    "nbCourses": 1,
-    "rang": 149,
+    "rang": 152,
     "ptMoy": 6
   },
   {
@@ -22196,7 +23223,7 @@ export let ranking2026 =
     "nom": "BOUILLET Marion",
     "points": 6,
     "nbCourses": 1,
-    "rang": 150,
+    "rang": 153,
     "ptMoy": 6
   },
   {
@@ -22205,7 +23232,7 @@ export let ranking2026 =
     "nom": "MALCORPS Gladys",
     "points": 6,
     "nbCourses": 1,
-    "rang": 151,
+    "rang": 154,
     "ptMoy": 6
   },
   {
@@ -22214,7 +23241,7 @@ export let ranking2026 =
     "nom": "PIRON Lea",
     "points": 6,
     "nbCourses": 1,
-    "rang": 152,
+    "rang": 155,
     "ptMoy": 6
   },
   {
@@ -22223,7 +23250,7 @@ export let ranking2026 =
     "nom": "PONCELET Cielia",
     "points": 4,
     "nbCourses": 1,
-    "rang": 153,
+    "rang": 156,
     "ptMoy": 4
   },
   {
@@ -22232,7 +23259,7 @@ export let ranking2026 =
     "nom": "PRUDHOMME Magali",
     "points": 4,
     "nbCourses": 1,
-    "rang": 154,
+    "rang": 157,
     "ptMoy": 4
   },
   {
@@ -22241,7 +23268,7 @@ export let ranking2026 =
     "nom": "DOUX Anais",
     "points": 4,
     "nbCourses": 1,
-    "rang": 155,
+    "rang": 158,
     "ptMoy": 4
   },
   {
@@ -22250,7 +23277,7 @@ export let ranking2026 =
     "nom": "COMPERO Ophelie",
     "points": 4,
     "nbCourses": 1,
-    "rang": 156,
+    "rang": 159,
     "ptMoy": 4
   },
   {
@@ -22259,7 +23286,7 @@ export let ranking2026 =
     "nom": "OUMRAIENE Chloe",
     "points": 4,
     "nbCourses": 1,
-    "rang": 157,
+    "rang": 160,
     "ptMoy": 4
   },
   {
@@ -22268,7 +23295,7 @@ export let ranking2026 =
     "nom": "WALLET Cindy",
     "points": 2,
     "nbCourses": 1,
-    "rang": 158,
+    "rang": 161,
     "ptMoy": 2
   },
   {
@@ -22290,12 +23317,21 @@ export let ranking2026 =
     "ptMoy": 34
   },
   {
+    "num_athlete": 830362,
+    "categorie": "V1F",
+    "nom": "RODENMACHER Alexandra",
+    "points": 125,
+    "nbCourses": 7,
+    "rang": 3,
+    "ptMoy": 17.9
+  },
+  {
     "num_athlete": 1127450,
     "categorie": "V1F",
     "nom": "REGNAULT DESMOORT Marion",
     "points": 122,
     "nbCourses": 5,
-    "rang": 3,
+    "rang": 4,
     "ptMoy": 24.4
   },
   {
@@ -22304,7 +23340,7 @@ export let ranking2026 =
     "nom": "GOUPILLEAU Emmanuelle",
     "points": 120,
     "nbCourses": 4,
-    "rang": 4,
+    "rang": 5,
     "ptMoy": 30
   },
   {
@@ -22313,17 +23349,8 @@ export let ranking2026 =
     "nom": "BRIANZA Aurelie",
     "points": 107,
     "nbCourses": 4,
-    "rang": 5,
-    "ptMoy": 26.8
-  },
-  {
-    "num_athlete": 830362,
-    "categorie": "V1F",
-    "nom": "RODENMACHER Alexandra",
-    "points": 107,
-    "nbCourses": 6,
     "rang": 6,
-    "ptMoy": 17.8
+    "ptMoy": 26.8
   },
   {
     "num_athlete": 2321623,
@@ -22380,12 +23407,21 @@ export let ranking2026 =
     "ptMoy": 22.7
   },
   {
+    "num_athlete": 850154,
+    "categorie": "V1F",
+    "nom": "LASALLE Emilie",
+    "points": 68,
+    "nbCourses": 3,
+    "rang": 13,
+    "ptMoy": 22.7
+  },
+  {
     "num_athlete": 2598925,
     "categorie": "V1F",
     "nom": "NAUDEAU Emmanuelle",
     "points": 67,
     "nbCourses": 4,
-    "rang": 13,
+    "rang": 14,
     "ptMoy": 16.8
   },
   {
@@ -22394,8 +23430,17 @@ export let ranking2026 =
     "nom": "CREPEAUX Amandine",
     "points": 66,
     "nbCourses": 3,
-    "rang": 14,
+    "rang": 15,
     "ptMoy": 22
+  },
+  {
+    "num_athlete": 1176139,
+    "categorie": "V1F",
+    "nom": "LHOMOY Armelle",
+    "points": 62,
+    "nbCourses": 4,
+    "rang": 16,
+    "ptMoy": 15.5
   },
   {
     "num_athlete": 3369785,
@@ -22403,7 +23448,7 @@ export let ranking2026 =
     "nom": "SOEDER Elodie",
     "points": 60,
     "nbCourses": 2,
-    "rang": 15,
+    "rang": 17,
     "ptMoy": 30
   },
   {
@@ -22412,7 +23457,16 @@ export let ranking2026 =
     "nom": "SIMON Aurelie",
     "points": 56,
     "nbCourses": 3,
-    "rang": 16,
+    "rang": 18,
+    "ptMoy": 18.7
+  },
+  {
+    "num_athlete": 3461809,
+    "categorie": "V1F",
+    "nom": "COLAS Elodie",
+    "points": 56,
+    "nbCourses": 3,
+    "rang": 19,
     "ptMoy": 18.7
   },
   {
@@ -22421,7 +23475,7 @@ export let ranking2026 =
     "nom": "DUPONT Emmanuelle",
     "points": 55,
     "nbCourses": 2,
-    "rang": 17,
+    "rang": 20,
     "ptMoy": 27.5
   },
   {
@@ -22430,7 +23484,7 @@ export let ranking2026 =
     "nom": "RABATE LANDMANN Celine",
     "points": 52,
     "nbCourses": 2,
-    "rang": 18,
+    "rang": 21,
     "ptMoy": 26
   },
   {
@@ -22439,7 +23493,7 @@ export let ranking2026 =
     "nom": "BON Angelique",
     "points": 50,
     "nbCourses": 3,
-    "rang": 19,
+    "rang": 22,
     "ptMoy": 16.7
   },
   {
@@ -22448,7 +23502,7 @@ export let ranking2026 =
     "nom": "LEGROS Valerie",
     "points": 50,
     "nbCourses": 3,
-    "rang": 20,
+    "rang": 23,
     "ptMoy": 16.7
   },
   {
@@ -22457,8 +23511,17 @@ export let ranking2026 =
     "nom": "MICHELS Stephanie",
     "points": 46,
     "nbCourses": 2,
-    "rang": 21,
+    "rang": 24,
     "ptMoy": 23
+  },
+  {
+    "num_athlete": 2503472,
+    "categorie": "V1F",
+    "nom": "LEROY Charlotte",
+    "points": 46,
+    "nbCourses": 3,
+    "rang": 25,
+    "ptMoy": 15.3
   },
   {
     "num_athlete": 3007731,
@@ -22466,7 +23529,7 @@ export let ranking2026 =
     "nom": "BRICAU Anne-Laure",
     "points": 46,
     "nbCourses": 3,
-    "rang": 22,
+    "rang": 26,
     "ptMoy": 15.3
   },
   {
@@ -22475,7 +23538,7 @@ export let ranking2026 =
     "nom": "LEGROS Angelique",
     "points": 46,
     "nbCourses": 2,
-    "rang": 23,
+    "rang": 27,
     "ptMoy": 23
   },
   {
@@ -22484,16 +23547,16 @@ export let ranking2026 =
     "nom": "PREVOST Kathy",
     "points": 44,
     "nbCourses": 2,
-    "rang": 24,
+    "rang": 28,
     "ptMoy": 22
   },
   {
-    "num_athlete": 1176139,
+    "num_athlete": 2419877,
     "categorie": "V1F",
-    "nom": "LHOMOY Armelle",
+    "nom": "COLSOULLE Maud",
     "points": 42,
     "nbCourses": 3,
-    "rang": 25,
+    "rang": 29,
     "ptMoy": 14
   },
   {
@@ -22502,7 +23565,7 @@ export let ranking2026 =
     "nom": "MABILLON Marine",
     "points": 42,
     "nbCourses": 3,
-    "rang": 26,
+    "rang": 30,
     "ptMoy": 14
   },
   {
@@ -22511,7 +23574,7 @@ export let ranking2026 =
     "nom": "LECHENE Helene",
     "points": 42,
     "nbCourses": 2,
-    "rang": 27,
+    "rang": 31,
     "ptMoy": 21
   },
   {
@@ -22520,7 +23583,7 @@ export let ranking2026 =
     "nom": "NICOLAY Christelle",
     "points": 40,
     "nbCourses": 2,
-    "rang": 28,
+    "rang": 32,
     "ptMoy": 20
   },
   {
@@ -22529,16 +23592,16 @@ export let ranking2026 =
     "nom": "DEQUENNE Jennifer",
     "points": 40,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 33,
     "ptMoy": 20
   },
   {
-    "num_athlete": 850154,
+    "num_athlete": 2938884,
     "categorie": "V1F",
-    "nom": "LASALLE Emilie",
+    "nom": "COURT Cindy",
     "points": 40,
     "nbCourses": 2,
-    "rang": 30,
+    "rang": 34,
     "ptMoy": 20
   },
   {
@@ -22547,35 +23610,8 @@ export let ranking2026 =
     "nom": "LAUNOIS Caroline",
     "points": 36,
     "nbCourses": 2,
-    "rang": 31,
+    "rang": 35,
     "ptMoy": 18
-  },
-  {
-    "num_athlete": 2419877,
-    "categorie": "V1F",
-    "nom": "COLSOULLE Maud",
-    "points": 32,
-    "nbCourses": 2,
-    "rang": 32,
-    "ptMoy": 16
-  },
-  {
-    "num_athlete": 2503472,
-    "categorie": "V1F",
-    "nom": "LEROY Charlotte",
-    "points": 32,
-    "nbCourses": 2,
-    "rang": 33,
-    "ptMoy": 16
-  },
-  {
-    "num_athlete": 3461809,
-    "categorie": "V1F",
-    "nom": "COLAS Elodie",
-    "points": 30,
-    "nbCourses": 2,
-    "rang": 34,
-    "ptMoy": 15
   },
   {
     "num_athlete": 2874533,
@@ -22583,7 +23619,7 @@ export let ranking2026 =
     "nom": "WUIBLET Sophie",
     "points": 28,
     "nbCourses": 2,
-    "rang": 35,
+    "rang": 36,
     "ptMoy": 14
   },
   {
@@ -22592,7 +23628,7 @@ export let ranking2026 =
     "nom": "BRIET Vanessa",
     "points": 28,
     "nbCourses": 3,
-    "rang": 36,
+    "rang": 37,
     "ptMoy": 9.3
   },
   {
@@ -22601,7 +23637,7 @@ export let ranking2026 =
     "nom": "MORGEON Vanessa",
     "points": 28,
     "nbCourses": 1,
-    "rang": 37,
+    "rang": 38,
     "ptMoy": 28
   },
   {
@@ -22610,7 +23646,7 @@ export let ranking2026 =
     "nom": "REMY Margaux",
     "points": 26,
     "nbCourses": 1,
-    "rang": 38,
+    "rang": 39,
     "ptMoy": 26
   },
   {
@@ -22619,7 +23655,7 @@ export let ranking2026 =
     "nom": "MOUCHEL Melanie",
     "points": 24,
     "nbCourses": 1,
-    "rang": 39,
+    "rang": 40,
     "ptMoy": 24
   },
   {
@@ -22628,7 +23664,7 @@ export let ranking2026 =
     "nom": "DEBOUT Fanny",
     "points": 24,
     "nbCourses": 1,
-    "rang": 40,
+    "rang": 41,
     "ptMoy": 24
   },
   {
@@ -22637,7 +23673,16 @@ export let ranking2026 =
     "nom": "CHAUDRON Lorie",
     "points": 24,
     "nbCourses": 1,
-    "rang": 41,
+    "rang": 42,
+    "ptMoy": 24
+  },
+  {
+    "num_athlete": 4736961,
+    "categorie": "V1F",
+    "nom": "CAPUANO Agnes",
+    "points": 24,
+    "nbCourses": 1,
+    "rang": 43,
     "ptMoy": 24
   },
   {
@@ -22646,7 +23691,7 @@ export let ranking2026 =
     "nom": "PERNELET Anne Laure",
     "points": 24,
     "nbCourses": 2,
-    "rang": 42,
+    "rang": 44,
     "ptMoy": 12
   },
   {
@@ -22655,7 +23700,7 @@ export let ranking2026 =
     "nom": "NAVACCHIA Marie",
     "points": 22,
     "nbCourses": 1,
-    "rang": 43,
+    "rang": 45,
     "ptMoy": 22
   },
   {
@@ -22664,7 +23709,7 @@ export let ranking2026 =
     "nom": "LEGROUX Blandine",
     "points": 22,
     "nbCourses": 1,
-    "rang": 44,
+    "rang": 46,
     "ptMoy": 22
   },
   {
@@ -22673,7 +23718,7 @@ export let ranking2026 =
     "nom": "LASZLO Marie-Charlotte",
     "points": 22,
     "nbCourses": 1,
-    "rang": 45,
+    "rang": 47,
     "ptMoy": 22
   },
   {
@@ -22682,7 +23727,7 @@ export let ranking2026 =
     "nom": "LEGOUGE Jessica",
     "points": 22,
     "nbCourses": 1,
-    "rang": 46,
+    "rang": 48,
     "ptMoy": 22
   },
   {
@@ -22691,7 +23736,7 @@ export let ranking2026 =
     "nom": "JAISSON Valerie",
     "points": 22,
     "nbCourses": 1,
-    "rang": 47,
+    "rang": 49,
     "ptMoy": 22
   },
   {
@@ -22700,7 +23745,7 @@ export let ranking2026 =
     "nom": "PETIT DIT DUHAL Lucie",
     "points": 21,
     "nbCourses": 1,
-    "rang": 48,
+    "rang": 50,
     "ptMoy": 21
   },
   {
@@ -22709,7 +23754,7 @@ export let ranking2026 =
     "nom": "GOURDET Marylene",
     "points": 20,
     "nbCourses": 1,
-    "rang": 49,
+    "rang": 51,
     "ptMoy": 20
   },
   {
@@ -22718,7 +23763,7 @@ export let ranking2026 =
     "nom": "WUILBERCQ Amelie",
     "points": 20,
     "nbCourses": 1,
-    "rang": 50,
+    "rang": 52,
     "ptMoy": 20
   },
   {
@@ -22727,7 +23772,7 @@ export let ranking2026 =
     "nom": "CARRE Marie-Caroline",
     "points": 20,
     "nbCourses": 1,
-    "rang": 51,
+    "rang": 53,
     "ptMoy": 20
   },
   {
@@ -22736,7 +23781,7 @@ export let ranking2026 =
     "nom": "BOUILLET Marion",
     "points": 20,
     "nbCourses": 1,
-    "rang": 52,
+    "rang": 54,
     "ptMoy": 20
   },
   {
@@ -22745,7 +23790,7 @@ export let ranking2026 =
     "nom": "RODRIGUEZ Perrine",
     "points": 20,
     "nbCourses": 2,
-    "rang": 53,
+    "rang": 55,
     "ptMoy": 10
   },
   {
@@ -22754,7 +23799,7 @@ export let ranking2026 =
     "nom": "PETIT Vanessa",
     "points": 20,
     "nbCourses": 1,
-    "rang": 54,
+    "rang": 56,
     "ptMoy": 20
   },
   {
@@ -22763,7 +23808,7 @@ export let ranking2026 =
     "nom": "ROBINET Anne-Alexis",
     "points": 20,
     "nbCourses": 1,
-    "rang": 55,
+    "rang": 57,
     "ptMoy": 20
   },
   {
@@ -22772,7 +23817,7 @@ export let ranking2026 =
     "nom": "HENRY Ingrid",
     "points": 20,
     "nbCourses": 1,
-    "rang": 56,
+    "rang": 58,
     "ptMoy": 20
   },
   {
@@ -22781,7 +23826,7 @@ export let ranking2026 =
     "nom": "GRONDIN Stephanie",
     "points": 20,
     "nbCourses": 2,
-    "rang": 57,
+    "rang": 59,
     "ptMoy": 10
   },
   {
@@ -22790,7 +23835,7 @@ export let ranking2026 =
     "nom": "JACQUART Lise",
     "points": 20,
     "nbCourses": 1,
-    "rang": 58,
+    "rang": 60,
     "ptMoy": 20
   },
   {
@@ -22799,7 +23844,7 @@ export let ranking2026 =
     "nom": "BALARDELLE Elodie",
     "points": 20,
     "nbCourses": 1,
-    "rang": 59,
+    "rang": 61,
     "ptMoy": 20
   },
   {
@@ -22808,7 +23853,7 @@ export let ranking2026 =
     "nom": "BAUER Audrey",
     "points": 20,
     "nbCourses": 1,
-    "rang": 60,
+    "rang": 62,
     "ptMoy": 20
   },
   {
@@ -22817,7 +23862,7 @@ export let ranking2026 =
     "nom": "GODART Elodie",
     "points": 18,
     "nbCourses": 1,
-    "rang": 61,
+    "rang": 63,
     "ptMoy": 18
   },
   {
@@ -22826,7 +23871,7 @@ export let ranking2026 =
     "nom": "BEAUCHOT Sandy",
     "points": 18,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 64,
     "ptMoy": 18
   },
   {
@@ -22835,16 +23880,7 @@ export let ranking2026 =
     "nom": "HUREL Justine",
     "points": 18,
     "nbCourses": 1,
-    "rang": 63,
-    "ptMoy": 18
-  },
-  {
-    "num_athlete": 2938884,
-    "categorie": "V1F",
-    "nom": "COURT Cindy",
-    "points": 18,
-    "nbCourses": 1,
-    "rang": 64,
+    "rang": 65,
     "ptMoy": 18
   },
   {
@@ -22853,8 +23889,17 @@ export let ranking2026 =
     "nom": "COLLINET Coralie-Anne",
     "points": 18,
     "nbCourses": 1,
-    "rang": 65,
+    "rang": 66,
     "ptMoy": 18
+  },
+  {
+    "num_athlete": 3085361,
+    "categorie": "V1F",
+    "nom": "BRAIBANT Fanny",
+    "points": 18,
+    "nbCourses": 2,
+    "rang": 67,
+    "ptMoy": 9
   },
   {
     "num_athlete": 3110052,
@@ -22862,7 +23907,7 @@ export let ranking2026 =
     "nom": "LAROCHE Estelle",
     "points": 18,
     "nbCourses": 1,
-    "rang": 66,
+    "rang": 68,
     "ptMoy": 18
   },
   {
@@ -22871,7 +23916,7 @@ export let ranking2026 =
     "nom": "RENOLLET Clemence",
     "points": 18,
     "nbCourses": 1,
-    "rang": 67,
+    "rang": 69,
     "ptMoy": 18
   },
   {
@@ -22880,7 +23925,7 @@ export let ranking2026 =
     "nom": "JEANNELLE Karine",
     "points": 18,
     "nbCourses": 1,
-    "rang": 68,
+    "rang": 70,
     "ptMoy": 18
   },
   {
@@ -22889,7 +23934,16 @@ export let ranking2026 =
     "nom": "ROGET Aurelie",
     "points": 16,
     "nbCourses": 1,
-    "rang": 69,
+    "rang": 71,
+    "ptMoy": 16
+  },
+  {
+    "num_athlete": 2524725,
+    "categorie": "V1F",
+    "nom": "GILTAIRE Amandine",
+    "points": 16,
+    "nbCourses": 1,
+    "rang": 72,
     "ptMoy": 16
   },
   {
@@ -22898,7 +23952,7 @@ export let ranking2026 =
     "nom": "DARSTEIN Adeline",
     "points": 16,
     "nbCourses": 1,
-    "rang": 70,
+    "rang": 73,
     "ptMoy": 16
   },
   {
@@ -22907,7 +23961,7 @@ export let ranking2026 =
     "nom": "LIOTARD Aurore",
     "points": 16,
     "nbCourses": 1,
-    "rang": 71,
+    "rang": 74,
     "ptMoy": 16
   },
   {
@@ -22916,7 +23970,7 @@ export let ranking2026 =
     "nom": "CRANCEE Sandrine",
     "points": 14,
     "nbCourses": 1,
-    "rang": 72,
+    "rang": 75,
     "ptMoy": 14
   },
   {
@@ -22925,7 +23979,7 @@ export let ranking2026 =
     "nom": "POSTA Joannie",
     "points": 14,
     "nbCourses": 2,
-    "rang": 73,
+    "rang": 76,
     "ptMoy": 7
   },
   {
@@ -22934,7 +23988,7 @@ export let ranking2026 =
     "nom": "GILLET Elodie",
     "points": 14,
     "nbCourses": 1,
-    "rang": 74,
+    "rang": 77,
     "ptMoy": 14
   },
   {
@@ -22943,7 +23997,7 @@ export let ranking2026 =
     "nom": "COMPERO Ophelie",
     "points": 12,
     "nbCourses": 1,
-    "rang": 75,
+    "rang": 78,
     "ptMoy": 12
   },
   {
@@ -22952,7 +24006,7 @@ export let ranking2026 =
     "nom": "MATHOT Caroline",
     "points": 12,
     "nbCourses": 1,
-    "rang": 76,
+    "rang": 79,
     "ptMoy": 12
   },
   {
@@ -22961,7 +24015,7 @@ export let ranking2026 =
     "nom": "LEFEVRE Stephanie",
     "points": 12,
     "nbCourses": 1,
-    "rang": 77,
+    "rang": 80,
     "ptMoy": 12
   },
   {
@@ -22970,7 +24024,7 @@ export let ranking2026 =
     "nom": "BOURNONVILLE Pascaline",
     "points": 10,
     "nbCourses": 1,
-    "rang": 78,
+    "rang": 81,
     "ptMoy": 10
   },
   {
@@ -22979,7 +24033,7 @@ export let ranking2026 =
     "nom": "GRESSIER Virginie",
     "points": 10,
     "nbCourses": 1,
-    "rang": 79,
+    "rang": 82,
     "ptMoy": 10
   },
   {
@@ -22988,7 +24042,7 @@ export let ranking2026 =
     "nom": "GRAVELINES Aline",
     "points": 10,
     "nbCourses": 1,
-    "rang": 80,
+    "rang": 83,
     "ptMoy": 10
   },
   {
@@ -22997,7 +24051,7 @@ export let ranking2026 =
     "nom": "SIMON Daphnee",
     "points": 8,
     "nbCourses": 1,
-    "rang": 81,
+    "rang": 84,
     "ptMoy": 8
   },
   {
@@ -23006,7 +24060,7 @@ export let ranking2026 =
     "nom": "GUILLAUME Emilie",
     "points": 8,
     "nbCourses": 1,
-    "rang": 82,
+    "rang": 85,
     "ptMoy": 8
   },
   {
@@ -23015,17 +24069,8 @@ export let ranking2026 =
     "nom": "WATRIN Elodie",
     "points": 8,
     "nbCourses": 1,
-    "rang": 83,
+    "rang": 86,
     "ptMoy": 8
-  },
-  {
-    "num_athlete": 3085361,
-    "categorie": "V1F",
-    "nom": "BRAIBANT Fanny",
-    "points": 6,
-    "nbCourses": 1,
-    "rang": 84,
-    "ptMoy": 6
   },
   {
     "num_athlete": 2281522,
@@ -23033,7 +24078,7 @@ export let ranking2026 =
     "nom": "MAGONET Julie",
     "points": 4,
     "nbCourses": 1,
-    "rang": 85,
+    "rang": 87,
     "ptMoy": 4
   },
   {
@@ -23042,7 +24087,7 @@ export let ranking2026 =
     "nom": "AZNAG Fazia",
     "points": 2,
     "nbCourses": 1,
-    "rang": 86,
+    "rang": 88,
     "ptMoy": 2
   },
   {
@@ -23064,31 +24109,40 @@ export let ranking2026 =
     "ptMoy": 30.2
   },
   {
-    "num_athlete": 598116,
+    "num_athlete": 2025984,
     "categorie": "V2F",
-    "nom": "DE KOCKER Delphine",
-    "points": 97,
-    "nbCourses": 4,
+    "nom": "GLOD Sandrine",
+    "points": 116,
+    "nbCourses": 5,
     "rang": 3,
-    "ptMoy": 24.2
+    "ptMoy": 23.2
   },
   {
     "num_athlete": 2924243,
     "categorie": "V2F",
     "nom": "MAILLARD Sandrine",
-    "points": 91,
-    "nbCourses": 4,
+    "points": 113,
+    "nbCourses": 5,
     "rang": 4,
-    "ptMoy": 22.8
+    "ptMoy": 22.6
   },
   {
-    "num_athlete": 2025984,
+    "num_athlete": 598116,
     "categorie": "V2F",
-    "nom": "GLOD Sandrine",
-    "points": 90,
+    "nom": "DE KOCKER Delphine",
+    "points": 97,
     "nbCourses": 4,
     "rang": 5,
-    "ptMoy": 22.5
+    "ptMoy": 24.2
+  },
+  {
+    "num_athlete": 2636313,
+    "categorie": "V2F",
+    "nom": "BERTRAND Laure",
+    "points": 84,
+    "nbCourses": 3,
+    "rang": 6,
+    "ptMoy": 28
   },
   {
     "num_athlete": 189645,
@@ -23096,8 +24150,17 @@ export let ranking2026 =
     "nom": "KLANECEK Delphine",
     "points": 75,
     "nbCourses": 2,
-    "rang": 6,
+    "rang": 7,
     "ptMoy": 37.5
+  },
+  {
+    "num_athlete": 2263703,
+    "categorie": "V2F",
+    "nom": "CHARBONNIER Virginie",
+    "points": 74,
+    "nbCourses": 4,
+    "rang": 8,
+    "ptMoy": 18.5
   },
   {
     "num_athlete": 3986732,
@@ -23105,8 +24168,17 @@ export let ranking2026 =
     "nom": "SEMBENI Aurelie",
     "points": 74,
     "nbCourses": 4,
-    "rang": 7,
+    "rang": 9,
     "ptMoy": 18.5
+  },
+  {
+    "num_athlete": 2205852,
+    "categorie": "V2F",
+    "nom": "BILLET-GRASMUCK Delphine",
+    "points": 70,
+    "nbCourses": 3,
+    "rang": 10,
+    "ptMoy": 23.3
   },
   {
     "num_athlete": 649445,
@@ -23114,8 +24186,17 @@ export let ranking2026 =
     "nom": "GERARDIN Beatrice",
     "points": 65,
     "nbCourses": 2,
-    "rang": 8,
+    "rang": 11,
     "ptMoy": 32.5
+  },
+  {
+    "num_athlete": 2145355,
+    "categorie": "V2F",
+    "nom": "ELZEARD Florence",
+    "points": 63,
+    "nbCourses": 3,
+    "rang": 12,
+    "ptMoy": 21
   },
   {
     "num_athlete": 912075,
@@ -23123,17 +24204,8 @@ export let ranking2026 =
     "nom": "MARCHAND Laetitia",
     "points": 62,
     "nbCourses": 3,
-    "rang": 9,
+    "rang": 13,
     "ptMoy": 20.7
-  },
-  {
-    "num_athlete": 2636313,
-    "categorie": "V2F",
-    "nom": "BERTRAND Laure",
-    "points": 60,
-    "nbCourses": 2,
-    "rang": 10,
-    "ptMoy": 30
   },
   {
     "num_athlete": 2501209,
@@ -23141,7 +24213,7 @@ export let ranking2026 =
     "nom": "BOUMAZA Veronique",
     "points": 59,
     "nbCourses": 3,
-    "rang": 11,
+    "rang": 14,
     "ptMoy": 19.7
   },
   {
@@ -23150,17 +24222,8 @@ export let ranking2026 =
     "nom": "DAUMONT Laurence",
     "points": 58,
     "nbCourses": 2,
-    "rang": 12,
+    "rang": 15,
     "ptMoy": 29
-  },
-  {
-    "num_athlete": 2263703,
-    "categorie": "V2F",
-    "nom": "CHARBONNIER Virginie",
-    "points": 58,
-    "nbCourses": 3,
-    "rang": 13,
-    "ptMoy": 19.3
   },
   {
     "num_athlete": 2463905,
@@ -23168,7 +24231,7 @@ export let ranking2026 =
     "nom": "GORDZIEJ Sophie",
     "points": 52,
     "nbCourses": 2,
-    "rang": 14,
+    "rang": 16,
     "ptMoy": 26
   },
   {
@@ -23177,7 +24240,16 @@ export let ranking2026 =
     "nom": "DRAJESIC Karelle",
     "points": 51,
     "nbCourses": 2,
-    "rang": 15,
+    "rang": 17,
+    "ptMoy": 25.5
+  },
+  {
+    "num_athlete": 998313,
+    "categorie": "V2F",
+    "nom": "BAUDIER Corinne",
+    "points": 51,
+    "nbCourses": 2,
+    "rang": 18,
     "ptMoy": 25.5
   },
   {
@@ -23186,7 +24258,7 @@ export let ranking2026 =
     "nom": "LOISEAU Marie",
     "points": 50,
     "nbCourses": 2,
-    "rang": 16,
+    "rang": 19,
     "ptMoy": 25
   },
   {
@@ -23195,7 +24267,7 @@ export let ranking2026 =
     "nom": "GARNIER Marion",
     "points": 50,
     "nbCourses": 2,
-    "rang": 17,
+    "rang": 20,
     "ptMoy": 25
   },
   {
@@ -23204,7 +24276,7 @@ export let ranking2026 =
     "nom": "ANDRE Carole",
     "points": 50,
     "nbCourses": 2,
-    "rang": 18,
+    "rang": 21,
     "ptMoy": 25
   },
   {
@@ -23213,17 +24285,17 @@ export let ranking2026 =
     "nom": "SINDIC Corinne",
     "points": 46,
     "nbCourses": 2,
-    "rang": 19,
+    "rang": 22,
     "ptMoy": 23
   },
   {
-    "num_athlete": 2145355,
+    "num_athlete": 3547020,
     "categorie": "V2F",
-    "nom": "ELZEARD Florence",
-    "points": 45,
-    "nbCourses": 2,
-    "rang": 20,
-    "ptMoy": 22.5
+    "nom": "BELAIR Severine",
+    "points": 46,
+    "nbCourses": 3,
+    "rang": 23,
+    "ptMoy": 15.3
   },
   {
     "num_athlete": 1812696,
@@ -23231,7 +24303,7 @@ export let ranking2026 =
     "nom": "AUBRY Corinne",
     "points": 44,
     "nbCourses": 3,
-    "rang": 21,
+    "rang": 24,
     "ptMoy": 14.7
   },
   {
@@ -23240,16 +24312,16 @@ export let ranking2026 =
     "nom": "ROSE Adeline",
     "points": 44,
     "nbCourses": 2,
-    "rang": 22,
+    "rang": 25,
     "ptMoy": 22
   },
   {
-    "num_athlete": 2205852,
+    "num_athlete": 1200836,
     "categorie": "V2F",
-    "nom": "BILLET-GRASMUCK Delphine",
+    "nom": "KASPEROWICZ Nathalie",
     "points": 42,
     "nbCourses": 2,
-    "rang": 23,
+    "rang": 26,
     "ptMoy": 21
   },
   {
@@ -23258,7 +24330,7 @@ export let ranking2026 =
     "nom": "RAGUET Valerie",
     "points": 40,
     "nbCourses": 2,
-    "rang": 24,
+    "rang": 27,
     "ptMoy": 20
   },
   {
@@ -23267,7 +24339,7 @@ export let ranking2026 =
     "nom": "DUJEUX Evelyne",
     "points": 40,
     "nbCourses": 2,
-    "rang": 25,
+    "rang": 28,
     "ptMoy": 20
   },
   {
@@ -23276,17 +24348,8 @@ export let ranking2026 =
     "nom": "SADOUN Nora",
     "points": 40,
     "nbCourses": 2,
-    "rang": 26,
+    "rang": 29,
     "ptMoy": 20
-  },
-  {
-    "num_athlete": 998313,
-    "categorie": "V2F",
-    "nom": "BAUDIER Corinne",
-    "points": 39,
-    "nbCourses": 1,
-    "rang": 27,
-    "ptMoy": 39
   },
   {
     "num_athlete": 2383687,
@@ -23294,7 +24357,7 @@ export let ranking2026 =
     "nom": "GUEPE Marion",
     "points": 36,
     "nbCourses": 2,
-    "rang": 28,
+    "rang": 30,
     "ptMoy": 18
   },
   {
@@ -23303,7 +24366,7 @@ export let ranking2026 =
     "nom": "MALLET Valerie",
     "points": 36,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 31,
     "ptMoy": 18
   },
   {
@@ -23312,7 +24375,7 @@ export let ranking2026 =
     "nom": "DETREY Nathalie",
     "points": 34,
     "nbCourses": 2,
-    "rang": 30,
+    "rang": 32,
     "ptMoy": 17
   },
   {
@@ -23321,16 +24384,7 @@ export let ranking2026 =
     "nom": "BATAILLE Estelle",
     "points": 32,
     "nbCourses": 2,
-    "rang": 31,
-    "ptMoy": 16
-  },
-  {
-    "num_athlete": 3547020,
-    "categorie": "V2F",
-    "nom": "BELAIR Severine",
-    "points": 32,
-    "nbCourses": 2,
-    "rang": 32,
+    "rang": 33,
     "ptMoy": 16
   },
   {
@@ -23339,7 +24393,7 @@ export let ranking2026 =
     "nom": "FRANCOIS Sylvine",
     "points": 28,
     "nbCourses": 2,
-    "rang": 33,
+    "rang": 34,
     "ptMoy": 14
   },
   {
@@ -23348,7 +24402,7 @@ export let ranking2026 =
     "nom": "BRION Delphine",
     "points": 28,
     "nbCourses": 1,
-    "rang": 34,
+    "rang": 35,
     "ptMoy": 28
   },
   {
@@ -23357,7 +24411,7 @@ export let ranking2026 =
     "nom": "AUDEGOND Florence",
     "points": 27,
     "nbCourses": 1,
-    "rang": 35,
+    "rang": 36,
     "ptMoy": 27
   },
   {
@@ -23366,7 +24420,7 @@ export let ranking2026 =
     "nom": "PERNELET Nathalie",
     "points": 24,
     "nbCourses": 1,
-    "rang": 36,
+    "rang": 37,
     "ptMoy": 24
   },
   {
@@ -23375,7 +24429,7 @@ export let ranking2026 =
     "nom": "PINOT Laure",
     "points": 24,
     "nbCourses": 1,
-    "rang": 37,
+    "rang": 38,
     "ptMoy": 24
   },
   {
@@ -23384,17 +24438,8 @@ export let ranking2026 =
     "nom": "HEYMAN Severine",
     "points": 24,
     "nbCourses": 1,
-    "rang": 38,
-    "ptMoy": 24
-  },
-  {
-    "num_athlete": 1200836,
-    "categorie": "V2F",
-    "nom": "KASPEROWICZ Nathalie",
-    "points": 22,
-    "nbCourses": 1,
     "rang": 39,
-    "ptMoy": 22
+    "ptMoy": 24
   },
   {
     "num_athlete": 187878,
@@ -23595,12 +24640,21 @@ export let ranking2026 =
     "ptMoy": 12
   },
   {
+    "num_athlete": 1876906,
+    "categorie": "V2F",
+    "nom": "RICAULT Nadege",
+    "points": 10,
+    "nbCourses": 1,
+    "rang": 62,
+    "ptMoy": 10
+  },
+  {
     "num_athlete": 2209059,
     "categorie": "V2F",
     "nom": "DEVIE Sophie",
     "points": 10,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 63,
     "ptMoy": 10
   },
   {
@@ -23609,7 +24663,7 @@ export let ranking2026 =
     "nom": "HERBET Sandrine",
     "points": 10,
     "nbCourses": 1,
-    "rang": 63,
+    "rang": 64,
     "ptMoy": 10
   },
   {
@@ -23618,7 +24672,7 @@ export let ranking2026 =
     "nom": "ASCAS Christelle",
     "points": 8,
     "nbCourses": 1,
-    "rang": 64,
+    "rang": 65,
     "ptMoy": 8
   },
   {
@@ -23627,7 +24681,7 @@ export let ranking2026 =
     "nom": "MINETTE Nathalie",
     "points": 8,
     "nbCourses": 1,
-    "rang": 65,
+    "rang": 66,
     "ptMoy": 8
   },
   {
@@ -23636,7 +24690,7 @@ export let ranking2026 =
     "nom": "CANNIAUX Nadege",
     "points": 6,
     "nbCourses": 1,
-    "rang": 66,
+    "rang": 67,
     "ptMoy": 6
   },
   {
@@ -23649,12 +24703,21 @@ export let ranking2026 =
     "ptMoy": 27.5
   },
   {
+    "num_athlete": 1088338,
+    "categorie": "V3+F",
+    "nom": "LECOMTE Nadine",
+    "points": 156,
+    "nbCourses": 7,
+    "rang": 2,
+    "ptMoy": 22.3
+  },
+  {
     "num_athlete": 189017,
     "categorie": "V3+F",
     "nom": "PONCELET Cielia",
     "points": 145,
     "nbCourses": 7,
-    "rang": 2,
+    "rang": 3,
     "ptMoy": 20.7
   },
   {
@@ -23663,17 +24726,8 @@ export let ranking2026 =
     "nom": "MARTIN Marie-Claude",
     "points": 145,
     "nbCourses": 6,
-    "rang": 3,
-    "ptMoy": 24.2
-  },
-  {
-    "num_athlete": 1088338,
-    "categorie": "V3+F",
-    "nom": "LECOMTE Nadine",
-    "points": 130,
-    "nbCourses": 6,
     "rang": 4,
-    "ptMoy": 21.7
+    "ptMoy": 24.2
   },
   {
     "num_athlete": 320716,
@@ -23739,13 +24793,31 @@ export let ranking2026 =
     "ptMoy": 36
   },
   {
+    "num_athlete": 326289,
+    "categorie": "V3+F",
+    "nom": "OUABADI Chafia",
+    "points": 72,
+    "nbCourses": 3,
+    "rang": 12,
+    "ptMoy": 24
+  },
+  {
     "num_athlete": 4116741,
     "categorie": "V3+F",
     "nom": "BILLARD Dominique",
     "points": 59,
     "nbCourses": 3,
-    "rang": 12,
+    "rang": 13,
     "ptMoy": 19.7
+  },
+  {
+    "num_athlete": 875108,
+    "categorie": "V3+F",
+    "nom": "DEGRAIDE Francoise",
+    "points": 56,
+    "nbCourses": 3,
+    "rang": 14,
+    "ptMoy": 18.7
   },
   {
     "num_athlete": 3352343,
@@ -23753,7 +24825,7 @@ export let ranking2026 =
     "nom": "GUILLEY Catherine",
     "points": 53,
     "nbCourses": 2,
-    "rang": 13,
+    "rang": 15,
     "ptMoy": 26.5
   },
   {
@@ -23762,7 +24834,7 @@ export let ranking2026 =
     "nom": "JOLY Isabelle",
     "points": 52,
     "nbCourses": 2,
-    "rang": 14,
+    "rang": 16,
     "ptMoy": 26
   },
   {
@@ -23771,7 +24843,7 @@ export let ranking2026 =
     "nom": "FOURNIER Florence",
     "points": 52,
     "nbCourses": 2,
-    "rang": 15,
+    "rang": 17,
     "ptMoy": 26
   },
   {
@@ -23780,7 +24852,7 @@ export let ranking2026 =
     "nom": "LAMBERT Evelyne",
     "points": 46,
     "nbCourses": 2,
-    "rang": 16,
+    "rang": 18,
     "ptMoy": 23
   },
   {
@@ -23789,16 +24861,16 @@ export let ranking2026 =
     "nom": "MENIS Gina",
     "points": 46,
     "nbCourses": 3,
-    "rang": 17,
+    "rang": 19,
     "ptMoy": 15.3
   },
   {
-    "num_athlete": 326289,
+    "num_athlete": 189867,
     "categorie": "V3+F",
-    "nom": "OUABADI Chafia",
+    "nom": "DE BERNARDINI Sonia",
     "points": 44,
     "nbCourses": 2,
-    "rang": 18,
+    "rang": 20,
     "ptMoy": 22
   },
   {
@@ -23807,7 +24879,7 @@ export let ranking2026 =
     "nom": "MOREAU Marie-Claire",
     "points": 42,
     "nbCourses": 2,
-    "rang": 19,
+    "rang": 21,
     "ptMoy": 21
   },
   {
@@ -23816,7 +24888,7 @@ export let ranking2026 =
     "nom": "DIEZ Annick",
     "points": 40,
     "nbCourses": 2,
-    "rang": 20,
+    "rang": 22,
     "ptMoy": 20
   },
   {
@@ -23825,7 +24897,7 @@ export let ranking2026 =
     "nom": "NAUTRE Marie Christine",
     "points": 36,
     "nbCourses": 2,
-    "rang": 21,
+    "rang": 23,
     "ptMoy": 18
   },
   {
@@ -23834,17 +24906,8 @@ export let ranking2026 =
     "nom": "RUBY Linda",
     "points": 36,
     "nbCourses": 2,
-    "rang": 22,
+    "rang": 24,
     "ptMoy": 18
-  },
-  {
-    "num_athlete": 875108,
-    "categorie": "V3+F",
-    "nom": "DEGRAIDE Francoise",
-    "points": 34,
-    "nbCourses": 2,
-    "rang": 23,
-    "ptMoy": 17
   },
   {
     "num_athlete": 2013438,
@@ -23852,7 +24915,7 @@ export let ranking2026 =
     "nom": "EMPART Francoise",
     "points": 22,
     "nbCourses": 1,
-    "rang": 24,
+    "rang": 25,
     "ptMoy": 22
   },
   {
@@ -23861,22 +24924,13 @@ export let ranking2026 =
     "nom": "SCHIPANI Catherine",
     "points": 22,
     "nbCourses": 1,
-    "rang": 25,
+    "rang": 26,
     "ptMoy": 22
   },
   {
     "num_athlete": 1740268,
     "categorie": "V3+F",
     "nom": "SOULIER Fabienne",
-    "points": 20,
-    "nbCourses": 1,
-    "rang": 26,
-    "ptMoy": 20
-  },
-  {
-    "num_athlete": 189867,
-    "categorie": "V3+F",
-    "nom": "DE BERNARDINI Sonia",
     "points": 20,
     "nbCourses": 1,
     "rang": 27,
@@ -23922,10 +24976,10 @@ export let ranking2026 =
     "num_athlete": 2456603,
     "categorie": "CAM",
     "nom": "MAGONET Hugo",
-    "points": 114,
-    "nbCourses": 5,
+    "points": 142,
+    "nbCourses": 6,
     "rang": 1,
-    "ptMoy": 22.8
+    "ptMoy": 23.7
   },
   {
     "num_athlete": 2588079,
@@ -24264,19 +25318,19 @@ export let ranking2026 =
     "num_athlete": 2019895,
     "categorie": "SE+M",
     "nom": "BUSSIERE Nicolas",
-    "points": 161,
-    "nbCourses": 6,
+    "points": 189,
+    "nbCourses": 7,
     "rang": 1,
-    "ptMoy": 26.8
+    "ptMoy": 27
   },
   {
     "num_athlete": 2318955,
     "categorie": "SE+M",
     "nom": "GAMANE Mouloud",
-    "points": 158,
-    "nbCourses": 7,
+    "points": 180,
+    "nbCourses": 8,
     "rang": 2,
-    "ptMoy": 22.6
+    "ptMoy": 22.5
   },
   {
     "num_athlete": 2466741,
@@ -24291,37 +25345,37 @@ export let ranking2026 =
     "num_athlete": 2278204,
     "categorie": "SE+M",
     "nom": "CHARTIER Alan",
-    "points": 114,
-    "nbCourses": 4,
+    "points": 138,
+    "nbCourses": 5,
     "rang": 4,
-    "ptMoy": 28.5
+    "ptMoy": 27.6
   },
   {
     "num_athlete": 3579326,
     "categorie": "SE+M",
     "nom": "VASSAN Victorien",
-    "points": 108,
-    "nbCourses": 4,
+    "points": 134,
+    "nbCourses": 5,
     "rang": 5,
-    "ptMoy": 27
+    "ptMoy": 26.8
   },
   {
     "num_athlete": 2137622,
     "categorie": "SE+M",
     "nom": "NEVEUX Florent",
-    "points": 97,
-    "nbCourses": 5,
+    "points": 117,
+    "nbCourses": 6,
     "rang": 6,
-    "ptMoy": 19.4
+    "ptMoy": 19.5
   },
   {
     "num_athlete": 3445325,
     "categorie": "SE+M",
     "nom": "AKHDAR Noe",
-    "points": 94,
-    "nbCourses": 6,
+    "points": 108,
+    "nbCourses": 7,
     "rang": 7,
-    "ptMoy": 15.7
+    "ptMoy": 15.4
   },
   {
     "num_athlete": 3263525,
@@ -24414,12 +25468,21 @@ export let ranking2026 =
     "ptMoy": 17.3
   },
   {
+    "num_athlete": 1585837,
+    "categorie": "SE+M",
+    "nom": "TRESONNE Gauthier",
+    "points": 47,
+    "nbCourses": 3,
+    "rang": 18,
+    "ptMoy": 15.7
+  },
+  {
     "num_athlete": 327979,
     "categorie": "SE+M",
     "nom": "CLARY Mickael",
     "points": 46,
     "nbCourses": 3,
-    "rang": 18,
+    "rang": 19,
     "ptMoy": 15.3
   },
   {
@@ -24428,7 +25491,7 @@ export let ranking2026 =
     "nom": "LAKHDARI Valentin",
     "points": 46,
     "nbCourses": 3,
-    "rang": 19,
+    "rang": 20,
     "ptMoy": 15.3
   },
   {
@@ -24437,7 +25500,7 @@ export let ranking2026 =
     "nom": "FRATTINI Remi",
     "points": 44,
     "nbCourses": 2,
-    "rang": 20,
+    "rang": 21,
     "ptMoy": 22
   },
   {
@@ -24446,7 +25509,7 @@ export let ranking2026 =
     "nom": "BONOTTI Romain",
     "points": 44,
     "nbCourses": 2,
-    "rang": 21,
+    "rang": 22,
     "ptMoy": 22
   },
   {
@@ -24455,7 +25518,7 @@ export let ranking2026 =
     "nom": "LLINARES Antoine",
     "points": 44,
     "nbCourses": 3,
-    "rang": 22,
+    "rang": 23,
     "ptMoy": 14.7
   },
   {
@@ -24464,7 +25527,7 @@ export let ranking2026 =
     "nom": "CHAPELLIER Vincent",
     "points": 42,
     "nbCourses": 2,
-    "rang": 23,
+    "rang": 24,
     "ptMoy": 21
   },
   {
@@ -24473,7 +25536,7 @@ export let ranking2026 =
     "nom": "LEJEUNE Gauthier",
     "points": 42,
     "nbCourses": 3,
-    "rang": 24,
+    "rang": 25,
     "ptMoy": 14
   },
   {
@@ -24482,7 +25545,7 @@ export let ranking2026 =
     "nom": "LANNUZEL Erwan",
     "points": 40,
     "nbCourses": 2,
-    "rang": 25,
+    "rang": 26,
     "ptMoy": 20
   },
   {
@@ -24491,7 +25554,7 @@ export let ranking2026 =
     "nom": "HUYGHE Aurelien",
     "points": 40,
     "nbCourses": 2,
-    "rang": 26,
+    "rang": 27,
     "ptMoy": 20
   },
   {
@@ -24500,7 +25563,7 @@ export let ranking2026 =
     "nom": "LOUIS Jimmy",
     "points": 40,
     "nbCourses": 2,
-    "rang": 27,
+    "rang": 28,
     "ptMoy": 20
   },
   {
@@ -24509,7 +25572,7 @@ export let ranking2026 =
     "nom": "AIT GHERBI Omar",
     "points": 32,
     "nbCourses": 2,
-    "rang": 28,
+    "rang": 29,
     "ptMoy": 16
   },
   {
@@ -24518,7 +25581,7 @@ export let ranking2026 =
     "nom": "MIEL Julien",
     "points": 32,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 30,
     "ptMoy": 16
   },
   {
@@ -24527,17 +25590,17 @@ export let ranking2026 =
     "nom": "PERGENT Theo",
     "points": 32,
     "nbCourses": 2,
-    "rang": 30,
+    "rang": 31,
     "ptMoy": 16
   },
   {
-    "num_athlete": 1585837,
+    "num_athlete": 1812665,
     "categorie": "SE+M",
-    "nom": "TRESONNE Gauthier",
-    "points": 31,
+    "nom": "GIZZI Aurelien",
+    "points": 30,
     "nbCourses": 2,
-    "rang": 31,
-    "ptMoy": 15.5
+    "rang": 32,
+    "ptMoy": 15
   },
   {
     "num_athlete": 2333635,
@@ -24545,7 +25608,7 @@ export let ranking2026 =
     "nom": "GAND Guillaume",
     "points": 30,
     "nbCourses": 1,
-    "rang": 32,
+    "rang": 33,
     "ptMoy": 30
   },
   {
@@ -24554,7 +25617,7 @@ export let ranking2026 =
     "nom": "COULON Lois",
     "points": 30,
     "nbCourses": 1,
-    "rang": 33,
+    "rang": 34,
     "ptMoy": 30
   },
   {
@@ -24563,7 +25626,7 @@ export let ranking2026 =
     "nom": "PERDREAU Mathis",
     "points": 30,
     "nbCourses": 2,
-    "rang": 34,
+    "rang": 35,
     "ptMoy": 15
   },
   {
@@ -24572,7 +25635,7 @@ export let ranking2026 =
     "nom": "VITTER Bastien",
     "points": 28,
     "nbCourses": 2,
-    "rang": 35,
+    "rang": 36,
     "ptMoy": 14
   },
   {
@@ -24581,7 +25644,16 @@ export let ranking2026 =
     "nom": "CHAPPE Matthieu",
     "points": 28,
     "nbCourses": 2,
-    "rang": 36,
+    "rang": 37,
+    "ptMoy": 14
+  },
+  {
+    "num_athlete": 3266996,
+    "categorie": "SE+M",
+    "nom": "VANDEVOORDE Jordan",
+    "points": 28,
+    "nbCourses": 2,
+    "rang": 38,
     "ptMoy": 14
   },
   {
@@ -24590,7 +25662,7 @@ export let ranking2026 =
     "nom": "AISSAT Mohamed",
     "points": 28,
     "nbCourses": 1,
-    "rang": 37,
+    "rang": 39,
     "ptMoy": 28
   },
   {
@@ -24599,7 +25671,7 @@ export let ranking2026 =
     "nom": "BRZOSKA Igor",
     "points": 26,
     "nbCourses": 2,
-    "rang": 38,
+    "rang": 40,
     "ptMoy": 13
   },
   {
@@ -24608,7 +25680,7 @@ export let ranking2026 =
     "nom": "BLANCHARD Julien",
     "points": 24,
     "nbCourses": 1,
-    "rang": 39,
+    "rang": 41,
     "ptMoy": 24
   },
   {
@@ -24617,7 +25689,7 @@ export let ranking2026 =
     "nom": "LANNUZEL Gael",
     "points": 24,
     "nbCourses": 1,
-    "rang": 40,
+    "rang": 42,
     "ptMoy": 24
   },
   {
@@ -24626,7 +25698,7 @@ export let ranking2026 =
     "nom": "THIRY Nicolas",
     "points": 24,
     "nbCourses": 2,
-    "rang": 41,
+    "rang": 43,
     "ptMoy": 12
   },
   {
@@ -24635,7 +25707,7 @@ export let ranking2026 =
     "nom": "MANCENALEZ Julien",
     "points": 24,
     "nbCourses": 1,
-    "rang": 42,
+    "rang": 44,
     "ptMoy": 24
   },
   {
@@ -24644,7 +25716,7 @@ export let ranking2026 =
     "nom": "RENARD Anthony",
     "points": 24,
     "nbCourses": 1,
-    "rang": 43,
+    "rang": 45,
     "ptMoy": 24
   },
   {
@@ -24653,7 +25725,7 @@ export let ranking2026 =
     "nom": "LAGASSE Anthony",
     "points": 24,
     "nbCourses": 1,
-    "rang": 44,
+    "rang": 46,
     "ptMoy": 24
   },
   {
@@ -24662,7 +25734,7 @@ export let ranking2026 =
     "nom": "NEVEUX Mickael",
     "points": 24,
     "nbCourses": 1,
-    "rang": 45,
+    "rang": 47,
     "ptMoy": 24
   },
   {
@@ -24671,7 +25743,7 @@ export let ranking2026 =
     "nom": "LUCAK Corentin",
     "points": 24,
     "nbCourses": 1,
-    "rang": 46,
+    "rang": 48,
     "ptMoy": 24
   },
   {
@@ -24680,7 +25752,7 @@ export let ranking2026 =
     "nom": "RAU Bastien",
     "points": 22,
     "nbCourses": 1,
-    "rang": 47,
+    "rang": 49,
     "ptMoy": 22
   },
   {
@@ -24689,7 +25761,7 @@ export let ranking2026 =
     "nom": "FRITSCHE Aubin",
     "points": 22,
     "nbCourses": 1,
-    "rang": 48,
+    "rang": 50,
     "ptMoy": 22
   },
   {
@@ -24698,7 +25770,7 @@ export let ranking2026 =
     "nom": "MANY Fabrizio",
     "points": 22,
     "nbCourses": 2,
-    "rang": 49,
+    "rang": 51,
     "ptMoy": 11
   },
   {
@@ -24707,7 +25779,7 @@ export let ranking2026 =
     "nom": "PETIT Damien",
     "points": 22,
     "nbCourses": 1,
-    "rang": 50,
+    "rang": 52,
     "ptMoy": 22
   },
   {
@@ -24716,7 +25788,7 @@ export let ranking2026 =
     "nom": "OUTTIGHIR Dyne",
     "points": 22,
     "nbCourses": 2,
-    "rang": 51,
+    "rang": 53,
     "ptMoy": 11
   },
   {
@@ -24725,7 +25797,7 @@ export let ranking2026 =
     "nom": "SCHWANNER Joel",
     "points": 21,
     "nbCourses": 1,
-    "rang": 52,
+    "rang": 54,
     "ptMoy": 21
   },
   {
@@ -24734,8 +25806,17 @@ export let ranking2026 =
     "nom": "OUANNOUGHI Billel",
     "points": 20,
     "nbCourses": 1,
-    "rang": 53,
+    "rang": 55,
     "ptMoy": 20
+  },
+  {
+    "num_athlete": 1279933,
+    "categorie": "SE+M",
+    "nom": "SERVAIS Cody",
+    "points": 20,
+    "nbCourses": 2,
+    "rang": 56,
+    "ptMoy": 10
   },
   {
     "num_athlete": 1849365,
@@ -24743,7 +25824,7 @@ export let ranking2026 =
     "nom": "FERT Guillaume",
     "points": 20,
     "nbCourses": 1,
-    "rang": 54,
+    "rang": 57,
     "ptMoy": 20
   },
   {
@@ -24752,7 +25833,7 @@ export let ranking2026 =
     "nom": "BLOQUEL Timothe",
     "points": 20,
     "nbCourses": 1,
-    "rang": 55,
+    "rang": 58,
     "ptMoy": 20
   },
   {
@@ -24761,7 +25842,7 @@ export let ranking2026 =
     "nom": "AUBERT Maxime",
     "points": 20,
     "nbCourses": 1,
-    "rang": 56,
+    "rang": 59,
     "ptMoy": 20
   },
   {
@@ -24770,7 +25851,7 @@ export let ranking2026 =
     "nom": "CHAURE Benjamin",
     "points": 20,
     "nbCourses": 1,
-    "rang": 57,
+    "rang": 60,
     "ptMoy": 20
   },
   {
@@ -24779,7 +25860,7 @@ export let ranking2026 =
     "nom": "CAGNEAUX Justin",
     "points": 20,
     "nbCourses": 1,
-    "rang": 58,
+    "rang": 61,
     "ptMoy": 20
   },
   {
@@ -24788,7 +25869,7 @@ export let ranking2026 =
     "nom": "FRICOTEAU Theo",
     "points": 20,
     "nbCourses": 1,
-    "rang": 59,
+    "rang": 62,
     "ptMoy": 20
   },
   {
@@ -24797,7 +25878,7 @@ export let ranking2026 =
     "nom": "CHARPENTIER Benjamin",
     "points": 20,
     "nbCourses": 2,
-    "rang": 60,
+    "rang": 63,
     "ptMoy": 10
   },
   {
@@ -24806,7 +25887,7 @@ export let ranking2026 =
     "nom": "DAZY Bryan",
     "points": 20,
     "nbCourses": 1,
-    "rang": 61,
+    "rang": 64,
     "ptMoy": 20
   },
   {
@@ -24815,7 +25896,7 @@ export let ranking2026 =
     "nom": "JEANNOT Samuel",
     "points": 20,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 65,
     "ptMoy": 20
   },
   {
@@ -24824,7 +25905,7 @@ export let ranking2026 =
     "nom": "LEMOINE Maximilien",
     "points": 20,
     "nbCourses": 2,
-    "rang": 63,
+    "rang": 66,
     "ptMoy": 10
   },
   {
@@ -24833,7 +25914,7 @@ export let ranking2026 =
     "nom": "GONDA Gustave",
     "points": 18,
     "nbCourses": 1,
-    "rang": 64,
+    "rang": 67,
     "ptMoy": 18
   },
   {
@@ -24842,7 +25923,7 @@ export let ranking2026 =
     "nom": "FUCHO Diego",
     "points": 18,
     "nbCourses": 1,
-    "rang": 65,
+    "rang": 68,
     "ptMoy": 18
   },
   {
@@ -24851,7 +25932,7 @@ export let ranking2026 =
     "nom": "MONVOISIN Camille",
     "points": 18,
     "nbCourses": 1,
-    "rang": 66,
+    "rang": 69,
     "ptMoy": 18
   },
   {
@@ -24860,7 +25941,7 @@ export let ranking2026 =
     "nom": "MARSAN Bastien",
     "points": 18,
     "nbCourses": 1,
-    "rang": 67,
+    "rang": 70,
     "ptMoy": 18
   },
   {
@@ -24869,7 +25950,7 @@ export let ranking2026 =
     "nom": "SPITALERI Aurelien",
     "points": 18,
     "nbCourses": 1,
-    "rang": 68,
+    "rang": 71,
     "ptMoy": 18
   },
   {
@@ -24878,7 +25959,7 @@ export let ranking2026 =
     "nom": "GEENONS Thomas",
     "points": 18,
     "nbCourses": 1,
-    "rang": 69,
+    "rang": 72,
     "ptMoy": 18
   },
   {
@@ -24887,7 +25968,7 @@ export let ranking2026 =
     "nom": "RENARD Romain",
     "points": 18,
     "nbCourses": 2,
-    "rang": 70,
+    "rang": 73,
     "ptMoy": 9
   },
   {
@@ -24896,7 +25977,7 @@ export let ranking2026 =
     "nom": "DA FONCECA Theo",
     "points": 18,
     "nbCourses": 1,
-    "rang": 71,
+    "rang": 74,
     "ptMoy": 18
   },
   {
@@ -24905,7 +25986,7 @@ export let ranking2026 =
     "nom": "PILARDEAU Etienne",
     "points": 18,
     "nbCourses": 1,
-    "rang": 72,
+    "rang": 75,
     "ptMoy": 18
   },
   {
@@ -24914,7 +25995,7 @@ export let ranking2026 =
     "nom": "ARTUS Valentin",
     "points": 18,
     "nbCourses": 2,
-    "rang": 73,
+    "rang": 76,
     "ptMoy": 9
   },
   {
@@ -24923,7 +26004,7 @@ export let ranking2026 =
     "nom": "ANDRY Dorian",
     "points": 18,
     "nbCourses": 1,
-    "rang": 74,
+    "rang": 77,
     "ptMoy": 18
   },
   {
@@ -24932,7 +26013,7 @@ export let ranking2026 =
     "nom": "SOUDANT Gregoire",
     "points": 18,
     "nbCourses": 1,
-    "rang": 75,
+    "rang": 78,
     "ptMoy": 18
   },
   {
@@ -24941,7 +26022,7 @@ export let ranking2026 =
     "nom": "LARDENOIS Yann",
     "points": 16,
     "nbCourses": 1,
-    "rang": 76,
+    "rang": 79,
     "ptMoy": 16
   },
   {
@@ -24950,7 +26031,7 @@ export let ranking2026 =
     "nom": "WAFFLARD Baptiste",
     "points": 16,
     "nbCourses": 1,
-    "rang": 77,
+    "rang": 80,
     "ptMoy": 16
   },
   {
@@ -24959,16 +26040,7 @@ export let ranking2026 =
     "nom": "PAULET Louis",
     "points": 16,
     "nbCourses": 1,
-    "rang": 78,
-    "ptMoy": 16
-  },
-  {
-    "num_athlete": 3266996,
-    "categorie": "SE+M",
-    "nom": "VANDEVOORDE Jordan",
-    "points": 16,
-    "nbCourses": 1,
-    "rang": 79,
+    "rang": 81,
     "ptMoy": 16
   },
   {
@@ -24977,7 +26049,7 @@ export let ranking2026 =
     "nom": "DURIEUX Damien",
     "points": 16,
     "nbCourses": 1,
-    "rang": 80,
+    "rang": 82,
     "ptMoy": 16
   },
   {
@@ -24986,7 +26058,7 @@ export let ranking2026 =
     "nom": "RENOLLET Guillem",
     "points": 16,
     "nbCourses": 1,
-    "rang": 81,
+    "rang": 83,
     "ptMoy": 16
   },
   {
@@ -24995,7 +26067,7 @@ export let ranking2026 =
     "nom": "DUQUESNE Romain",
     "points": 16,
     "nbCourses": 1,
-    "rang": 82,
+    "rang": 84,
     "ptMoy": 16
   },
   {
@@ -25004,7 +26076,7 @@ export let ranking2026 =
     "nom": "VERSCHAVE Benoit",
     "points": 16,
     "nbCourses": 1,
-    "rang": 83,
+    "rang": 85,
     "ptMoy": 16
   },
   {
@@ -25013,7 +26085,7 @@ export let ranking2026 =
     "nom": "GRENIER Antoine",
     "points": 16,
     "nbCourses": 1,
-    "rang": 84,
+    "rang": 86,
     "ptMoy": 16
   },
   {
@@ -25022,7 +26094,7 @@ export let ranking2026 =
     "nom": "ANDREUX Alexis",
     "points": 16,
     "nbCourses": 1,
-    "rang": 85,
+    "rang": 87,
     "ptMoy": 16
   },
   {
@@ -25031,7 +26103,7 @@ export let ranking2026 =
     "nom": "MARY Sebastien",
     "points": 14,
     "nbCourses": 2,
-    "rang": 86,
+    "rang": 88,
     "ptMoy": 7
   },
   {
@@ -25040,7 +26112,7 @@ export let ranking2026 =
     "nom": "DE AMORIN Sacha",
     "points": 14,
     "nbCourses": 1,
-    "rang": 87,
+    "rang": 89,
     "ptMoy": 14
   },
   {
@@ -25049,7 +26121,7 @@ export let ranking2026 =
     "nom": "LARNO Julien",
     "points": 14,
     "nbCourses": 1,
-    "rang": 88,
+    "rang": 90,
     "ptMoy": 14
   },
   {
@@ -25058,7 +26130,7 @@ export let ranking2026 =
     "nom": "PREVOTEAUX Adrien",
     "points": 14,
     "nbCourses": 1,
-    "rang": 89,
+    "rang": 91,
     "ptMoy": 14
   },
   {
@@ -25067,7 +26139,7 @@ export let ranking2026 =
     "nom": "SENECHAL Aymrik",
     "points": 14,
     "nbCourses": 1,
-    "rang": 90,
+    "rang": 92,
     "ptMoy": 14
   },
   {
@@ -25076,7 +26148,7 @@ export let ranking2026 =
     "nom": "PECHEUX Pierre",
     "points": 14,
     "nbCourses": 1,
-    "rang": 91,
+    "rang": 93,
     "ptMoy": 14
   },
   {
@@ -25085,7 +26157,7 @@ export let ranking2026 =
     "nom": "CROUET Alexis",
     "points": 14,
     "nbCourses": 1,
-    "rang": 92,
+    "rang": 94,
     "ptMoy": 14
   },
   {
@@ -25094,7 +26166,7 @@ export let ranking2026 =
     "nom": "RICHARD Dimitry",
     "points": 14,
     "nbCourses": 1,
-    "rang": 93,
+    "rang": 95,
     "ptMoy": 14
   },
   {
@@ -25103,7 +26175,7 @@ export let ranking2026 =
     "nom": "AMOURA Sofiane",
     "points": 14,
     "nbCourses": 1,
-    "rang": 94,
+    "rang": 96,
     "ptMoy": 14
   },
   {
@@ -25112,7 +26184,7 @@ export let ranking2026 =
     "nom": "LE BARH Maden",
     "points": 14,
     "nbCourses": 1,
-    "rang": 95,
+    "rang": 97,
     "ptMoy": 14
   },
   {
@@ -25121,7 +26193,7 @@ export let ranking2026 =
     "nom": "PICARD Axel",
     "points": 12,
     "nbCourses": 1,
-    "rang": 96,
+    "rang": 98,
     "ptMoy": 12
   },
   {
@@ -25130,16 +26202,7 @@ export let ranking2026 =
     "nom": "BLOQUEL Gauthier",
     "points": 12,
     "nbCourses": 1,
-    "rang": 97,
-    "ptMoy": 12
-  },
-  {
-    "num_athlete": 1812665,
-    "categorie": "SE+M",
-    "nom": "GIZZI Aurelien",
-    "points": 12,
-    "nbCourses": 1,
-    "rang": 98,
+    "rang": 99,
     "ptMoy": 12
   },
   {
@@ -25148,7 +26211,7 @@ export let ranking2026 =
     "nom": "BERTRAND Joris",
     "points": 12,
     "nbCourses": 1,
-    "rang": 99,
+    "rang": 100,
     "ptMoy": 12
   },
   {
@@ -25157,7 +26220,7 @@ export let ranking2026 =
     "nom": "HEGO Kevin",
     "points": 12,
     "nbCourses": 1,
-    "rang": 100,
+    "rang": 101,
     "ptMoy": 12
   },
   {
@@ -25166,7 +26229,7 @@ export let ranking2026 =
     "nom": "CANTIN Christopher",
     "points": 12,
     "nbCourses": 1,
-    "rang": 101,
+    "rang": 102,
     "ptMoy": 12
   },
   {
@@ -25175,7 +26238,7 @@ export let ranking2026 =
     "nom": "DERVIN Julien",
     "points": 12,
     "nbCourses": 1,
-    "rang": 102,
+    "rang": 103,
     "ptMoy": 12
   },
   {
@@ -25184,7 +26247,7 @@ export let ranking2026 =
     "nom": "HUGOT Anthony",
     "points": 12,
     "nbCourses": 1,
-    "rang": 103,
+    "rang": 104,
     "ptMoy": 12
   },
   {
@@ -25193,22 +26256,13 @@ export let ranking2026 =
     "nom": "HARDOUIN Quentin",
     "points": 12,
     "nbCourses": 1,
-    "rang": 104,
+    "rang": 105,
     "ptMoy": 12
   },
   {
     "num_athlete": 1162993,
     "categorie": "SE+M",
     "nom": "BRUNEAUX Aurelien",
-    "points": 10,
-    "nbCourses": 1,
-    "rang": 105,
-    "ptMoy": 10
-  },
-  {
-    "num_athlete": 1279933,
-    "categorie": "SE+M",
-    "nom": "SERVAIS Cody",
     "points": 10,
     "nbCourses": 1,
     "rang": 106,
@@ -25380,19 +26434,19 @@ export let ranking2026 =
     "num_athlete": 1731368,
     "categorie": "TCM",
     "nom": "REBOURGEON Mickael",
-    "points": 201,
-    "nbCourses": 8,
+    "points": 225,
+    "nbCourses": 9,
     "rang": 1,
-    "ptMoy": 25.1
+    "ptMoy": 25
   },
   {
     "num_athlete": 2019895,
     "categorie": "TCM",
     "nom": "BUSSIERE Nicolas",
-    "points": 159,
-    "nbCourses": 6,
+    "points": 187,
+    "nbCourses": 7,
     "rang": 2,
-    "ptMoy": 26.5
+    "ptMoy": 26.7
   },
   {
     "num_athlete": 2466741,
@@ -25407,10 +26461,28 @@ export let ranking2026 =
     "num_athlete": 2318955,
     "categorie": "TCM",
     "nom": "GAMANE Mouloud",
-    "points": 116,
-    "nbCourses": 5,
+    "points": 130,
+    "nbCourses": 6,
     "rang": 4,
-    "ptMoy": 23.2
+    "ptMoy": 21.7
+  },
+  {
+    "num_athlete": 2278204,
+    "categorie": "TCM",
+    "nom": "CHARTIER Alan",
+    "points": 126,
+    "nbCourses": 5,
+    "rang": 5,
+    "ptMoy": 25.2
+  },
+  {
+    "num_athlete": 3579326,
+    "categorie": "TCM",
+    "nom": "VASSAN Victorien",
+    "points": 126,
+    "nbCourses": 5,
+    "rang": 6,
+    "ptMoy": 25.2
   },
   {
     "num_athlete": 1827204,
@@ -25418,26 +26490,8 @@ export let ranking2026 =
     "nom": "MACARET Nicolas",
     "points": 107,
     "nbCourses": 5,
-    "rang": 5,
-    "ptMoy": 21.4
-  },
-  {
-    "num_athlete": 2278204,
-    "categorie": "TCM",
-    "nom": "CHARTIER Alan",
-    "points": 104,
-    "nbCourses": 4,
-    "rang": 6,
-    "ptMoy": 26
-  },
-  {
-    "num_athlete": 3579326,
-    "categorie": "TCM",
-    "nom": "VASSAN Victorien",
-    "points": 100,
-    "nbCourses": 4,
     "rang": 7,
-    "ptMoy": 25
+    "ptMoy": 21.4
   },
   {
     "num_athlete": 189751,
@@ -25458,13 +26512,31 @@ export let ranking2026 =
     "ptMoy": 25.7
   },
   {
+    "num_athlete": 2456603,
+    "categorie": "TCM",
+    "nom": "MAGONET Hugo",
+    "points": 72,
+    "nbCourses": 5,
+    "rang": 10,
+    "ptMoy": 14.4
+  },
+  {
     "num_athlete": 3419761,
     "categorie": "TCM",
     "nom": "MARINTHE Ludwig",
     "points": 72,
     "nbCourses": 4,
-    "rang": 10,
+    "rang": 11,
     "ptMoy": 18
+  },
+  {
+    "num_athlete": 778801,
+    "categorie": "TCM",
+    "nom": "DE BLOCK Benjamin",
+    "points": 72,
+    "nbCourses": 3,
+    "rang": 12,
+    "ptMoy": 24
   },
   {
     "num_athlete": 998216,
@@ -25472,7 +26544,7 @@ export let ranking2026 =
     "nom": "SUQUET Nicolas",
     "points": 70,
     "nbCourses": 4,
-    "rang": 11,
+    "rang": 13,
     "ptMoy": 17.5
   },
   {
@@ -25481,7 +26553,7 @@ export let ranking2026 =
     "nom": "LECLERCQ Valentin",
     "points": 68,
     "nbCourses": 3,
-    "rang": 12,
+    "rang": 14,
     "ptMoy": 22.7
   },
   {
@@ -25490,7 +26562,7 @@ export let ranking2026 =
     "nom": "PIERLOT Martin",
     "points": 64,
     "nbCourses": 3,
-    "rang": 13,
+    "rang": 15,
     "ptMoy": 21.3
   },
   {
@@ -25499,7 +26571,7 @@ export let ranking2026 =
     "nom": "LESCOUET Damien",
     "points": 58,
     "nbCourses": 4,
-    "rang": 14,
+    "rang": 16,
     "ptMoy": 14.5
   },
   {
@@ -25508,26 +26580,17 @@ export let ranking2026 =
     "nom": "NAUTREZ Sebastien",
     "points": 56,
     "nbCourses": 3,
-    "rang": 15,
+    "rang": 17,
     "ptMoy": 18.7
   },
   {
-    "num_athlete": 2456603,
+    "num_athlete": 1333262,
     "categorie": "TCM",
-    "nom": "MAGONET Hugo",
-    "points": 54,
+    "nom": "TAILLEUR Bryan",
+    "points": 50,
     "nbCourses": 4,
-    "rang": 16,
-    "ptMoy": 13.5
-  },
-  {
-    "num_athlete": 778801,
-    "categorie": "TCM",
-    "nom": "DE BLOCK Benjamin",
-    "points": 52,
-    "nbCourses": 2,
-    "rang": 17,
-    "ptMoy": 26
+    "rang": 18,
+    "ptMoy": 12.5
   },
   {
     "num_athlete": 1546705,
@@ -25535,7 +26598,7 @@ export let ranking2026 =
     "nom": "MARTEAUX Brian",
     "points": 50,
     "nbCourses": 3,
-    "rang": 18,
+    "rang": 19,
     "ptMoy": 16.7
   },
   {
@@ -25544,7 +26607,7 @@ export let ranking2026 =
     "nom": "RANVE Hugo",
     "points": 50,
     "nbCourses": 2,
-    "rang": 19,
+    "rang": 20,
     "ptMoy": 25
   },
   {
@@ -25553,7 +26616,7 @@ export let ranking2026 =
     "nom": "ZIDANE Camil",
     "points": 48,
     "nbCourses": 3,
-    "rang": 20,
+    "rang": 21,
     "ptMoy": 16
   },
   {
@@ -25562,7 +26625,7 @@ export let ranking2026 =
     "nom": "ANTOINE Frederic",
     "points": 48,
     "nbCourses": 3,
-    "rang": 21,
+    "rang": 22,
     "ptMoy": 16
   },
   {
@@ -25571,8 +26634,17 @@ export let ranking2026 =
     "nom": "VINGADASSALOM Logan",
     "points": 46,
     "nbCourses": 3,
-    "rang": 22,
+    "rang": 23,
     "ptMoy": 15.3
+  },
+  {
+    "num_athlete": 2137622,
+    "categorie": "TCM",
+    "nom": "NEVEUX Florent",
+    "points": 45,
+    "nbCourses": 3,
+    "rang": 24,
+    "ptMoy": 15
   },
   {
     "num_athlete": 1414672,
@@ -25580,7 +26652,7 @@ export let ranking2026 =
     "nom": "PREITE Valentin",
     "points": 44,
     "nbCourses": 3,
-    "rang": 23,
+    "rang": 25,
     "ptMoy": 14.7
   },
   {
@@ -25589,7 +26661,7 @@ export let ranking2026 =
     "nom": "JET Florian",
     "points": 42,
     "nbCourses": 3,
-    "rang": 24,
+    "rang": 26,
     "ptMoy": 14
   },
   {
@@ -25598,7 +26670,7 @@ export let ranking2026 =
     "nom": "DENTURCK Gregory",
     "points": 42,
     "nbCourses": 2,
-    "rang": 25,
+    "rang": 27,
     "ptMoy": 21
   },
   {
@@ -25607,7 +26679,7 @@ export let ranking2026 =
     "nom": "HUSSON Steve",
     "points": 42,
     "nbCourses": 3,
-    "rang": 26,
+    "rang": 28,
     "ptMoy": 14
   },
   {
@@ -25616,7 +26688,7 @@ export let ranking2026 =
     "nom": "BRAQUET Jacques",
     "points": 38,
     "nbCourses": 2,
-    "rang": 27,
+    "rang": 29,
     "ptMoy": 19
   },
   {
@@ -25625,7 +26697,7 @@ export let ranking2026 =
     "nom": "MORLET Gwenael",
     "points": 38,
     "nbCourses": 3,
-    "rang": 28,
+    "rang": 30,
     "ptMoy": 12.7
   },
   {
@@ -25634,17 +26706,8 @@ export let ranking2026 =
     "nom": "LOUIS Jimmy",
     "points": 36,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 31,
     "ptMoy": 18
-  },
-  {
-    "num_athlete": 1333262,
-    "categorie": "TCM",
-    "nom": "TAILLEUR Bryan",
-    "points": 34,
-    "nbCourses": 3,
-    "rang": 30,
-    "ptMoy": 11.3
   },
   {
     "num_athlete": 3265390,
@@ -25652,7 +26715,7 @@ export let ranking2026 =
     "nom": "CLAUDE Cyril",
     "points": 34,
     "nbCourses": 2,
-    "rang": 31,
+    "rang": 32,
     "ptMoy": 17
   },
   {
@@ -25661,7 +26724,7 @@ export let ranking2026 =
     "nom": "LOY Arthur",
     "points": 34,
     "nbCourses": 2,
-    "rang": 32,
+    "rang": 33,
     "ptMoy": 17
   },
   {
@@ -25670,7 +26733,7 @@ export let ranking2026 =
     "nom": "AKHDAR Noe",
     "points": 34,
     "nbCourses": 2,
-    "rang": 33,
+    "rang": 34,
     "ptMoy": 17
   },
   {
@@ -25679,17 +26742,8 @@ export let ranking2026 =
     "nom": "LAKHDARI Valentin",
     "points": 34,
     "nbCourses": 2,
-    "rang": 34,
-    "ptMoy": 17
-  },
-  {
-    "num_athlete": 2137622,
-    "categorie": "TCM",
-    "nom": "NEVEUX Florent",
-    "points": 33,
-    "nbCourses": 2,
     "rang": 35,
-    "ptMoy": 16.5
+    "ptMoy": 17
   },
   {
     "num_athlete": 2310742,
@@ -26439,12 +27493,21 @@ export let ranking2026 =
     "ptMoy": 10
   },
   {
+    "num_athlete": 1812665,
+    "categorie": "TCM",
+    "nom": "GIZZI Aurelien",
+    "points": 10,
+    "nbCourses": 1,
+    "rang": 119,
+    "ptMoy": 10
+  },
+  {
     "num_athlete": 2226460,
     "categorie": "TCM",
     "nom": "MARSAN Bastien",
     "points": 10,
     "nbCourses": 1,
-    "rang": 119,
+    "rang": 120,
     "ptMoy": 10
   },
   {
@@ -26453,7 +27516,7 @@ export let ranking2026 =
     "nom": "THIRY Nicolas",
     "points": 10,
     "nbCourses": 1,
-    "rang": 120,
+    "rang": 121,
     "ptMoy": 10
   },
   {
@@ -26462,7 +27525,7 @@ export let ranking2026 =
     "nom": "GRISON Stephane",
     "points": 10,
     "nbCourses": 1,
-    "rang": 121,
+    "rang": 122,
     "ptMoy": 10
   },
   {
@@ -26471,7 +27534,7 @@ export let ranking2026 =
     "nom": "BRICAU Benoit",
     "points": 10,
     "nbCourses": 1,
-    "rang": 122,
+    "rang": 123,
     "ptMoy": 10
   },
   {
@@ -26480,7 +27543,7 @@ export let ranking2026 =
     "nom": "GEENONS Thomas",
     "points": 10,
     "nbCourses": 1,
-    "rang": 123,
+    "rang": 124,
     "ptMoy": 10
   },
   {
@@ -26489,7 +27552,7 @@ export let ranking2026 =
     "nom": "PAULET Louis",
     "points": 10,
     "nbCourses": 1,
-    "rang": 124,
+    "rang": 125,
     "ptMoy": 10
   },
   {
@@ -26498,7 +27561,7 @@ export let ranking2026 =
     "nom": "HALLET Guillaume",
     "points": 10,
     "nbCourses": 1,
-    "rang": 125,
+    "rang": 126,
     "ptMoy": 10
   },
   {
@@ -26507,7 +27570,7 @@ export let ranking2026 =
     "nom": "HENRY Christophe",
     "points": 10,
     "nbCourses": 1,
-    "rang": 126,
+    "rang": 127,
     "ptMoy": 10
   },
   {
@@ -26516,7 +27579,7 @@ export let ranking2026 =
     "nom": "PETITPAS Julien",
     "points": 10,
     "nbCourses": 1,
-    "rang": 127,
+    "rang": 128,
     "ptMoy": 10
   },
   {
@@ -26525,7 +27588,7 @@ export let ranking2026 =
     "nom": "DAZY Bryan",
     "points": 10,
     "nbCourses": 1,
-    "rang": 128,
+    "rang": 129,
     "ptMoy": 10
   },
   {
@@ -26534,7 +27597,7 @@ export let ranking2026 =
     "nom": "SOUDANT Gregoire",
     "points": 10,
     "nbCourses": 1,
-    "rang": 129,
+    "rang": 130,
     "ptMoy": 10
   },
   {
@@ -26543,7 +27606,7 @@ export let ranking2026 =
     "nom": "GONDA Gustave",
     "points": 8,
     "nbCourses": 1,
-    "rang": 130,
+    "rang": 131,
     "ptMoy": 8
   },
   {
@@ -26552,7 +27615,7 @@ export let ranking2026 =
     "nom": "FLOTTE Reynald",
     "points": 8,
     "nbCourses": 1,
-    "rang": 131,
+    "rang": 132,
     "ptMoy": 8
   },
   {
@@ -26561,7 +27624,7 @@ export let ranking2026 =
     "nom": "MONVOISIN Camille",
     "points": 8,
     "nbCourses": 1,
-    "rang": 132,
+    "rang": 133,
     "ptMoy": 8
   },
   {
@@ -26570,7 +27633,7 @@ export let ranking2026 =
     "nom": "CLAINE Leon",
     "points": 8,
     "nbCourses": 1,
-    "rang": 133,
+    "rang": 134,
     "ptMoy": 8
   },
   {
@@ -26579,7 +27642,7 @@ export let ranking2026 =
     "nom": "MANCENALEZ Julien",
     "points": 8,
     "nbCourses": 1,
-    "rang": 134,
+    "rang": 135,
     "ptMoy": 8
   },
   {
@@ -26588,7 +27651,7 @@ export let ranking2026 =
     "nom": "VAUCHER Yohan",
     "points": 8,
     "nbCourses": 1,
-    "rang": 135,
+    "rang": 136,
     "ptMoy": 8
   },
   {
@@ -26597,7 +27660,7 @@ export let ranking2026 =
     "nom": "RANVE Jerome",
     "points": 8,
     "nbCourses": 1,
-    "rang": 136,
+    "rang": 137,
     "ptMoy": 8
   },
   {
@@ -26606,7 +27669,7 @@ export let ranking2026 =
     "nom": "DURIEUX Damien",
     "points": 8,
     "nbCourses": 1,
-    "rang": 137,
+    "rang": 138,
     "ptMoy": 8
   },
   {
@@ -26615,7 +27678,7 @@ export let ranking2026 =
     "nom": "HALTER Valentin",
     "points": 8,
     "nbCourses": 1,
-    "rang": 138,
+    "rang": 139,
     "ptMoy": 8
   },
   {
@@ -26624,7 +27687,7 @@ export let ranking2026 =
     "nom": "LEJEUNE Gauthier",
     "points": 8,
     "nbCourses": 1,
-    "rang": 139,
+    "rang": 140,
     "ptMoy": 8
   },
   {
@@ -26633,7 +27696,7 @@ export let ranking2026 =
     "nom": "RENOLLET Guillem",
     "points": 8,
     "nbCourses": 1,
-    "rang": 140,
+    "rang": 141,
     "ptMoy": 8
   },
   {
@@ -26642,7 +27705,7 @@ export let ranking2026 =
     "nom": "OUTTIGHIR Dyne",
     "points": 8,
     "nbCourses": 1,
-    "rang": 141,
+    "rang": 142,
     "ptMoy": 8
   },
   {
@@ -26651,7 +27714,7 @@ export let ranking2026 =
     "nom": "ANDREUX Alexis",
     "points": 8,
     "nbCourses": 1,
-    "rang": 142,
+    "rang": 143,
     "ptMoy": 8
   },
   {
@@ -26660,7 +27723,7 @@ export let ranking2026 =
     "nom": "MALICET Dominique",
     "points": 6,
     "nbCourses": 1,
-    "rang": 143,
+    "rang": 144,
     "ptMoy": 6
   },
   {
@@ -26669,7 +27732,7 @@ export let ranking2026 =
     "nom": "WARNIER Arthur",
     "points": 6,
     "nbCourses": 1,
-    "rang": 144,
+    "rang": 145,
     "ptMoy": 6
   },
   {
@@ -26678,7 +27741,7 @@ export let ranking2026 =
     "nom": "BAUDIER Florian",
     "points": 6,
     "nbCourses": 1,
-    "rang": 145,
+    "rang": 146,
     "ptMoy": 6
   },
   {
@@ -26687,7 +27750,7 @@ export let ranking2026 =
     "nom": "JACQUART Damien",
     "points": 6,
     "nbCourses": 1,
-    "rang": 146,
+    "rang": 147,
     "ptMoy": 6
   },
   {
@@ -26696,7 +27759,7 @@ export let ranking2026 =
     "nom": "INGLESE Nicolas",
     "points": 6,
     "nbCourses": 1,
-    "rang": 147,
+    "rang": 148,
     "ptMoy": 6
   },
   {
@@ -26705,7 +27768,7 @@ export let ranking2026 =
     "nom": "CHAURE Benjamin",
     "points": 6,
     "nbCourses": 1,
-    "rang": 148,
+    "rang": 149,
     "ptMoy": 6
   },
   {
@@ -26714,7 +27777,7 @@ export let ranking2026 =
     "nom": "HEGO Kevin",
     "points": 6,
     "nbCourses": 1,
-    "rang": 149,
+    "rang": 150,
     "ptMoy": 6
   },
   {
@@ -26723,7 +27786,7 @@ export let ranking2026 =
     "nom": "DUQUESNE Romain",
     "points": 6,
     "nbCourses": 1,
-    "rang": 150,
+    "rang": 151,
     "ptMoy": 6
   },
   {
@@ -26732,7 +27795,7 @@ export let ranking2026 =
     "nom": "VERSCHAVE Benoit",
     "points": 6,
     "nbCourses": 1,
-    "rang": 151,
+    "rang": 152,
     "ptMoy": 6
   },
   {
@@ -26741,7 +27804,7 @@ export let ranking2026 =
     "nom": "CHATEL Daniel",
     "points": 6,
     "nbCourses": 1,
-    "rang": 152,
+    "rang": 153,
     "ptMoy": 6
   },
   {
@@ -26750,7 +27813,7 @@ export let ranking2026 =
     "nom": "DUGENIE Christophe",
     "points": 4,
     "nbCourses": 1,
-    "rang": 153,
+    "rang": 154,
     "ptMoy": 4
   },
   {
@@ -26759,7 +27822,7 @@ export let ranking2026 =
     "nom": "DECOMBIS Jean-Luc",
     "points": 4,
     "nbCourses": 1,
-    "rang": 154,
+    "rang": 155,
     "ptMoy": 4
   },
   {
@@ -26768,7 +27831,7 @@ export let ranking2026 =
     "nom": "DE AMORIN Sacha",
     "points": 4,
     "nbCourses": 1,
-    "rang": 155,
+    "rang": 156,
     "ptMoy": 4
   },
   {
@@ -26777,7 +27840,7 @@ export let ranking2026 =
     "nom": "FRENNEAUX Valentin",
     "points": 4,
     "nbCourses": 1,
-    "rang": 156,
+    "rang": 157,
     "ptMoy": 4
   },
   {
@@ -26786,7 +27849,7 @@ export let ranking2026 =
     "nom": "APPENZELLER Laurent",
     "points": 4,
     "nbCourses": 1,
-    "rang": 157,
+    "rang": 158,
     "ptMoy": 4
   },
   {
@@ -26795,7 +27858,7 @@ export let ranking2026 =
     "nom": "CHAPPE Matthieu",
     "points": 4,
     "nbCourses": 1,
-    "rang": 158,
+    "rang": 159,
     "ptMoy": 4
   },
   {
@@ -26804,7 +27867,7 @@ export let ranking2026 =
     "nom": "LAMBOT Mickael",
     "points": 4,
     "nbCourses": 1,
-    "rang": 159,
+    "rang": 160,
     "ptMoy": 4
   },
   {
@@ -26813,7 +27876,7 @@ export let ranking2026 =
     "nom": "PREVOTEAUX Adrien",
     "points": 4,
     "nbCourses": 1,
-    "rang": 160,
+    "rang": 161,
     "ptMoy": 4
   },
   {
@@ -26822,7 +27885,7 @@ export let ranking2026 =
     "nom": "DROUET Sebastien",
     "points": 4,
     "nbCourses": 1,
-    "rang": 161,
+    "rang": 162,
     "ptMoy": 4
   },
   {
@@ -26831,7 +27894,7 @@ export let ranking2026 =
     "nom": "CROUET Alexis",
     "points": 4,
     "nbCourses": 1,
-    "rang": 162,
+    "rang": 163,
     "ptMoy": 4
   },
   {
@@ -26840,7 +27903,7 @@ export let ranking2026 =
     "nom": "PICARD Axel",
     "points": 2,
     "nbCourses": 1,
-    "rang": 163,
+    "rang": 164,
     "ptMoy": 2
   },
   {
@@ -26849,7 +27912,7 @@ export let ranking2026 =
     "nom": "LAMY Ludovic",
     "points": 2,
     "nbCourses": 1,
-    "rang": 164,
+    "rang": 165,
     "ptMoy": 2
   },
   {
@@ -26858,17 +27921,17 @@ export let ranking2026 =
     "nom": "POLITO David",
     "points": 2,
     "nbCourses": 1,
-    "rang": 165,
+    "rang": 166,
     "ptMoy": 2
   },
   {
     "num_athlete": 1731368,
     "categorie": "V1M",
     "nom": "REBOURGEON Mickael",
-    "points": 235,
-    "nbCourses": 8,
+    "points": 263,
+    "nbCourses": 9,
     "rang": 1,
-    "ptMoy": 29.4
+    "ptMoy": 29.2
   },
   {
     "num_athlete": 1546705,
@@ -26907,12 +27970,21 @@ export let ranking2026 =
     "ptMoy": 22
   },
   {
+    "num_athlete": 1333262,
+    "categorie": "V1M",
+    "nom": "TAILLEUR Bryan",
+    "points": 102,
+    "nbCourses": 5,
+    "rang": 6,
+    "ptMoy": 20.4
+  },
+  {
     "num_athlete": 189751,
     "categorie": "V1M",
     "nom": "ZACARIAS Jeremy",
     "points": 101,
     "nbCourses": 3,
-    "rang": 6,
+    "rang": 7,
     "ptMoy": 33.7
   },
   {
@@ -26921,8 +27993,26 @@ export let ranking2026 =
     "nom": "MARINTHE Ludwig",
     "points": 99,
     "nbCourses": 4,
-    "rang": 7,
+    "rang": 8,
     "ptMoy": 24.8
+  },
+  {
+    "num_athlete": 778801,
+    "categorie": "V1M",
+    "nom": "DE BLOCK Benjamin",
+    "points": 90,
+    "nbCourses": 3,
+    "rang": 9,
+    "ptMoy": 30
+  },
+  {
+    "num_athlete": 1297984,
+    "categorie": "V1M",
+    "nom": "BRAQUET Jacques",
+    "points": 83,
+    "nbCourses": 4,
+    "rang": 10,
+    "ptMoy": 20.8
   },
   {
     "num_athlete": 3589437,
@@ -26930,17 +28020,8 @@ export let ranking2026 =
     "nom": "DENTURCK Gregory",
     "points": 80,
     "nbCourses": 3,
-    "rang": 8,
+    "rang": 11,
     "ptMoy": 26.7
-  },
-  {
-    "num_athlete": 1333262,
-    "categorie": "V1M",
-    "nom": "TAILLEUR Bryan",
-    "points": 78,
-    "nbCourses": 4,
-    "rang": 9,
-    "ptMoy": 19.5
   },
   {
     "num_athlete": 3316611,
@@ -26948,7 +28029,7 @@ export let ranking2026 =
     "nom": "LESCOUET Damien",
     "points": 74,
     "nbCourses": 4,
-    "rang": 10,
+    "rang": 12,
     "ptMoy": 18.5
   },
   {
@@ -26957,7 +28038,7 @@ export let ranking2026 =
     "nom": "LEFORT Jeremy",
     "points": 72,
     "nbCourses": 3,
-    "rang": 11,
+    "rang": 13,
     "ptMoy": 24
   },
   {
@@ -26966,17 +28047,17 @@ export let ranking2026 =
     "nom": "ANTOINE Frederic",
     "points": 72,
     "nbCourses": 4,
-    "rang": 12,
+    "rang": 14,
     "ptMoy": 18
   },
   {
-    "num_athlete": 778801,
+    "num_athlete": 2779866,
     "categorie": "V1M",
-    "nom": "DE BLOCK Benjamin",
-    "points": 64,
-    "nbCourses": 2,
-    "rang": 13,
-    "ptMoy": 32
+    "nom": "AUGUSTE Olivier",
+    "points": 68,
+    "nbCourses": 4,
+    "rang": 15,
+    "ptMoy": 17
   },
   {
     "num_athlete": 1066090,
@@ -26984,17 +28065,8 @@ export let ranking2026 =
     "nom": "JET Florian",
     "points": 62,
     "nbCourses": 3,
-    "rang": 14,
+    "rang": 16,
     "ptMoy": 20.7
-  },
-  {
-    "num_athlete": 1297984,
-    "categorie": "V1M",
-    "nom": "BRAQUET Jacques",
-    "points": 61,
-    "nbCourses": 3,
-    "rang": 15,
-    "ptMoy": 20.3
   },
   {
     "num_athlete": 2623903,
@@ -27002,7 +28074,7 @@ export let ranking2026 =
     "nom": "VAUDE Jerome",
     "points": 57,
     "nbCourses": 3,
-    "rang": 16,
+    "rang": 17,
     "ptMoy": 19
   },
   {
@@ -27011,7 +28083,7 @@ export let ranking2026 =
     "nom": "MODAINE Vivien",
     "points": 56,
     "nbCourses": 3,
-    "rang": 17,
+    "rang": 18,
     "ptMoy": 18.7
   },
   {
@@ -27020,7 +28092,7 @@ export let ranking2026 =
     "nom": "GERARD Christopher",
     "points": 55,
     "nbCourses": 3,
-    "rang": 18,
+    "rang": 19,
     "ptMoy": 18.3
   },
   {
@@ -27029,7 +28101,7 @@ export let ranking2026 =
     "nom": "PINVIN Benoit",
     "points": 54,
     "nbCourses": 3,
-    "rang": 19,
+    "rang": 20,
     "ptMoy": 18
   },
   {
@@ -27038,7 +28110,7 @@ export let ranking2026 =
     "nom": "FLOTTE Reynald",
     "points": 52,
     "nbCourses": 2,
-    "rang": 20,
+    "rang": 21,
     "ptMoy": 26
   },
   {
@@ -27047,7 +28119,7 @@ export let ranking2026 =
     "nom": "ABGOUR Hamed",
     "points": 51,
     "nbCourses": 2,
-    "rang": 21,
+    "rang": 22,
     "ptMoy": 25.5
   },
   {
@@ -27056,17 +28128,17 @@ export let ranking2026 =
     "nom": "NDIAYE Ousseynou",
     "points": 48,
     "nbCourses": 2,
-    "rang": 22,
+    "rang": 23,
     "ptMoy": 24
   },
   {
-    "num_athlete": 2779866,
+    "num_athlete": 3200015,
     "categorie": "V1M",
-    "nom": "AUGUSTE Olivier",
-    "points": 48,
+    "nom": "NICOLAS Yann",
+    "points": 46,
     "nbCourses": 3,
-    "rang": 23,
-    "ptMoy": 16
+    "rang": 24,
+    "ptMoy": 15.3
   },
   {
     "num_athlete": 2923159,
@@ -27074,7 +28146,7 @@ export let ranking2026 =
     "nom": "LAMBOT Mickael",
     "points": 45,
     "nbCourses": 2,
-    "rang": 24,
+    "rang": 25,
     "ptMoy": 22.5
   },
   {
@@ -27083,7 +28155,7 @@ export let ranking2026 =
     "nom": "RENAUDIN Cedric",
     "points": 44,
     "nbCourses": 3,
-    "rang": 25,
+    "rang": 26,
     "ptMoy": 14.7
   },
   {
@@ -27092,7 +28164,7 @@ export let ranking2026 =
     "nom": "DEVREEZE Sebastien",
     "points": 44,
     "nbCourses": 3,
-    "rang": 26,
+    "rang": 27,
     "ptMoy": 14.7
   },
   {
@@ -27101,7 +28173,7 @@ export let ranking2026 =
     "nom": "TROTTIER Etienne",
     "points": 42,
     "nbCourses": 3,
-    "rang": 27,
+    "rang": 28,
     "ptMoy": 14
   },
   {
@@ -27110,7 +28182,7 @@ export let ranking2026 =
     "nom": "FLECHEUX Xavier",
     "points": 42,
     "nbCourses": 3,
-    "rang": 28,
+    "rang": 29,
     "ptMoy": 14
   },
   {
@@ -27119,7 +28191,7 @@ export let ranking2026 =
     "nom": "SANDRIN Xavier",
     "points": 40,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 30,
     "ptMoy": 20
   },
   {
@@ -27128,7 +28200,7 @@ export let ranking2026 =
     "nom": "THERRY Yannick",
     "points": 40,
     "nbCourses": 3,
-    "rang": 30,
+    "rang": 31,
     "ptMoy": 13.3
   },
   {
@@ -27137,7 +28209,7 @@ export let ranking2026 =
     "nom": "CLAINE Maxime",
     "points": 40,
     "nbCourses": 3,
-    "rang": 31,
+    "rang": 32,
     "ptMoy": 13.3
   },
   {
@@ -27146,7 +28218,7 @@ export let ranking2026 =
     "nom": "HALLET Guillaume",
     "points": 40,
     "nbCourses": 3,
-    "rang": 32,
+    "rang": 33,
     "ptMoy": 13.3
   },
   {
@@ -27155,8 +28227,17 @@ export let ranking2026 =
     "nom": "CLAUDE Cyril",
     "points": 40,
     "nbCourses": 2,
-    "rang": 33,
+    "rang": 34,
     "ptMoy": 20
+  },
+  {
+    "num_athlete": 3270558,
+    "categorie": "V1M",
+    "nom": "LAMY Ludovic",
+    "points": 40,
+    "nbCourses": 3,
+    "rang": 35,
+    "ptMoy": 13.3
   },
   {
     "num_athlete": 3276347,
@@ -27164,7 +28245,7 @@ export let ranking2026 =
     "nom": "CADET Romain",
     "points": 40,
     "nbCourses": 4,
-    "rang": 34,
+    "rang": 36,
     "ptMoy": 10
   },
   {
@@ -27173,7 +28254,7 @@ export let ranking2026 =
     "nom": "PENALBA Adrien",
     "points": 38,
     "nbCourses": 2,
-    "rang": 35,
+    "rang": 37,
     "ptMoy": 19
   },
   {
@@ -27182,7 +28263,7 @@ export let ranking2026 =
     "nom": "HENON Frederic",
     "points": 38,
     "nbCourses": 2,
-    "rang": 36,
+    "rang": 38,
     "ptMoy": 19
   },
   {
@@ -27191,7 +28272,7 @@ export let ranking2026 =
     "nom": "GERARD Bertrand",
     "points": 34,
     "nbCourses": 2,
-    "rang": 37,
+    "rang": 39,
     "ptMoy": 17
   },
   {
@@ -27200,8 +28281,17 @@ export let ranking2026 =
     "nom": "DROUET Sebastien",
     "points": 34,
     "nbCourses": 3,
-    "rang": 38,
+    "rang": 40,
     "ptMoy": 11.3
+  },
+  {
+    "num_athlete": 3499442,
+    "categorie": "V1M",
+    "nom": "DELBECQUE Mickael",
+    "points": 34,
+    "nbCourses": 2,
+    "rang": 41,
+    "ptMoy": 17
   },
   {
     "num_athlete": 2662004,
@@ -27209,7 +28299,7 @@ export let ranking2026 =
     "nom": "VAUCHER Yohan",
     "points": 32,
     "nbCourses": 2,
-    "rang": 39,
+    "rang": 42,
     "ptMoy": 16
   },
   {
@@ -27218,7 +28308,7 @@ export let ranking2026 =
     "nom": "DOUX Ludovic",
     "points": 32,
     "nbCourses": 2,
-    "rang": 40,
+    "rang": 43,
     "ptMoy": 16
   },
   {
@@ -27227,17 +28317,8 @@ export let ranking2026 =
     "nom": "LHOTELLERIE Clement",
     "points": 30,
     "nbCourses": 1,
-    "rang": 41,
+    "rang": 44,
     "ptMoy": 30
-  },
-  {
-    "num_athlete": 3200015,
-    "categorie": "V1M",
-    "nom": "NICOLAS Yann",
-    "points": 30,
-    "nbCourses": 2,
-    "rang": 42,
-    "ptMoy": 15
   },
   {
     "num_athlete": 3287567,
@@ -27245,7 +28326,7 @@ export let ranking2026 =
     "nom": "BRIARD Sebastien",
     "points": 30,
     "nbCourses": 2,
-    "rang": 43,
+    "rang": 45,
     "ptMoy": 15
   },
   {
@@ -27254,7 +28335,7 @@ export let ranking2026 =
     "nom": "BUFFET Maxime",
     "points": 28,
     "nbCourses": 2,
-    "rang": 44,
+    "rang": 46,
     "ptMoy": 14
   },
   {
@@ -27263,16 +28344,7 @@ export let ranking2026 =
     "nom": "NIETHEN Nicolas",
     "points": 28,
     "nbCourses": 2,
-    "rang": 45,
-    "ptMoy": 14
-  },
-  {
-    "num_athlete": 3270558,
-    "categorie": "V1M",
-    "nom": "LAMY Ludovic",
-    "points": 28,
-    "nbCourses": 2,
-    "rang": 46,
+    "rang": 47,
     "ptMoy": 14
   },
   {
@@ -27281,7 +28353,7 @@ export let ranking2026 =
     "nom": "INGLESE Nicolas",
     "points": 26,
     "nbCourses": 2,
-    "rang": 47,
+    "rang": 48,
     "ptMoy": 13
   },
   {
@@ -27290,7 +28362,7 @@ export let ranking2026 =
     "nom": "GRISON Stephane",
     "points": 24,
     "nbCourses": 1,
-    "rang": 48,
+    "rang": 49,
     "ptMoy": 24
   },
   {
@@ -27299,7 +28371,7 @@ export let ranking2026 =
     "nom": "CAMUS Renaud",
     "points": 24,
     "nbCourses": 2,
-    "rang": 49,
+    "rang": 50,
     "ptMoy": 12
   },
   {
@@ -27308,7 +28380,7 @@ export let ranking2026 =
     "nom": "PRZYBYLSKI Johann",
     "points": 24,
     "nbCourses": 1,
-    "rang": 50,
+    "rang": 51,
     "ptMoy": 24
   },
   {
@@ -27317,7 +28389,7 @@ export let ranking2026 =
     "nom": "LAMAILLE Joseph",
     "points": 22,
     "nbCourses": 2,
-    "rang": 51,
+    "rang": 52,
     "ptMoy": 11
   },
   {
@@ -27326,7 +28398,7 @@ export let ranking2026 =
     "nom": "ZIDANE Mehdi",
     "points": 22,
     "nbCourses": 1,
-    "rang": 52,
+    "rang": 53,
     "ptMoy": 22
   },
   {
@@ -27335,7 +28407,7 @@ export let ranking2026 =
     "nom": "BOUKELMOUN Riad",
     "points": 22,
     "nbCourses": 1,
-    "rang": 53,
+    "rang": 54,
     "ptMoy": 22
   },
   {
@@ -27344,7 +28416,7 @@ export let ranking2026 =
     "nom": "LESCOUET Fabien",
     "points": 22,
     "nbCourses": 2,
-    "rang": 54,
+    "rang": 55,
     "ptMoy": 11
   },
   {
@@ -27353,7 +28425,7 @@ export let ranking2026 =
     "nom": "VIERS Maxime",
     "points": 20,
     "nbCourses": 1,
-    "rang": 55,
+    "rang": 56,
     "ptMoy": 20
   },
   {
@@ -27362,7 +28434,7 @@ export let ranking2026 =
     "nom": "HURPET Cedric",
     "points": 20,
     "nbCourses": 2,
-    "rang": 56,
+    "rang": 57,
     "ptMoy": 10
   },
   {
@@ -27371,7 +28443,7 @@ export let ranking2026 =
     "nom": "FOULFOIN Mikael",
     "points": 20,
     "nbCourses": 1,
-    "rang": 57,
+    "rang": 58,
     "ptMoy": 20
   },
   {
@@ -27380,7 +28452,7 @@ export let ranking2026 =
     "nom": "ESTERMANN Mathieu",
     "points": 20,
     "nbCourses": 1,
-    "rang": 58,
+    "rang": 59,
     "ptMoy": 20
   },
   {
@@ -27389,7 +28461,7 @@ export let ranking2026 =
     "nom": "RONDEAU Juanito",
     "points": 20,
     "nbCourses": 2,
-    "rang": 59,
+    "rang": 60,
     "ptMoy": 10
   },
   {
@@ -27398,7 +28470,7 @@ export let ranking2026 =
     "nom": "DEQUENNE Anthony",
     "points": 18,
     "nbCourses": 1,
-    "rang": 60,
+    "rang": 61,
     "ptMoy": 18
   },
   {
@@ -27407,7 +28479,7 @@ export let ranking2026 =
     "nom": "HULOT Mikael",
     "points": 18,
     "nbCourses": 1,
-    "rang": 61,
+    "rang": 62,
     "ptMoy": 18
   },
   {
@@ -27416,7 +28488,7 @@ export let ranking2026 =
     "nom": "LEBARS Guillaume",
     "points": 18,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 63,
     "ptMoy": 18
   },
   {
@@ -27425,7 +28497,7 @@ export let ranking2026 =
     "nom": "RANVE Jerome",
     "points": 18,
     "nbCourses": 2,
-    "rang": 63,
+    "rang": 64,
     "ptMoy": 9
   },
   {
@@ -27434,7 +28506,7 @@ export let ranking2026 =
     "nom": "VILLA Maxime",
     "points": 18,
     "nbCourses": 1,
-    "rang": 64,
+    "rang": 65,
     "ptMoy": 18
   },
   {
@@ -27443,7 +28515,7 @@ export let ranking2026 =
     "nom": "PONCIN Anthony",
     "points": 18,
     "nbCourses": 1,
-    "rang": 65,
+    "rang": 66,
     "ptMoy": 18
   },
   {
@@ -27452,7 +28524,7 @@ export let ranking2026 =
     "nom": "WARNIER Maxime",
     "points": 18,
     "nbCourses": 2,
-    "rang": 66,
+    "rang": 67,
     "ptMoy": 9
   },
   {
@@ -27461,7 +28533,7 @@ export let ranking2026 =
     "nom": "CARUZZI Joan",
     "points": 18,
     "nbCourses": 2,
-    "rang": 67,
+    "rang": 68,
     "ptMoy": 9
   },
   {
@@ -27470,7 +28542,7 @@ export let ranking2026 =
     "nom": "CHAUDERLOT Xavier",
     "points": 18,
     "nbCourses": 1,
-    "rang": 68,
+    "rang": 69,
     "ptMoy": 18
   },
   {
@@ -27479,7 +28551,7 @@ export let ranking2026 =
     "nom": "ROBINET Guillaume",
     "points": 18,
     "nbCourses": 1,
-    "rang": 69,
+    "rang": 70,
     "ptMoy": 18
   },
   {
@@ -27488,7 +28560,7 @@ export let ranking2026 =
     "nom": "PETITPAS Julien",
     "points": 18,
     "nbCourses": 1,
-    "rang": 70,
+    "rang": 71,
     "ptMoy": 18
   },
   {
@@ -27497,7 +28569,7 @@ export let ranking2026 =
     "nom": "GOUPILLEAU Jonathan",
     "points": 18,
     "nbCourses": 1,
-    "rang": 71,
+    "rang": 72,
     "ptMoy": 18
   },
   {
@@ -27506,22 +28578,13 @@ export let ranking2026 =
     "nom": "PERRIN Florian",
     "points": 18,
     "nbCourses": 1,
-    "rang": 72,
+    "rang": 73,
     "ptMoy": 18
   },
   {
     "num_athlete": 2023385,
     "categorie": "V1M",
     "nom": "PELTIER Christophe",
-    "points": 16,
-    "nbCourses": 1,
-    "rang": 73,
-    "ptMoy": 16
-  },
-  {
-    "num_athlete": 3499442,
-    "categorie": "V1M",
-    "nom": "DELBECQUE Mickael",
     "points": 16,
     "nbCourses": 1,
     "rang": 74,
@@ -27573,13 +28636,31 @@ export let ranking2026 =
     "ptMoy": 14
   },
   {
+    "num_athlete": 3266939,
+    "categorie": "V1M",
+    "nom": "DARSTEIN Nicolas",
+    "points": 14,
+    "nbCourses": 1,
+    "rang": 80,
+    "ptMoy": 14
+  },
+  {
     "num_athlete": 4336799,
     "categorie": "V1M",
     "nom": "MAILLARD Thibaud",
     "points": 14,
     "nbCourses": 1,
-    "rang": 80,
+    "rang": 81,
     "ptMoy": 14
+  },
+  {
+    "num_athlete": 999411,
+    "categorie": "V1M",
+    "nom": "CAPITAINE Julien",
+    "points": 14,
+    "nbCourses": 2,
+    "rang": 82,
+    "ptMoy": 7
   },
   {
     "num_athlete": 1086523,
@@ -27587,7 +28668,7 @@ export let ranking2026 =
     "nom": "LEROY Nicolas",
     "points": 12,
     "nbCourses": 1,
-    "rang": 81,
+    "rang": 83,
     "ptMoy": 12
   },
   {
@@ -27596,7 +28677,7 @@ export let ranking2026 =
     "nom": "CADOT Alexandre",
     "points": 12,
     "nbCourses": 1,
-    "rang": 82,
+    "rang": 84,
     "ptMoy": 12
   },
   {
@@ -27605,7 +28686,7 @@ export let ranking2026 =
     "nom": "LECLET Damien",
     "points": 12,
     "nbCourses": 1,
-    "rang": 83,
+    "rang": 85,
     "ptMoy": 12
   },
   {
@@ -27614,7 +28695,7 @@ export let ranking2026 =
     "nom": "LABANT Romeo",
     "points": 12,
     "nbCourses": 1,
-    "rang": 84,
+    "rang": 86,
     "ptMoy": 12
   },
   {
@@ -27623,7 +28704,7 @@ export let ranking2026 =
     "nom": "CUVELIER Alexandre",
     "points": 12,
     "nbCourses": 1,
-    "rang": 85,
+    "rang": 87,
     "ptMoy": 12
   },
   {
@@ -27632,7 +28713,7 @@ export let ranking2026 =
     "nom": "DARDENNE Anthony",
     "points": 12,
     "nbCourses": 1,
-    "rang": 86,
+    "rang": 88,
     "ptMoy": 12
   },
   {
@@ -27641,7 +28722,7 @@ export let ranking2026 =
     "nom": "BLANDIN Nicolas",
     "points": 12,
     "nbCourses": 1,
-    "rang": 87,
+    "rang": 89,
     "ptMoy": 12
   },
   {
@@ -27650,7 +28731,7 @@ export let ranking2026 =
     "nom": "ROUSSEAUX Sebastien",
     "points": 10,
     "nbCourses": 1,
-    "rang": 88,
+    "rang": 90,
     "ptMoy": 10
   },
   {
@@ -27659,7 +28740,7 @@ export let ranking2026 =
     "nom": "RODRIGUEZ Sebastien",
     "points": 10,
     "nbCourses": 1,
-    "rang": 89,
+    "rang": 91,
     "ptMoy": 10
   },
   {
@@ -27668,7 +28749,7 @@ export let ranking2026 =
     "nom": "KRUPA Christophe",
     "points": 10,
     "nbCourses": 1,
-    "rang": 90,
+    "rang": 92,
     "ptMoy": 10
   },
   {
@@ -27677,7 +28758,7 @@ export let ranking2026 =
     "nom": "SCHOEFFRE Sebastien",
     "points": 10,
     "nbCourses": 1,
-    "rang": 91,
+    "rang": 93,
     "ptMoy": 10
   },
   {
@@ -27686,7 +28767,7 @@ export let ranking2026 =
     "nom": "BERTAUX Cedric",
     "points": 10,
     "nbCourses": 1,
-    "rang": 92,
+    "rang": 94,
     "ptMoy": 10
   },
   {
@@ -27695,7 +28776,7 @@ export let ranking2026 =
     "nom": "HIBLOT Jeremy",
     "points": 8,
     "nbCourses": 1,
-    "rang": 93,
+    "rang": 95,
     "ptMoy": 8
   },
   {
@@ -27704,7 +28785,7 @@ export let ranking2026 =
     "nom": "PRUDHOMME Vincent",
     "points": 8,
     "nbCourses": 1,
-    "rang": 94,
+    "rang": 96,
     "ptMoy": 8
   },
   {
@@ -27713,7 +28794,7 @@ export let ranking2026 =
     "nom": "WATRIN Henri Pierre",
     "points": 8,
     "nbCourses": 1,
-    "rang": 95,
+    "rang": 97,
     "ptMoy": 8
   },
   {
@@ -27722,7 +28803,7 @@ export let ranking2026 =
     "nom": "FREROT Matthieu",
     "points": 6,
     "nbCourses": 1,
-    "rang": 96,
+    "rang": 98,
     "ptMoy": 6
   },
   {
@@ -27731,7 +28812,7 @@ export let ranking2026 =
     "nom": "HENRIET Guillaume",
     "points": 6,
     "nbCourses": 1,
-    "rang": 97,
+    "rang": 99,
     "ptMoy": 6
   },
   {
@@ -27740,7 +28821,7 @@ export let ranking2026 =
     "nom": "CHAMPION Nicolas",
     "points": 6,
     "nbCourses": 1,
-    "rang": 98,
+    "rang": 100,
     "ptMoy": 6
   },
   {
@@ -27749,7 +28830,7 @@ export let ranking2026 =
     "nom": "DEPIL Eric",
     "points": 6,
     "nbCourses": 1,
-    "rang": 99,
+    "rang": 101,
     "ptMoy": 6
   },
   {
@@ -27758,7 +28839,7 @@ export let ranking2026 =
     "nom": "FEROT Thomas",
     "points": 6,
     "nbCourses": 1,
-    "rang": 100,
+    "rang": 102,
     "ptMoy": 6
   },
   {
@@ -27767,7 +28848,7 @@ export let ranking2026 =
     "nom": "BRARD Julien",
     "points": 6,
     "nbCourses": 1,
-    "rang": 101,
+    "rang": 103,
     "ptMoy": 6
   },
   {
@@ -27776,7 +28857,7 @@ export let ranking2026 =
     "nom": "DELLOUE Herve",
     "points": 4,
     "nbCourses": 1,
-    "rang": 102,
+    "rang": 104,
     "ptMoy": 4
   },
   {
@@ -27785,7 +28866,7 @@ export let ranking2026 =
     "nom": "NICOLAS Guillaume",
     "points": 4,
     "nbCourses": 1,
-    "rang": 103,
+    "rang": 105,
     "ptMoy": 4
   },
   {
@@ -27794,7 +28875,7 @@ export let ranking2026 =
     "nom": "LENOBLE Thomas",
     "points": 4,
     "nbCourses": 1,
-    "rang": 104,
+    "rang": 106,
     "ptMoy": 4
   },
   {
@@ -27803,7 +28884,7 @@ export let ranking2026 =
     "nom": "CHARLIER Jerome",
     "points": 4,
     "nbCourses": 1,
-    "rang": 105,
+    "rang": 107,
     "ptMoy": 4
   },
   {
@@ -27812,16 +28893,7 @@ export let ranking2026 =
     "nom": "COIGNART Alexis",
     "points": 4,
     "nbCourses": 1,
-    "rang": 106,
-    "ptMoy": 4
-  },
-  {
-    "num_athlete": 999411,
-    "categorie": "V1M",
-    "nom": "CAPITAINE Julien",
-    "points": 4,
-    "nbCourses": 1,
-    "rang": 107,
+    "rang": 108,
     "ptMoy": 4
   },
   {
@@ -27830,8 +28902,17 @@ export let ranking2026 =
     "nom": "CARRE Cedric",
     "points": 2,
     "nbCourses": 1,
-    "rang": 108,
+    "rang": 109,
     "ptMoy": 2
+  },
+  {
+    "num_athlete": 647882,
+    "categorie": "V2M",
+    "nom": "ERICHE Patrice",
+    "points": 130,
+    "nbCourses": 4,
+    "rang": 1,
+    "ptMoy": 32.5
   },
   {
     "num_athlete": 1550181,
@@ -27839,7 +28920,7 @@ export let ranking2026 =
     "nom": "CADOT Frederic",
     "points": 116,
     "nbCourses": 5,
-    "rang": 1,
+    "rang": 2,
     "ptMoy": 23.2
   },
   {
@@ -27848,7 +28929,7 @@ export let ranking2026 =
     "nom": "POCHET Alexandre",
     "points": 113,
     "nbCourses": 4,
-    "rang": 2,
+    "rang": 3,
     "ptMoy": 28.2
   },
   {
@@ -27857,17 +28938,8 @@ export let ranking2026 =
     "nom": "PERIGNON Manuel",
     "points": 108,
     "nbCourses": 4,
-    "rang": 3,
-    "ptMoy": 27
-  },
-  {
-    "num_athlete": 647882,
-    "categorie": "V2M",
-    "nom": "ERICHE Patrice",
-    "points": 102,
-    "nbCourses": 3,
     "rang": 4,
-    "ptMoy": 34
+    "ptMoy": 27
   },
   {
     "num_athlete": 189773,
@@ -27924,12 +28996,21 @@ export let ranking2026 =
     "ptMoy": 15.2
   },
   {
+    "num_athlete": 189306,
+    "categorie": "V2M",
+    "nom": "THIBAULT Emmanuel",
+    "points": 76,
+    "nbCourses": 4,
+    "rang": 11,
+    "ptMoy": 19
+  },
+  {
     "num_athlete": 1969683,
     "categorie": "V2M",
     "nom": "PONSART Benoit",
     "points": 72,
     "nbCourses": 3,
-    "rang": 11,
+    "rang": 12,
     "ptMoy": 24
   },
   {
@@ -27938,7 +29019,7 @@ export let ranking2026 =
     "nom": "VALSESIA Sebastien",
     "points": 68,
     "nbCourses": 3,
-    "rang": 12,
+    "rang": 13,
     "ptMoy": 22.7
   },
   {
@@ -27947,7 +29028,7 @@ export let ranking2026 =
     "nom": "NAUTREZ Sebastien",
     "points": 66,
     "nbCourses": 3,
-    "rang": 13,
+    "rang": 14,
     "ptMoy": 22
   },
   {
@@ -27956,7 +29037,7 @@ export let ranking2026 =
     "nom": "MORENO Alberto",
     "points": 66,
     "nbCourses": 4,
-    "rang": 14,
+    "rang": 15,
     "ptMoy": 16.5
   },
   {
@@ -27965,7 +29046,7 @@ export let ranking2026 =
     "nom": "MAHUT Vincent",
     "points": 63,
     "nbCourses": 5,
-    "rang": 15,
+    "rang": 16,
     "ptMoy": 12.6
   },
   {
@@ -27974,7 +29055,7 @@ export let ranking2026 =
     "nom": "BOURGIS Sebastien",
     "points": 62,
     "nbCourses": 4,
-    "rang": 16,
+    "rang": 17,
     "ptMoy": 15.5
   },
   {
@@ -27983,8 +29064,17 @@ export let ranking2026 =
     "nom": "QUETIER Sebastien",
     "points": 61,
     "nbCourses": 2,
-    "rang": 17,
+    "rang": 18,
     "ptMoy": 30.5
+  },
+  {
+    "num_athlete": 1463778,
+    "categorie": "V2M",
+    "nom": "AMOUR Benoit",
+    "points": 60,
+    "nbCourses": 3,
+    "rang": 19,
+    "ptMoy": 20
   },
   {
     "num_athlete": 1335958,
@@ -27992,17 +29082,8 @@ export let ranking2026 =
     "nom": "DESCHAMPS Fabien",
     "points": 58,
     "nbCourses": 2,
-    "rang": 18,
+    "rang": 20,
     "ptMoy": 29
-  },
-  {
-    "num_athlete": 189306,
-    "categorie": "V2M",
-    "nom": "THIBAULT Emmanuel",
-    "points": 54,
-    "nbCourses": 3,
-    "rang": 19,
-    "ptMoy": 18
   },
   {
     "num_athlete": 1329706,
@@ -28010,7 +29091,7 @@ export let ranking2026 =
     "nom": "DETHIERE Frederic",
     "points": 52,
     "nbCourses": 3,
-    "rang": 20,
+    "rang": 21,
     "ptMoy": 17.3
   },
   {
@@ -28019,7 +29100,7 @@ export let ranking2026 =
     "nom": "CROUET Michael",
     "points": 52,
     "nbCourses": 3,
-    "rang": 21,
+    "rang": 22,
     "ptMoy": 17.3
   },
   {
@@ -28028,7 +29109,7 @@ export let ranking2026 =
     "nom": "SEMBENI Emmanuel",
     "points": 50,
     "nbCourses": 3,
-    "rang": 22,
+    "rang": 23,
     "ptMoy": 16.7
   },
   {
@@ -28037,7 +29118,7 @@ export let ranking2026 =
     "nom": "BOUTEVILLAIN Nicolas",
     "points": 49,
     "nbCourses": 2,
-    "rang": 23,
+    "rang": 24,
     "ptMoy": 24.5
   },
   {
@@ -28046,8 +29127,17 @@ export let ranking2026 =
     "nom": "BLANCHARD Christophe",
     "points": 49,
     "nbCourses": 3,
-    "rang": 24,
+    "rang": 25,
     "ptMoy": 16.3
+  },
+  {
+    "num_athlete": 3217234,
+    "categorie": "V2M",
+    "nom": "AUBENTON Didier",
+    "points": 48,
+    "nbCourses": 4,
+    "rang": 26,
+    "ptMoy": 12
   },
   {
     "num_athlete": 1584211,
@@ -28055,7 +29145,7 @@ export let ranking2026 =
     "nom": "SINGERY Denis",
     "points": 46,
     "nbCourses": 2,
-    "rang": 25,
+    "rang": 27,
     "ptMoy": 23
   },
   {
@@ -28064,7 +29154,7 @@ export let ranking2026 =
     "nom": "CAZIN Gregory",
     "points": 46,
     "nbCourses": 2,
-    "rang": 26,
+    "rang": 28,
     "ptMoy": 23
   },
   {
@@ -28073,7 +29163,7 @@ export let ranking2026 =
     "nom": "BLANCHARD Fabrice",
     "points": 46,
     "nbCourses": 3,
-    "rang": 27,
+    "rang": 29,
     "ptMoy": 15.3
   },
   {
@@ -28082,7 +29172,7 @@ export let ranking2026 =
     "nom": "LAMBOURDE Joel",
     "points": 44,
     "nbCourses": 3,
-    "rang": 28,
+    "rang": 30,
     "ptMoy": 14.7
   },
   {
@@ -28091,7 +29181,7 @@ export let ranking2026 =
     "nom": "HENRY Christophe",
     "points": 40,
     "nbCourses": 2,
-    "rang": 29,
+    "rang": 31,
     "ptMoy": 20
   },
   {
@@ -28100,7 +29190,7 @@ export let ranking2026 =
     "nom": "CAUTY Bruno",
     "points": 40,
     "nbCourses": 2,
-    "rang": 30,
+    "rang": 32,
     "ptMoy": 20
   },
   {
@@ -28109,7 +29199,7 @@ export let ranking2026 =
     "nom": "HAOUISEE Cedric",
     "points": 40,
     "nbCourses": 2,
-    "rang": 31,
+    "rang": 33,
     "ptMoy": 20
   },
   {
@@ -28118,17 +29208,8 @@ export let ranking2026 =
     "nom": "DELAT Sebastien",
     "points": 38,
     "nbCourses": 2,
-    "rang": 32,
+    "rang": 34,
     "ptMoy": 19
-  },
-  {
-    "num_athlete": 1463778,
-    "categorie": "V2M",
-    "nom": "AMOUR Benoit",
-    "points": 36,
-    "nbCourses": 2,
-    "rang": 33,
-    "ptMoy": 18
   },
   {
     "num_athlete": 2089140,
@@ -28136,7 +29217,7 @@ export let ranking2026 =
     "nom": "FERREIRA Damien",
     "points": 36,
     "nbCourses": 2,
-    "rang": 34,
+    "rang": 35,
     "ptMoy": 18
   },
   {
@@ -28145,7 +29226,7 @@ export let ranking2026 =
     "nom": "PIHET Vincent",
     "points": 35,
     "nbCourses": 2,
-    "rang": 35,
+    "rang": 36,
     "ptMoy": 17.5
   },
   {
@@ -28154,7 +29235,7 @@ export let ranking2026 =
     "nom": "MARTIN Thierry",
     "points": 34,
     "nbCourses": 2,
-    "rang": 36,
+    "rang": 37,
     "ptMoy": 17
   },
   {
@@ -28163,7 +29244,7 @@ export let ranking2026 =
     "nom": "PELAMATTI Dominique",
     "points": 32,
     "nbCourses": 2,
-    "rang": 37,
+    "rang": 38,
     "ptMoy": 16
   },
   {
@@ -28172,7 +29253,7 @@ export let ranking2026 =
     "nom": "BONAFE Olivier",
     "points": 30,
     "nbCourses": 2,
-    "rang": 38,
+    "rang": 39,
     "ptMoy": 15
   },
   {
@@ -28181,7 +29262,7 @@ export let ranking2026 =
     "nom": "MANY Sebastien",
     "points": 30,
     "nbCourses": 2,
-    "rang": 39,
+    "rang": 40,
     "ptMoy": 15
   },
   {
@@ -28190,7 +29271,7 @@ export let ranking2026 =
     "nom": "GLOD Sylvain",
     "points": 30,
     "nbCourses": 2,
-    "rang": 40,
+    "rang": 41,
     "ptMoy": 15
   },
   {
@@ -28199,17 +29280,8 @@ export let ranking2026 =
     "nom": "VASSAL Steve",
     "points": 30,
     "nbCourses": 2,
-    "rang": 41,
-    "ptMoy": 15
-  },
-  {
-    "num_athlete": 3217234,
-    "categorie": "V2M",
-    "nom": "AUBENTON Didier",
-    "points": 30,
-    "nbCourses": 3,
     "rang": 42,
-    "ptMoy": 10
+    "ptMoy": 15
   },
   {
     "num_athlete": 3275104,
@@ -28230,12 +29302,21 @@ export let ranking2026 =
     "ptMoy": 28
   },
   {
+    "num_athlete": 2348118,
+    "categorie": "V2M",
+    "nom": "ELZEARD Cedric",
+    "points": 26,
+    "nbCourses": 1,
+    "rang": 45,
+    "ptMoy": 26
+  },
+  {
     "num_athlete": 188779,
     "categorie": "V2M",
     "nom": "BECUWE Mickael",
     "points": 24,
     "nbCourses": 1,
-    "rang": 45,
+    "rang": 46,
     "ptMoy": 24
   },
   {
@@ -28244,7 +29325,7 @@ export let ranking2026 =
     "nom": "DRION Benjamin",
     "points": 24,
     "nbCourses": 1,
-    "rang": 46,
+    "rang": 47,
     "ptMoy": 24
   },
   {
@@ -28253,7 +29334,7 @@ export let ranking2026 =
     "nom": "LEBEGUE Antonin",
     "points": 24,
     "nbCourses": 2,
-    "rang": 47,
+    "rang": 48,
     "ptMoy": 12
   },
   {
@@ -28262,7 +29343,7 @@ export let ranking2026 =
     "nom": "THEYS Fabien",
     "points": 24,
     "nbCourses": 2,
-    "rang": 48,
+    "rang": 49,
     "ptMoy": 12
   },
   {
@@ -28271,7 +29352,7 @@ export let ranking2026 =
     "nom": "PLACIDO Jose",
     "points": 22,
     "nbCourses": 1,
-    "rang": 49,
+    "rang": 50,
     "ptMoy": 22
   },
   {
@@ -28280,7 +29361,7 @@ export let ranking2026 =
     "nom": "DEL GIGLIO Sebastien",
     "points": 22,
     "nbCourses": 2,
-    "rang": 50,
+    "rang": 51,
     "ptMoy": 11
   },
   {
@@ -28289,8 +29370,17 @@ export let ranking2026 =
     "nom": "DARCQ Nicolas",
     "points": 22,
     "nbCourses": 1,
-    "rang": 51,
+    "rang": 52,
     "ptMoy": 22
+  },
+  {
+    "num_athlete": 812242,
+    "categorie": "V2M",
+    "nom": "LUCOT Bastien",
+    "points": 22,
+    "nbCourses": 2,
+    "rang": 53,
+    "ptMoy": 11
   },
   {
     "num_athlete": 1280204,
@@ -28298,8 +29388,17 @@ export let ranking2026 =
     "nom": "BRIQUET David",
     "points": 20,
     "nbCourses": 1,
-    "rang": 52,
+    "rang": 54,
     "ptMoy": 20
+  },
+  {
+    "num_athlete": 1415178,
+    "categorie": "V2M",
+    "nom": "DJATIT Brahim",
+    "points": 20,
+    "nbCourses": 2,
+    "rang": 55,
+    "ptMoy": 10
   },
   {
     "num_athlete": 188442,
@@ -28307,7 +29406,7 @@ export let ranking2026 =
     "nom": "PERIGNON Hubert",
     "points": 20,
     "nbCourses": 1,
-    "rang": 53,
+    "rang": 56,
     "ptMoy": 20
   },
   {
@@ -28316,7 +29415,16 @@ export let ranking2026 =
     "nom": "BRICAU Benoit",
     "points": 20,
     "nbCourses": 1,
-    "rang": 54,
+    "rang": 57,
+    "ptMoy": 20
+  },
+  {
+    "num_athlete": 3495777,
+    "categorie": "V2M",
+    "nom": "TIXIER Steve",
+    "points": 20,
+    "nbCourses": 1,
+    "rang": 58,
     "ptMoy": 20
   },
   {
@@ -28325,7 +29433,7 @@ export let ranking2026 =
     "nom": "AUDEGOND Vincent",
     "points": 20,
     "nbCourses": 1,
-    "rang": 55,
+    "rang": 59,
     "ptMoy": 20
   },
   {
@@ -28334,7 +29442,7 @@ export let ranking2026 =
     "nom": "BODIN David",
     "points": 18,
     "nbCourses": 1,
-    "rang": 56,
+    "rang": 60,
     "ptMoy": 18
   },
   {
@@ -28343,7 +29451,7 @@ export let ranking2026 =
     "nom": "RICHALOT Nicolas",
     "points": 18,
     "nbCourses": 1,
-    "rang": 57,
+    "rang": 61,
     "ptMoy": 18
   },
   {
@@ -28352,7 +29460,7 @@ export let ranking2026 =
     "nom": "AMOURA Djamel",
     "points": 18,
     "nbCourses": 1,
-    "rang": 58,
+    "rang": 62,
     "ptMoy": 18
   },
   {
@@ -28361,7 +29469,7 @@ export let ranking2026 =
     "nom": "DUBOIS Sylvain",
     "points": 18,
     "nbCourses": 1,
-    "rang": 59,
+    "rang": 63,
     "ptMoy": 18
   },
   {
@@ -28370,7 +29478,7 @@ export let ranking2026 =
     "nom": "BRICHET David",
     "points": 18,
     "nbCourses": 1,
-    "rang": 60,
+    "rang": 64,
     "ptMoy": 18
   },
   {
@@ -28379,7 +29487,7 @@ export let ranking2026 =
     "nom": "POLITO David",
     "points": 18,
     "nbCourses": 1,
-    "rang": 61,
+    "rang": 65,
     "ptMoy": 18
   },
   {
@@ -28388,7 +29496,7 @@ export let ranking2026 =
     "nom": "LASSON Sebastien",
     "points": 18,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 66,
     "ptMoy": 18
   },
   {
@@ -28397,7 +29505,7 @@ export let ranking2026 =
     "nom": "THOME Frederic",
     "points": 16,
     "nbCourses": 1,
-    "rang": 63,
+    "rang": 67,
     "ptMoy": 16
   },
   {
@@ -28406,8 +29514,17 @@ export let ranking2026 =
     "nom": "KULPA Franck",
     "points": 16,
     "nbCourses": 1,
-    "rang": 64,
+    "rang": 68,
     "ptMoy": 16
+  },
+  {
+    "num_athlete": 1994733,
+    "categorie": "V2M",
+    "nom": "BAILLY Pascal",
+    "points": 16,
+    "nbCourses": 2,
+    "rang": 69,
+    "ptMoy": 8
   },
   {
     "num_athlete": 2164654,
@@ -28415,7 +29532,16 @@ export let ranking2026 =
     "nom": "DAVRIL Vincent",
     "points": 16,
     "nbCourses": 1,
-    "rang": 65,
+    "rang": 70,
+    "ptMoy": 16
+  },
+  {
+    "num_athlete": 294268,
+    "categorie": "V2M",
+    "nom": "REMACLY Emmanuel",
+    "points": 16,
+    "nbCourses": 1,
+    "rang": 71,
     "ptMoy": 16
   },
   {
@@ -28424,7 +29550,7 @@ export let ranking2026 =
     "nom": "POINOT Arnaud",
     "points": 16,
     "nbCourses": 1,
-    "rang": 66,
+    "rang": 72,
     "ptMoy": 16
   },
   {
@@ -28433,7 +29559,7 @@ export let ranking2026 =
     "nom": "OUDART Sylvain",
     "points": 16,
     "nbCourses": 1,
-    "rang": 67,
+    "rang": 73,
     "ptMoy": 16
   },
   {
@@ -28442,7 +29568,7 @@ export let ranking2026 =
     "nom": "MEDJKOUNE Mokrane",
     "points": 14,
     "nbCourses": 1,
-    "rang": 68,
+    "rang": 74,
     "ptMoy": 14
   },
   {
@@ -28451,7 +29577,7 @@ export let ranking2026 =
     "nom": "REMY Nicolas",
     "points": 12,
     "nbCourses": 1,
-    "rang": 69,
+    "rang": 75,
     "ptMoy": 12
   },
   {
@@ -28460,7 +29586,7 @@ export let ranking2026 =
     "nom": "LEROUX Cedric",
     "points": 12,
     "nbCourses": 1,
-    "rang": 70,
+    "rang": 76,
     "ptMoy": 12
   },
   {
@@ -28469,7 +29595,7 @@ export let ranking2026 =
     "nom": "MALJEAN Thierry",
     "points": 12,
     "nbCourses": 1,
-    "rang": 71,
+    "rang": 77,
     "ptMoy": 12
   },
   {
@@ -28478,7 +29604,7 @@ export let ranking2026 =
     "nom": "GAUDION Stephane",
     "points": 12,
     "nbCourses": 1,
-    "rang": 72,
+    "rang": 78,
     "ptMoy": 12
   },
   {
@@ -28487,7 +29613,7 @@ export let ranking2026 =
     "nom": "LABROCHE Philippe",
     "points": 10,
     "nbCourses": 1,
-    "rang": 73,
+    "rang": 79,
     "ptMoy": 10
   },
   {
@@ -28496,7 +29622,7 @@ export let ranking2026 =
     "nom": "BACHELIN Christophe",
     "points": 10,
     "nbCourses": 1,
-    "rang": 74,
+    "rang": 80,
     "ptMoy": 10
   },
   {
@@ -28505,7 +29631,7 @@ export let ranking2026 =
     "nom": "PIRE Karyl",
     "points": 10,
     "nbCourses": 1,
-    "rang": 75,
+    "rang": 81,
     "ptMoy": 10
   },
   {
@@ -28514,16 +29640,7 @@ export let ranking2026 =
     "nom": "HERMENT Stephan",
     "points": 10,
     "nbCourses": 1,
-    "rang": 76,
-    "ptMoy": 10
-  },
-  {
-    "num_athlete": 812242,
-    "categorie": "V2M",
-    "nom": "LUCOT Bastien",
-    "points": 10,
-    "nbCourses": 1,
-    "rang": 77,
+    "rang": 82,
     "ptMoy": 10
   },
   {
@@ -28532,7 +29649,7 @@ export let ranking2026 =
     "nom": "PRZYBYLA Christophe",
     "points": 8,
     "nbCourses": 1,
-    "rang": 78,
+    "rang": 83,
     "ptMoy": 8
   },
   {
@@ -28541,7 +29658,7 @@ export let ranking2026 =
     "nom": "MAQUIN Frederic",
     "points": 8,
     "nbCourses": 1,
-    "rang": 79,
+    "rang": 84,
     "ptMoy": 8
   },
   {
@@ -28550,26 +29667,8 @@ export let ranking2026 =
     "nom": "MAILFERT Laurent",
     "points": 8,
     "nbCourses": 1,
-    "rang": 80,
+    "rang": 85,
     "ptMoy": 8
-  },
-  {
-    "num_athlete": 1415178,
-    "categorie": "V2M",
-    "nom": "DJATIT Brahim",
-    "points": 6,
-    "nbCourses": 1,
-    "rang": 81,
-    "ptMoy": 6
-  },
-  {
-    "num_athlete": 1994733,
-    "categorie": "V2M",
-    "nom": "BAILLY Pascal",
-    "points": 6,
-    "nbCourses": 1,
-    "rang": 82,
-    "ptMoy": 6
   },
   {
     "num_athlete": 543642,
@@ -28577,7 +29676,7 @@ export let ranking2026 =
     "nom": "AVELANGE Emmanuel",
     "points": 6,
     "nbCourses": 1,
-    "rang": 83,
+    "rang": 86,
     "ptMoy": 6
   },
   {
@@ -28586,7 +29685,7 @@ export let ranking2026 =
     "nom": "HOLLERTT Benoit",
     "points": 4,
     "nbCourses": 1,
-    "rang": 84,
+    "rang": 87,
     "ptMoy": 4
   },
   {
@@ -28595,26 +29694,26 @@ export let ranking2026 =
     "nom": "DELANNOY Nicolas",
     "points": 4,
     "nbCourses": 1,
-    "rang": 85,
+    "rang": 88,
     "ptMoy": 4
   },
   {
     "num_athlete": 3379288,
     "categorie": "V3+M",
     "nom": "BONOTTI Dominique",
-    "points": 203,
-    "nbCourses": 7,
+    "points": 227,
+    "nbCourses": 8,
     "rang": 1,
-    "ptMoy": 29
+    "ptMoy": 28.4
   },
   {
     "num_athlete": 1076632,
     "categorie": "V3+M",
     "nom": "TULPIN Jean-Christophe",
-    "points": 146,
-    "nbCourses": 4,
+    "points": 174,
+    "nbCourses": 5,
     "rang": 2,
-    "ptMoy": 36.5
+    "ptMoy": 34.8
   },
   {
     "num_athlete": 579413,
@@ -28680,13 +29779,31 @@ export let ranking2026 =
     "ptMoy": 22
   },
   {
+    "num_athlete": 3014520,
+    "categorie": "V3+M",
+    "nom": "HERBULOT Joel",
+    "points": 86,
+    "nbCourses": 3,
+    "rang": 10,
+    "ptMoy": 28.7
+  },
+  {
     "num_athlete": 189301,
     "categorie": "V3+M",
     "nom": "VILLEVAL Guy",
     "points": 80,
     "nbCourses": 4,
-    "rang": 10,
+    "rang": 11,
     "ptMoy": 20
+  },
+  {
+    "num_athlete": 2626472,
+    "categorie": "V3+M",
+    "nom": "CHARTIER Michel",
+    "points": 80,
+    "nbCourses": 5,
+    "rang": 12,
+    "ptMoy": 16
   },
   {
     "num_athlete": 736688,
@@ -28694,7 +29811,7 @@ export let ranking2026 =
     "nom": "PAYER Emmanuel",
     "points": 75,
     "nbCourses": 4,
-    "rang": 11,
+    "rang": 13,
     "ptMoy": 18.8
   },
   {
@@ -28703,26 +29820,17 @@ export let ranking2026 =
     "nom": "POIRIER George",
     "points": 74,
     "nbCourses": 4,
-    "rang": 12,
+    "rang": 14,
     "ptMoy": 18.5
   },
   {
-    "num_athlete": 2626472,
+    "num_athlete": 1544511,
     "categorie": "V3+M",
-    "nom": "CHARTIER Michel",
-    "points": 60,
-    "nbCourses": 4,
-    "rang": 13,
-    "ptMoy": 15
-  },
-  {
-    "num_athlete": 3014520,
-    "categorie": "V3+M",
-    "nom": "HERBULOT Joel",
-    "points": 60,
-    "nbCourses": 2,
-    "rang": 14,
-    "ptMoy": 30
+    "nom": "OUABADI Salem",
+    "points": 64,
+    "nbCourses": 3,
+    "rang": 15,
+    "ptMoy": 21.3
   },
   {
     "num_athlete": 189059,
@@ -28730,7 +29838,7 @@ export let ranking2026 =
     "nom": "GAGEOT Pascal",
     "points": 58,
     "nbCourses": 4,
-    "rang": 15,
+    "rang": 16,
     "ptMoy": 14.5
   },
   {
@@ -28739,7 +29847,7 @@ export let ranking2026 =
     "nom": "MALICET Dominique",
     "points": 58,
     "nbCourses": 4,
-    "rang": 16,
+    "rang": 17,
     "ptMoy": 14.5
   },
   {
@@ -28748,7 +29856,7 @@ export let ranking2026 =
     "nom": "LEFEVRE Bruno",
     "points": 54,
     "nbCourses": 3,
-    "rang": 17,
+    "rang": 18,
     "ptMoy": 18
   },
   {
@@ -28757,7 +29865,7 @@ export let ranking2026 =
     "nom": "ALEXANDRE Jose",
     "points": 54,
     "nbCourses": 2,
-    "rang": 18,
+    "rang": 19,
     "ptMoy": 27
   },
   {
@@ -28766,7 +29874,7 @@ export let ranking2026 =
     "nom": "PINHEIRO Claude",
     "points": 54,
     "nbCourses": 4,
-    "rang": 19,
+    "rang": 20,
     "ptMoy": 13.5
   },
   {
@@ -28775,7 +29883,7 @@ export let ranking2026 =
     "nom": "BOUVART Pierre",
     "points": 50,
     "nbCourses": 3,
-    "rang": 20,
+    "rang": 21,
     "ptMoy": 16.7
   },
   {
@@ -28784,7 +29892,7 @@ export let ranking2026 =
     "nom": "AMPOLLINI Bruno",
     "points": 50,
     "nbCourses": 2,
-    "rang": 21,
+    "rang": 22,
     "ptMoy": 25
   },
   {
@@ -28793,7 +29901,7 @@ export let ranking2026 =
     "nom": "POGNON Gilles",
     "points": 50,
     "nbCourses": 2,
-    "rang": 22,
+    "rang": 23,
     "ptMoy": 25
   },
   {
@@ -28802,8 +29910,17 @@ export let ranking2026 =
     "nom": "GODART Gilles",
     "points": 50,
     "nbCourses": 2,
-    "rang": 23,
+    "rang": 24,
     "ptMoy": 25
+  },
+  {
+    "num_athlete": 910162,
+    "categorie": "V3+M",
+    "nom": "WATEAU Jose",
+    "points": 50,
+    "nbCourses": 3,
+    "rang": 25,
+    "ptMoy": 16.7
   },
   {
     "num_athlete": 1149544,
@@ -28811,7 +29928,7 @@ export let ranking2026 =
     "nom": "ISTACE Xavier",
     "points": 48,
     "nbCourses": 3,
-    "rang": 24,
+    "rang": 26,
     "ptMoy": 16
   },
   {
@@ -28820,17 +29937,8 @@ export let ranking2026 =
     "nom": "JOLY Eric",
     "points": 42,
     "nbCourses": 1,
-    "rang": 25,
+    "rang": 27,
     "ptMoy": 42
-  },
-  {
-    "num_athlete": 1544511,
-    "categorie": "V3+M",
-    "nom": "OUABADI Salem",
-    "points": 42,
-    "nbCourses": 2,
-    "rang": 26,
-    "ptMoy": 21
   },
   {
     "num_athlete": 1100809,
@@ -28838,7 +29946,7 @@ export let ranking2026 =
     "nom": "GAILLARD Jacques",
     "points": 40,
     "nbCourses": 2,
-    "rang": 27,
+    "rang": 28,
     "ptMoy": 20
   },
   {
@@ -28847,7 +29955,7 @@ export let ranking2026 =
     "nom": "JANICKI Pascal",
     "points": 40,
     "nbCourses": 2,
-    "rang": 28,
+    "rang": 29,
     "ptMoy": 20
   },
   {
@@ -28856,7 +29964,7 @@ export let ranking2026 =
     "nom": "BUTZBACH Gino",
     "points": 38,
     "nbCourses": 3,
-    "rang": 29,
+    "rang": 30,
     "ptMoy": 12.7
   },
   {
@@ -28865,7 +29973,7 @@ export let ranking2026 =
     "nom": "DEMANDRE Michel",
     "points": 38,
     "nbCourses": 2,
-    "rang": 30,
+    "rang": 31,
     "ptMoy": 19
   },
   {
@@ -28874,7 +29982,7 @@ export let ranking2026 =
     "nom": "LEMAITRE Bruno",
     "points": 36,
     "nbCourses": 2,
-    "rang": 31,
+    "rang": 32,
     "ptMoy": 18
   },
   {
@@ -28883,8 +29991,17 @@ export let ranking2026 =
     "nom": "BOUDAUD Bernard",
     "points": 36,
     "nbCourses": 2,
-    "rang": 32,
+    "rang": 33,
     "ptMoy": 18
+  },
+  {
+    "num_athlete": 1106821,
+    "categorie": "V3+M",
+    "nom": "VALERY Roland",
+    "points": 34,
+    "nbCourses": 2,
+    "rang": 34,
+    "ptMoy": 17
   },
   {
     "num_athlete": 2435969,
@@ -28892,16 +30009,7 @@ export let ranking2026 =
     "nom": "VEGA Jean-Michel",
     "points": 34,
     "nbCourses": 2,
-    "rang": 33,
-    "ptMoy": 17
-  },
-  {
-    "num_athlete": 910162,
-    "categorie": "V3+M",
-    "nom": "WATEAU Jose",
-    "points": 34,
-    "nbCourses": 2,
-    "rang": 34,
+    "rang": 35,
     "ptMoy": 17
   },
   {
@@ -28910,7 +30018,7 @@ export let ranking2026 =
     "nom": "GIBERT Francois",
     "points": 30,
     "nbCourses": 2,
-    "rang": 35,
+    "rang": 36,
     "ptMoy": 15
   },
   {
@@ -28919,7 +30027,7 @@ export let ranking2026 =
     "nom": "MARTIN Michel",
     "points": 30,
     "nbCourses": 2,
-    "rang": 36,
+    "rang": 37,
     "ptMoy": 15
   },
   {
@@ -28928,7 +30036,7 @@ export let ranking2026 =
     "nom": "CLAUDEL Jackie",
     "points": 30,
     "nbCourses": 4,
-    "rang": 37,
+    "rang": 38,
     "ptMoy": 7.5
   },
   {
@@ -28937,7 +30045,7 @@ export let ranking2026 =
     "nom": "DECOMBIS Jean-Luc",
     "points": 28,
     "nbCourses": 2,
-    "rang": 38,
+    "rang": 39,
     "ptMoy": 14
   },
   {
@@ -28946,7 +30054,7 @@ export let ranking2026 =
     "nom": "APPENZELLER Laurent",
     "points": 28,
     "nbCourses": 2,
-    "rang": 39,
+    "rang": 40,
     "ptMoy": 14
   },
   {
@@ -28955,7 +30063,7 @@ export let ranking2026 =
     "nom": "KRETZMEYER Blaise",
     "points": 26,
     "nbCourses": 1,
-    "rang": 40,
+    "rang": 41,
     "ptMoy": 26
   },
   {
@@ -28964,7 +30072,16 @@ export let ranking2026 =
     "nom": "PLISSON Patrick",
     "points": 26,
     "nbCourses": 2,
-    "rang": 41,
+    "rang": 42,
+    "ptMoy": 13
+  },
+  {
+    "num_athlete": 893159,
+    "categorie": "V3+M",
+    "nom": "CHENET Daniel",
+    "points": 26,
+    "nbCourses": 2,
+    "rang": 43,
     "ptMoy": 13
   },
   {
@@ -28973,7 +30090,7 @@ export let ranking2026 =
     "nom": "ROUSSELLE Olivier",
     "points": 24,
     "nbCourses": 1,
-    "rang": 42,
+    "rang": 44,
     "ptMoy": 24
   },
   {
@@ -28982,7 +30099,7 @@ export let ranking2026 =
     "nom": "DEVILLE Philippe",
     "points": 22,
     "nbCourses": 1,
-    "rang": 43,
+    "rang": 45,
     "ptMoy": 22
   },
   {
@@ -28991,7 +30108,7 @@ export let ranking2026 =
     "nom": "FROMENT Anthony",
     "points": 22,
     "nbCourses": 1,
-    "rang": 44,
+    "rang": 46,
     "ptMoy": 22
   },
   {
@@ -29000,7 +30117,7 @@ export let ranking2026 =
     "nom": "DEQUENNE Denis",
     "points": 21,
     "nbCourses": 1,
-    "rang": 45,
+    "rang": 47,
     "ptMoy": 21
   },
   {
@@ -29009,16 +30126,7 @@ export let ranking2026 =
     "nom": "MAQUA Frederic",
     "points": 20,
     "nbCourses": 1,
-    "rang": 46,
-    "ptMoy": 20
-  },
-  {
-    "num_athlete": 1106821,
-    "categorie": "V3+M",
-    "nom": "VALERY Roland",
-    "points": 20,
-    "nbCourses": 1,
-    "rang": 47,
+    "rang": 48,
     "ptMoy": 20
   },
   {
@@ -29027,7 +30135,7 @@ export let ranking2026 =
     "nom": "NICOLAS Olivier",
     "points": 20,
     "nbCourses": 1,
-    "rang": 48,
+    "rang": 49,
     "ptMoy": 20
   },
   {
@@ -29036,7 +30144,7 @@ export let ranking2026 =
     "nom": "DRANCOURT Emmanuel",
     "points": 20,
     "nbCourses": 1,
-    "rang": 49,
+    "rang": 50,
     "ptMoy": 20
   },
   {
@@ -29045,7 +30153,7 @@ export let ranking2026 =
     "nom": "VARLET Bruno",
     "points": 20,
     "nbCourses": 1,
-    "rang": 50,
+    "rang": 51,
     "ptMoy": 20
   },
   {
@@ -29054,7 +30162,7 @@ export let ranking2026 =
     "nom": "PIERRARD Yannick",
     "points": 18,
     "nbCourses": 1,
-    "rang": 51,
+    "rang": 52,
     "ptMoy": 18
   },
   {
@@ -29063,7 +30171,16 @@ export let ranking2026 =
     "nom": "GELMETTI Jean Marie",
     "points": 18,
     "nbCourses": 1,
-    "rang": 52,
+    "rang": 53,
+    "ptMoy": 18
+  },
+  {
+    "num_athlete": 4721399,
+    "categorie": "V3+M",
+    "nom": "WARZEE Gilles",
+    "points": 18,
+    "nbCourses": 1,
+    "rang": 54,
     "ptMoy": 18
   },
   {
@@ -29072,7 +30189,7 @@ export let ranking2026 =
     "nom": "ROUYER Jean-Philippe",
     "points": 18,
     "nbCourses": 1,
-    "rang": 53,
+    "rang": 55,
     "ptMoy": 18
   },
   {
@@ -29081,7 +30198,7 @@ export let ranking2026 =
     "nom": "SOULIER Thierry",
     "points": 18,
     "nbCourses": 1,
-    "rang": 54,
+    "rang": 56,
     "ptMoy": 18
   },
   {
@@ -29090,7 +30207,7 @@ export let ranking2026 =
     "nom": "VIET Francis",
     "points": 16,
     "nbCourses": 1,
-    "rang": 55,
+    "rang": 57,
     "ptMoy": 16
   },
   {
@@ -29099,8 +30216,17 @@ export let ranking2026 =
     "nom": "RICHARD Francis",
     "points": 16,
     "nbCourses": 1,
-    "rang": 56,
+    "rang": 58,
     "ptMoy": 16
+  },
+  {
+    "num_athlete": 2054930,
+    "categorie": "V3+M",
+    "nom": "STROZIK Patrick",
+    "points": 16,
+    "nbCourses": 2,
+    "rang": 59,
+    "ptMoy": 8
   },
   {
     "num_athlete": 531594,
@@ -29108,7 +30234,7 @@ export let ranking2026 =
     "nom": "LECRONT Philippe",
     "points": 16,
     "nbCourses": 1,
-    "rang": 57,
+    "rang": 60,
     "ptMoy": 16
   },
   {
@@ -29117,16 +30243,7 @@ export let ranking2026 =
     "nom": "PRATI Bruno",
     "points": 16,
     "nbCourses": 1,
-    "rang": 58,
-    "ptMoy": 16
-  },
-  {
-    "num_athlete": 893159,
-    "categorie": "V3+M",
-    "nom": "CHENET Daniel",
-    "points": 16,
-    "nbCourses": 1,
-    "rang": 59,
+    "rang": 61,
     "ptMoy": 16
   },
   {
@@ -29135,7 +30252,7 @@ export let ranking2026 =
     "nom": "GILLET Jean-Jacques",
     "points": 14,
     "nbCourses": 1,
-    "rang": 60,
+    "rang": 62,
     "ptMoy": 14
   },
   {
@@ -29144,7 +30261,7 @@ export let ranking2026 =
     "nom": "DUREUIL Maurice",
     "points": 12,
     "nbCourses": 1,
-    "rang": 61,
+    "rang": 63,
     "ptMoy": 12
   },
   {
@@ -29153,7 +30270,7 @@ export let ranking2026 =
     "nom": "GOMEZ Christian",
     "points": 12,
     "nbCourses": 1,
-    "rang": 62,
+    "rang": 64,
     "ptMoy": 12
   },
   {
@@ -29162,7 +30279,7 @@ export let ranking2026 =
     "nom": "ROSINI Dany",
     "points": 10,
     "nbCourses": 1,
-    "rang": 63,
+    "rang": 65,
     "ptMoy": 10
   },
   {
@@ -29171,7 +30288,7 @@ export let ranking2026 =
     "nom": "FELOT Michel",
     "points": 8,
     "nbCourses": 1,
-    "rang": 64,
+    "rang": 66,
     "ptMoy": 8
   },
   {
@@ -29180,7 +30297,7 @@ export let ranking2026 =
     "nom": "RENAUDIN Louis",
     "points": 6,
     "nbCourses": 1,
-    "rang": 65,
+    "rang": 67,
     "ptMoy": 6
   },
   {
@@ -29189,17 +30306,8 @@ export let ranking2026 =
     "nom": "LESAGE Jean-Luc",
     "points": 6,
     "nbCourses": 1,
-    "rang": 66,
+    "rang": 68,
     "ptMoy": 6
-  },
-  {
-    "num_athlete": 2054930,
-    "categorie": "V3+M",
-    "nom": "STROZIK Patrick",
-    "points": 4,
-    "nbCourses": 1,
-    "rang": 67,
-    "ptMoy": 4
   },
   {
     "num_athlete": 663665,
@@ -29207,7 +30315,7 @@ export let ranking2026 =
     "nom": "DAUBARD Rene",
     "points": 4,
     "nbCourses": 1,
-    "rang": 68,
+    "rang": 69,
     "ptMoy": 4
   }
 ]
