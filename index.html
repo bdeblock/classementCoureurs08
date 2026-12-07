@@ -35,6 +35,8 @@
       </div>
     </nav>
   
+  <div v-show="typeTri == 'course' && choixEpreuve.lieu" class="alert alert-warning" role="alert">Liens vers les courses temporairement indisponibles</div>
+  
     <div class="mb-2">  
       <input
         type="radio"
@@ -131,7 +133,7 @@
           </div>
         </div>
         <div v-if="choixEpreuve.lieu">
-	      <div><a id="epreuve" :href="choixEpreuve.url" target="_blank">Epreuve : {{ choixEpreuve['epreuve'] }}</a></div>
+	      <div><!--a id="epreuve" :href="choixEpreuve.url" target="_blank"-->Epreuve : {{ choixEpreuve['epreuve'] }}<!--/a--></div>
 	      <div style="display: inline-flex">
 	        <div id="coeff" class="me-4">
 		      <span v-if="width > 450">Coefficient : </span>
