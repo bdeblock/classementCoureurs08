@@ -20262,7 +20262,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 96,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321785&frmepreuve=La+corrida+du+ch%c3%aane+8%2c8+Km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321785"
   },
   {
     "numero": 3217850300,
@@ -20273,7 +20273,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 53,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321785&frmepreuve=La+petite+corrida+du+ch%c3%aane+4%2c4+Km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321785"
   },
   {
     "numero": 3161590100,
@@ -20284,7 +20284,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 67,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=316159&frmepreuve=Le+Jogging+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=316159"
   },
   {
     "numero": 3161590200,
@@ -20295,7 +20295,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 63,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=316159&frmepreuve=Petit+Jogging+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=316159"
   },
   {
     "numero": 3173970200,
@@ -20306,7 +20306,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 24,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317397&frmepreuve=D%c3%a9couverte+5+km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317397"
   },
   {
     "numero": 3173970300,
@@ -20317,7 +20317,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 102,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317397&frmepreuve=Comp%c3%a9tition+14+km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317397"
   },
   {
     "numero": 3173970400,
@@ -20328,7 +20328,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 18,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317397&frmepreuve=Loisir+9+km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317397"
   },
   {
     "numero": 3102060100,
@@ -20339,7 +20339,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 4,
     "nbResultats": 213,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=310206&frmepreuve=Trail+d%27Ecordal+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=310206"
   },
   {
     "numero": 3156330100,
@@ -20350,7 +20350,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 166,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315633&frmepreuve=Prix+p%c3%a9destre+de+Charleville-M%c3%a9zi%c3%a8res+-+10+Km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315633"
   },
   {
     "numero": 3227070100,
@@ -20361,7 +20361,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 159,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=322707&frmepreuve=5+Km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=322707"
   },
   {
     "numero": 3205080100,
@@ -20372,7 +20372,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 10,
     "nbResultats": 3771,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=320508&frmepreuve=Course+HS+non+officielle+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=320508"
   },
   {
     "numero": 3146540100,
@@ -20383,7 +20383,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 79,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=314654&frmepreuve=Course+nature+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=314654"
   },
   {
     "numero": 3173990100,
@@ -20394,7 +20394,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 118,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317399&frmepreuve=grande+distance+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317399"
   },
   {
     "numero": 3173990200,
@@ -20405,7 +20405,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 51,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317399&frmepreuve=petite+distance+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317399"
   },
   {
     "numero": 3218230100,
@@ -20416,7 +20416,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 132,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321823&frmepreuve=Course+nature+14+km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321823"
   },
   {
     "numero": 3218230200,
@@ -20427,7 +20427,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 81,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321823&frmepreuve=Course+nature+7+km+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=321823"
   },
   {
     "numero": 3121430100,
@@ -20438,7 +20438,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 8,
     "nbResultats": 455,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143&frmepreuve=Les+Fant%c3%b4mes+++Corrida+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143"
   },
   {
     "numero": 3121430200,
@@ -20449,7 +20449,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 127,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143&frmepreuve=Les+Morts+Vivants+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143"
   },
   {
     "numero": 3121430300,
@@ -20460,7 +20460,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 10,
     "nbResultats": 664,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143&frmepreuve=Les+Sorciers+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143"
   },
   {
     "numero": 3121430400,
@@ -20471,7 +20471,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 6,
     "nbResultats": 379,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143&frmepreuve=Les+Zombis+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143"
   },
   {
     "numero": 3121430700,
@@ -20482,7 +20482,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 0,
     "nbResultats": 85,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143&frmepreuve=Les+Vampires+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=312143"
   },
   {
     "numero": 3083700200,
@@ -20493,7 +20493,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 4,
     "nbResultats": 237,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=308370&frmepreuve=Course+D%c3%a9couverte+5KM+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=308370"
   },
   {
     "numero": 3083700100,
@@ -20504,7 +20504,7 @@ export let races2026 =
     "coeff": 1.5,
     "pts.": 10,
     "nbResultats": 769,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=308370&frmepreuve=10+Km+Route+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=308370"
   },
   {
     "numero": 3155300100,
@@ -20515,7 +20515,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 8,
     "nbResultats": 419,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315530&frmepreuve=Trail+15+Kms+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315530"
   },
   {
     "numero": 3155300200,
@@ -20526,7 +20526,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 6,
     "nbResultats": 337,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315530&frmepreuve=Trail+8+Kms+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315530"
   },
   {
     "numero": 3174540100,
@@ -20537,7 +20537,7 @@ export let races2026 =
     "coeff": 1.5,
     "pts.": 10,
     "nbResultats": 542,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317454&frmepreuve=10+Km+Route+%2f+DECARUN%27CAROLO+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317454"
   },
   {
     "numero": 3155290100,
@@ -20548,7 +20548,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 189,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315529&frmepreuve=Corrida+du+telethon+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315529"
   },
   {
     "numero": 3173980100,
@@ -20559,7 +20559,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 191,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317398&frmepreuve=10+kms+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317398"
   },
   {
     "numero": 3173980200,
@@ -20570,7 +20570,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 117,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317398&frmepreuve=15+kms+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317398"
   },
   {
     "numero": 3173980300,
@@ -20581,7 +20581,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 4,
     "nbResultats": 225,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317398&frmepreuve=5+kms+%2f+TCX"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=317398"
   },
   {
     "numero": 3155310500,
@@ -20592,7 +20592,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 120,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531&frmepreuve=Cadets+%2f+CAM"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531"
   },
   {
     "numero": 3155310600,
@@ -20603,7 +20603,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 120,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531&frmepreuve=Cadettes+%2f+CAF"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531"
   },
   {
     "numero": 3155310700,
@@ -20614,7 +20614,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 120,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531&frmepreuve=Juniors+%2f+JUM"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531"
   },
   {
     "numero": 3155310800,
@@ -20625,7 +20625,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 120,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531&frmepreuve=Elite+Feminines+Juniors..Masters+%2f+TCF"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531"
   },
   {
     "numero": 3155310900,
@@ -20636,7 +20636,7 @@ export let races2026 =
     "coeff": 1,
     "pts.": 2,
     "nbResultats": 120,
-    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531&frmepreuve=Elite+Masculins+Espoirs..Masters+%2f+TCM"
+    "url": "https://www.athle.fr/bases/liste.aspx?frmbase=resultats&frmmode=1&frmespace=0&frmcompetition=315531"
   },
   {
     "numero": 3180830100,
